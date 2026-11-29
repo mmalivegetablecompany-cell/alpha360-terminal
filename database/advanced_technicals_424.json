@@ -31653,17 +31653,17 @@
     "day_high": 934.7,
     "day_low": 906.95,
     "volume": 3977144,
-    "avg_vol_20d": 2890590,
-    "vol_ratio": 1.38,
+    "avg_vol_20d": 4392583,
+    "vol_ratio": 0.91,
     "vol_status": "NORMAL",
-    "high_52w": 1860.0,
+    "high_52w": 934.7,
     "low_52w": 849.25,
-    "dist_52w_high": -51.24,
+    "dist_52w_high": -2.97,
     "dist_52w_low": 6.79,
-    "tech_score": 83.0,
+    "tech_score": 77.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
-    "setup_type": "Stage 2 Confluence Breakout",
+    "setup_type": "Swing Pullback",
     "primary_pattern": "Ascending Consolidation Breakout",
     "master_score": 73.7,
     "master_category": "⚖️ Resilient Watchlist Compounder",
@@ -31690,7 +31690,7 @@
       "target_2": 1011.0,
       "target_3": 1073.43,
       "rr_ratio": 2.5,
-      "win_rate_score": 90.0,
+      "win_rate_score": 88.0,
       "risk_per_share": 41.620000000000005
     },
     "moving_averages": {
@@ -31724,12 +31724,12 @@
       "s3": 869.95
     },
     "fibonacci": {
-      "fib_236": 1621.46,
-      "fib_382": 1473.89,
-      "fib_500": 1354.62,
-      "fib_618": 1235.36,
-      "fib_786": 1065.55,
-      "fib_1618": 2484.64
+      "fib_236": 914.53,
+      "fib_382": 902.06,
+      "fib_500": 891.98,
+      "fib_618": 881.89,
+      "fib_786": 867.54,
+      "fib_1618": 987.51
     },
     "timeframes": {
       "15M": {
@@ -31754,81 +31754,81 @@
       }
     },
     "confluence": {
-      "score": 90.0,
+      "score": 88.0,
       "badge": "High Institutional Confluence"
     },
     "candles": [
       {
         "date": "2026-11-05",
-        "open": 1814.0,
-        "high": 1851.0,
-        "low": 1807.3,
-        "close": 1822.7,
-        "volume": 3269843
+        "open": 907.0,
+        "high": 925.5,
+        "low": 903.65,
+        "close": 911.35,
+        "volume": 6539686
       },
       {
         "date": "2026-11-06",
-        "open": 1837.7,
-        "high": 1860.0,
-        "low": 1816.0,
-        "close": 1831.0,
-        "volume": 1996596
+        "open": 918.85,
+        "high": 930.0,
+        "low": 908.0,
+        "close": 915.5,
+        "volume": 3993192
       },
       {
         "date": "2026-11-09",
-        "open": 1820.0,
-        "high": 1829.0,
-        "low": 1793.7,
-        "close": 1805.0,
-        "volume": 2817324
+        "open": 910.0,
+        "high": 914.5,
+        "low": 896.85,
+        "close": 902.5,
+        "volume": 5634648
       },
       {
         "date": "2026-11-11",
-        "open": 1817.8,
-        "high": 1819.6,
-        "low": 1773.4,
-        "close": 1788.5,
-        "volume": 2329260
+        "open": 908.9,
+        "high": 909.8,
+        "low": 886.7,
+        "close": 894.25,
+        "volume": 4658520
       },
       {
         "date": "2026-11-12",
-        "open": 1777.8,
-        "high": 1790.0,
-        "low": 1761.0,
-        "close": 1774.0,
-        "volume": 2159991
+        "open": 888.9,
+        "high": 895.0,
+        "low": 880.5,
+        "close": 887.0,
+        "volume": 4319982
       },
       {
         "date": "2026-11-13",
-        "open": 1772.0,
-        "high": 1791.5,
-        "low": 1763.1,
-        "close": 1764.0,
-        "volume": 1332149
+        "open": 886.0,
+        "high": 895.75,
+        "low": 881.55,
+        "close": 882.0,
+        "volume": 2664298
       },
       {
         "date": "2026-11-16",
-        "open": 1755.5,
-        "high": 1792.8,
-        "low": 1755.5,
-        "close": 1776.4,
-        "volume": 1535420
+        "open": 877.75,
+        "high": 896.4,
+        "low": 877.75,
+        "close": 888.2,
+        "volume": 3070840
       },
       {
         "date": "2026-11-17",
-        "open": 1770.0,
-        "high": 1771.3,
-        "low": 1746.4,
-        "close": 1762.0,
-        "volume": 1754083
+        "open": 885.0,
+        "high": 885.65,
+        "low": 873.2,
+        "close": 881.0,
+        "volume": 3508166
       },
       {
         "date": "2026-11-18",
-        "open": 1747.1,
-        "high": 1765.2,
-        "low": 1733.9,
-        "close": 1750.0,
-        "volume": 1048539
+        "open": 873.55,
+        "high": 882.6,
+        "low": 866.95,
+        "close": 875.0,
+        "volume": 2097078
       },
       {
         "date": "2026-11-19",
@@ -31881,17 +31881,16 @@
     ],
     "radar": {
       "is_candidate": true,
-      "is_perfect": true,
+      "is_perfect": false,
       "is_swing": true,
       "is_intraday": false,
-      "win_rate_score": 90.0,
+      "win_rate_score": 88.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.38x)",
+        "⛰️ Near 52W High (-2.97%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 116.0
+      "alpha_rank": 109.1
     }
   },
   {
