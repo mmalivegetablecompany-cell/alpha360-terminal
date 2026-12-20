@@ -65814,23 +65814,23 @@
     "sector": "IT, Software & Cloud Technologies",
     "mcap_tier": "Small Cap",
     "cmp": 828.4,
-    "prev_close": 828.4,
-    "day_change": 0.0,
-    "day_change_pct": 0.0,
-    "chg_5m_pct": 0.0,
-    "day_high": 828.4,
-    "day_low": 828.4,
-    "volume": 114117,
-    "avg_vol_20d": 114117,
-    "vol_ratio": 1.0,
+    "prev_close": 828.75,
+    "day_change": -0.35,
+    "day_change_pct": -0.04,
+    "chg_5m_pct": -0.01,
+    "day_high": 840.0,
+    "day_low": 814.1,
+    "volume": 114163,
+    "avg_vol_20d": 177480,
+    "vol_ratio": 0.64,
     "vol_status": "NORMAL",
-    "high_52w": 952.6599999999999,
-    "low_52w": 621.3,
-    "dist_52w_high": -13.04,
-    "dist_52w_low": 33.33,
-    "tech_score": 73.0,
-    "action": "BUY ON DIPS",
-    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
+    "high_52w": 986.0,
+    "low_52w": 814.1,
+    "dist_52w_high": -15.98,
+    "dist_52w_low": 1.76,
+    "tech_score": 69.0,
+    "action": "HOLD",
+    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">HOLD</span>",
     "setup_type": "Swing Pullback",
     "primary_pattern": "Ascending Consolidation Breakout",
     "master_score": 64.2,
@@ -65853,13 +65853,13 @@
     "mcap_cr": 7569.1,
     "trade_blueprint": {
       "entry_cmp": 828.4,
-      "stop_loss": 806.03,
-      "target_1": 861.95,
-      "target_2": 884.33,
-      "target_3": 917.88,
+      "stop_loss": 789.55,
+      "target_1": 886.67,
+      "target_2": 925.53,
+      "target_3": 983.8,
       "rr_ratio": 2.5,
       "win_rate_score": 80.0,
-      "risk_per_share": 22.370000000000005
+      "risk_per_share": 38.85000000000002
     },
     "moving_averages": {
       "ema9": 824.26,
@@ -65876,28 +65876,28 @@
       "stochastic": 65.0
     },
     "volatility": {
-      "atr": 14.91,
-      "bb_upper": 845.79,
+      "atr": 25.9,
+      "bb_upper": 867.77,
       "bb_mid": 815.97,
-      "bb_lower": 786.15,
-      "bb_bandwidth": 7.31
+      "bb_lower": 764.17,
+      "bb_bandwidth": 12.7
     },
     "pivots": {
-      "pivot": 828.4,
-      "r1": 828.4,
-      "r2": 828.4,
-      "r3": 828.4,
-      "s1": 828.4,
-      "s2": 828.4,
-      "s3": 828.4
+      "pivot": 827.5,
+      "r1": 840.9,
+      "r2": 853.4,
+      "r3": 866.8,
+      "s1": 815.0,
+      "s2": 801.6,
+      "s3": 789.1
     },
     "fibonacci": {
-      "fib_236": 874.46,
-      "fib_382": 826.08,
-      "fib_500": 786.98,
-      "fib_618": 747.88,
-      "fib_786": 692.21,
-      "fib_1618": 1157.44
+      "fib_236": 945.43,
+      "fib_382": 920.33,
+      "fib_500": 900.05,
+      "fib_618": 879.77,
+      "fib_786": 850.89,
+      "fib_1618": 1092.23
     },
     "timeframes": {
       "15M": {
@@ -65925,7 +65925,128 @@
       "score": 80.0,
       "badge": "High Institutional Confluence"
     },
-    "candles": [],
+    "candles": [
+      {
+        "date": "2026-11-30",
+        "open": 918.0,
+        "high": 945.0,
+        "low": 910.05,
+        "close": 927.7,
+        "volume": 195371
+      },
+      {
+        "date": "2026-12-01",
+        "open": 939.35,
+        "high": 946.0,
+        "low": 927.7,
+        "close": 940.95,
+        "volume": 147134
+      },
+      {
+        "date": "2026-12-02",
+        "open": 945.95,
+        "high": 946.55,
+        "low": 919.85,
+        "close": 938.65,
+        "volume": 100909
+      },
+      {
+        "date": "2026-12-03",
+        "open": 950.0,
+        "high": 952.9,
+        "low": 932.9,
+        "close": 940.55,
+        "volume": 87768
+      },
+      {
+        "date": "2026-12-04",
+        "open": 945.0,
+        "high": 986.0,
+        "low": 929.1,
+        "close": 963.35,
+        "volume": 253825
+      },
+      {
+        "date": "2026-12-07",
+        "open": 967.0,
+        "high": 981.9,
+        "low": 944.1,
+        "close": 958.55,
+        "volume": 178730
+      },
+      {
+        "date": "2026-12-08",
+        "open": 950.0,
+        "high": 967.45,
+        "low": 927.1,
+        "close": 932.15,
+        "volume": 122302
+      },
+      {
+        "date": "2026-12-09",
+        "open": 937.9,
+        "high": 948.05,
+        "low": 909.0,
+        "close": 911.9,
+        "volume": 163488
+      },
+      {
+        "date": "2026-12-10",
+        "open": 910.0,
+        "high": 924.8,
+        "low": 900.0,
+        "close": 910.35,
+        "volume": 74861
+      },
+      {
+        "date": "2026-12-11",
+        "open": 905.0,
+        "high": 905.0,
+        "low": 881.0,
+        "close": 886.7,
+        "volume": 83606
+      },
+      {
+        "date": "2026-12-14",
+        "open": 896.9,
+        "high": 898.9,
+        "low": 872.0,
+        "close": 877.1,
+        "volume": 112856
+      },
+      {
+        "date": "2026-12-15",
+        "open": 876.5,
+        "high": 887.3,
+        "low": 843.0,
+        "close": 859.2,
+        "volume": 217312
+      },
+      {
+        "date": "2026-12-16",
+        "open": 854.0,
+        "high": 878.6,
+        "low": 841.05,
+        "close": 844.0,
+        "volume": 105275
+      },
+      {
+        "date": "2026-12-17",
+        "open": 846.7,
+        "high": 858.0,
+        "low": 821.85,
+        "close": 828.75,
+        "volume": 366448
+      },
+      {
+        "date": "2026-12-18",
+        "open": 826.0,
+        "high": 840.0,
+        "low": 814.1,
+        "close": 828.4,
+        "volume": 114163
+      }
+    ],
     "radar": {
       "is_candidate": true,
       "is_perfect": false,
@@ -65936,7 +66057,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 106.2
+      "alpha_rank": 101.7
     }
   },
   {
