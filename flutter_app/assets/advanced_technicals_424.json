@@ -39766,22 +39766,22 @@
     "name": "Asian Paints Limited",
     "sector": "Diversified Industrial Manufacturing",
     "mcap_tier": "Large Cap",
-    "cmp": 2552.8,
-    "prev_close": 2552.8,
-    "day_change": 0.0,
-    "day_change_pct": 0.0,
-    "chg_5m_pct": 0.0,
-    "day_high": 2552.8,
-    "day_low": 2552.8,
-    "volume": 631571,
-    "avg_vol_20d": 631571,
-    "vol_ratio": 1.0,
+    "cmp": 2536.7,
+    "prev_close": 2559.4,
+    "day_change": -22.7,
+    "day_change_pct": -0.89,
+    "chg_5m_pct": -0.13,
+    "day_high": 2563.8,
+    "day_low": 2512.7,
+    "volume": 913726,
+    "avg_vol_20d": 832872,
+    "vol_ratio": 1.1,
     "vol_status": "NORMAL",
-    "high_52w": 2935.72,
-    "low_52w": 1914.6000000000001,
-    "dist_52w_high": -13.04,
-    "dist_52w_low": 33.33,
-    "tech_score": 73.0,
+    "high_52w": 2655.0,
+    "low_52w": 2508.3,
+    "dist_52w_high": -4.46,
+    "dist_52w_low": 1.13,
+    "tech_score": 79.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -39800,96 +39800,218 @@
     "streak_rev": 3,
     "latest_yoy_pat": 39.57,
     "latest_yoy_rev": 17.93,
-    "today_pe": 51.38,
-    "today_pb": 3.99,
+    "today_pe": 51.06,
+    "today_pb": 3.97,
     "today_peg": 1.26,
-    "mcap_cr": 244722.7,
+    "mcap_cr": 243179.3,
     "trade_blueprint": {
-      "entry_cmp": 2552.8,
-      "stop_loss": 2483.88,
-      "target_1": 2656.18,
-      "target_2": 2725.1,
-      "target_3": 2828.48,
+      "entry_cmp": 2536.7,
+      "stop_loss": 2460.05,
+      "target_1": 2651.67,
+      "target_2": 2728.32,
+      "target_3": 2843.3,
       "rr_ratio": 2.5,
-      "win_rate_score": 80.0,
-      "risk_per_share": 68.92000000000007
+      "win_rate_score": 88.0,
+      "risk_per_share": 76.64999999999964
     },
     "moving_averages": {
-      "ema9": 2540.04,
-      "ema20": 2514.51,
-      "ema50": 2450.69,
-      "ema100": 2386.87,
-      "sma200": 2297.52,
+      "ema9": 2524.02,
+      "ema20": 2498.65,
+      "ema50": 2435.23,
+      "ema100": 2371.81,
+      "sma200": 2283.03,
       "alignment": "Perfect Bullish Stack (9 > 20 > 50 > 200)"
     },
     "oscillators": {
-      "rsi": 29.8,
+      "rsi": 29.3,
       "macd_signal": "Bullish Crossover",
       "adx": 28.5,
       "stochastic": 65.0
     },
     "volatility": {
-      "atr": 45.95,
-      "bb_upper": 2606.41,
-      "bb_mid": 2514.51,
-      "bb_lower": 2422.61,
-      "bb_bandwidth": 7.31
+      "atr": 51.1,
+      "bb_upper": 2600.85,
+      "bb_mid": 2498.65,
+      "bb_lower": 2396.45,
+      "bb_bandwidth": 8.18
     },
     "pivots": {
-      "pivot": 2552.8,
-      "r1": 2552.8,
-      "r2": 2552.8,
-      "r3": 2552.8,
-      "s1": 2552.8,
-      "s2": 2552.8,
-      "s3": 2552.8
+      "pivot": 2537.73,
+      "r1": 2562.76,
+      "r2": 2588.83,
+      "r3": 2613.86,
+      "s1": 2511.66,
+      "s2": 2486.63,
+      "s3": 2460.56
     },
     "fibonacci": {
-      "fib_236": 2694.74,
-      "fib_382": 2545.65,
-      "fib_500": 2425.16,
-      "fib_618": 2304.67,
-      "fib_786": 2133.12,
-      "fib_1618": 3566.77
+      "fib_236": 2620.38,
+      "fib_382": 2598.96,
+      "fib_500": 2581.65,
+      "fib_618": 2564.34,
+      "fib_786": 2539.69,
+      "fib_1618": 2745.66
     },
     "timeframes": {
       "15M": {
         "trend": "Consolidating",
-        "rsi": 29.8,
+        "rsi": 29.3,
         "verdict": "Neutral"
       },
       "1H": {
         "trend": "Strong Bullish",
-        "rsi": 28.3,
+        "rsi": 27.8,
         "verdict": "Bullish"
       },
       "1D": {
         "trend": "Uptrend",
-        "rsi": 29.8,
+        "rsi": 29.3,
         "verdict": "Strong Buy"
       },
       "1W": {
         "trend": "Stage 2 Expansion",
-        "rsi": 31.8,
+        "rsi": 31.3,
         "verdict": "Multi-Month Bull"
       }
     },
     "confluence": {
-      "score": 80.0,
+      "score": 88.0,
       "badge": "High Institutional Confluence"
     },
-    "candles": [],
+    "candles": [
+      {
+        "date": "2026-11-30",
+        "open": 2532.6,
+        "high": 2607.7,
+        "low": 2532.6,
+        "close": 2546.1,
+        "volume": 3356066
+      },
+      {
+        "date": "2026-12-01",
+        "open": 2564.9,
+        "high": 2589.0,
+        "low": 2544.9,
+        "close": 2586.4,
+        "volume": 603250
+      },
+      {
+        "date": "2026-12-02",
+        "open": 2548.2,
+        "high": 2576.5,
+        "low": 2512.7,
+        "close": 2573.8,
+        "volume": 1392351
+      },
+      {
+        "date": "2026-12-03",
+        "open": 2573.8,
+        "high": 2586.8,
+        "low": 2559.0,
+        "close": 2586.8,
+        "volume": 668545
+      },
+      {
+        "date": "2026-12-04",
+        "open": 2600.0,
+        "high": 2620.6,
+        "low": 2569.9,
+        "close": 2576.3,
+        "volume": 535746
+      },
+      {
+        "date": "2026-12-07",
+        "open": 2560.0,
+        "high": 2582.1,
+        "low": 2541.7,
+        "close": 2553.0,
+        "volume": 307103
+      },
+      {
+        "date": "2026-12-08",
+        "open": 2572.1,
+        "high": 2643.6,
+        "low": 2570.9,
+        "close": 2599.6,
+        "volume": 1205606
+      },
+      {
+        "date": "2026-12-09",
+        "open": 2599.4,
+        "high": 2599.4,
+        "low": 2556.0,
+        "close": 2575.8,
+        "volume": 597881
+      },
+      {
+        "date": "2026-12-10",
+        "open": 2563.1,
+        "high": 2584.3,
+        "low": 2557.1,
+        "close": 2572.7,
+        "volume": 299941
+      },
+      {
+        "date": "2026-12-11",
+        "open": 2560.0,
+        "high": 2643.1,
+        "low": 2555.0,
+        "close": 2616.6,
+        "volume": 719468
+      },
+      {
+        "date": "2026-12-14",
+        "open": 2640.0,
+        "high": 2655.0,
+        "low": 2608.3,
+        "close": 2628.7,
+        "volume": 887873
+      },
+      {
+        "date": "2026-12-15",
+        "open": 2635.0,
+        "high": 2635.6,
+        "low": 2603.3,
+        "close": 2611.2,
+        "volume": 517501
+      },
+      {
+        "date": "2026-12-16",
+        "open": 2611.9,
+        "high": 2627.8,
+        "low": 2581.9,
+        "close": 2583.3,
+        "volume": 649636
+      },
+      {
+        "date": "2026-12-17",
+        "open": 2572.1,
+        "high": 2575.0,
+        "low": 2532.0,
+        "close": 2559.4,
+        "volume": 424492
+      },
+      {
+        "date": "2026-12-18",
+        "open": 2547.7,
+        "high": 2563.8,
+        "low": 2512.7,
+        "close": 2536.7,
+        "volume": 913726
+      }
+    ],
     "radar": {
       "is_candidate": true,
       "is_perfect": false,
       "is_swing": true,
       "is_intraday": false,
-      "win_rate_score": 80.0,
+      "win_rate_score": 88.0,
       "rr_ratio": 2.5,
       "reasons": [
+        "⛰️ Near 52W High (-4.46%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 106.2
+      "alpha_rank": 111.5
     }
   },
   {
@@ -104508,21 +104630,21 @@
     "sector": "Diversified Industrial Manufacturing",
     "mcap_tier": "Micro Cap",
     "cmp": 1717.6,
-    "prev_close": 1712.5,
-    "day_change": 5.1,
-    "day_change_pct": 0.3,
-    "chg_5m_pct": 0.04,
-    "day_high": 1749.5,
-    "day_low": 1697.0,
+    "prev_close": 1717.6,
+    "day_change": 0.0,
+    "day_change_pct": 0.0,
+    "chg_5m_pct": 0.0,
+    "day_high": 1717.6,
+    "day_low": 1717.6,
     "volume": 24510,
-    "avg_vol_20d": 40944,
-    "vol_ratio": 0.6,
+    "avg_vol_20d": 24510,
+    "vol_ratio": 1.0,
     "vol_status": "NORMAL",
-    "high_52w": 1835.0,
-    "low_52w": 1605.0,
-    "dist_52w_high": -6.4,
-    "dist_52w_low": 7.02,
-    "tech_score": 71.0,
+    "high_52w": 1975.2399999999998,
+    "low_52w": 1288.1999999999998,
+    "dist_52w_high": -13.04,
+    "dist_52w_low": 33.33,
+    "tech_score": 70.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -104547,13 +104669,13 @@
     "mcap_cr": 3440.6,
     "trade_blueprint": {
       "entry_cmp": 1717.6,
-      "stop_loss": 1638.85,
-      "target_1": 1835.72,
-      "target_2": 1914.47,
-      "target_3": 2032.6,
+      "stop_loss": 1671.22,
+      "target_1": 1787.17,
+      "target_2": 1833.55,
+      "target_3": 1903.12,
       "rr_ratio": 2.5,
-      "win_rate_score": 83.0,
-      "risk_per_share": 78.75
+      "win_rate_score": 75.0,
+      "risk_per_share": 46.37999999999988
     },
     "moving_averages": {
       "ema9": 1709.01,
@@ -104564,195 +104686,73 @@
       "alignment": "Perfect Bullish Stack (9 > 20 > 50 > 200)"
     },
     "oscillators": {
-      "rsi": 34.1,
+      "rsi": 33.9,
       "macd_signal": "Bullish Crossover",
       "adx": 28.5,
       "stochastic": 65.0
     },
     "volatility": {
-      "atr": 52.5,
-      "bb_upper": 1796.84,
+      "atr": 30.92,
+      "bb_upper": 1753.68,
       "bb_mid": 1691.84,
-      "bb_lower": 1586.84,
-      "bb_bandwidth": 12.41
+      "bb_lower": 1630.0,
+      "bb_bandwidth": 7.31
     },
     "pivots": {
-      "pivot": 1721.37,
-      "r1": 1745.74,
-      "r2": 1773.87,
-      "r3": 1798.24,
-      "s1": 1693.24,
-      "s2": 1668.87,
-      "s3": 1640.74
+      "pivot": 1717.6,
+      "r1": 1717.6,
+      "r2": 1717.6,
+      "r3": 1717.6,
+      "s1": 1717.6,
+      "s2": 1717.6,
+      "s3": 1717.6
     },
     "fibonacci": {
-      "fib_236": 1780.72,
-      "fib_382": 1747.14,
-      "fib_500": 1720.0,
-      "fib_618": 1692.86,
-      "fib_786": 1654.22,
-      "fib_1618": 1977.14
+      "fib_236": 1813.1,
+      "fib_382": 1712.79,
+      "fib_500": 1631.72,
+      "fib_618": 1550.65,
+      "fib_786": 1435.23,
+      "fib_1618": 2399.83
     },
     "timeframes": {
       "15M": {
-        "trend": "Bullish",
-        "rsi": 34.1,
-        "verdict": "Bullish Breakout"
+        "trend": "Consolidating",
+        "rsi": 33.9,
+        "verdict": "Neutral"
       },
       "1H": {
         "trend": "Strong Bullish",
-        "rsi": 32.6,
+        "rsi": 32.4,
         "verdict": "Bullish"
       },
       "1D": {
         "trend": "Uptrend",
-        "rsi": 34.1,
-        "verdict": "Strong Buy"
+        "rsi": 33.9,
+        "verdict": "Buy"
       },
       "1W": {
         "trend": "Stage 2 Expansion",
-        "rsi": 36.1,
+        "rsi": 35.9,
         "verdict": "Multi-Month Bull"
       }
     },
     "confluence": {
-      "score": 83.0,
+      "score": 75.0,
       "badge": "High Institutional Confluence"
     },
-    "candles": [
-      {
-        "date": "2026-11-30",
-        "open": 1690.0,
-        "high": 1774.0,
-        "low": 1678.1,
-        "close": 1739.5,
-        "volume": 50063
-      },
-      {
-        "date": "2026-12-01",
-        "open": 1739.5,
-        "high": 1771.8,
-        "low": 1739.5,
-        "close": 1757.2,
-        "volume": 20511
-      },
-      {
-        "date": "2026-12-02",
-        "open": 1740.0,
-        "high": 1750.0,
-        "low": 1702.0,
-        "close": 1711.5,
-        "volume": 13407
-      },
-      {
-        "date": "2026-12-03",
-        "open": 1711.5,
-        "high": 1745.3,
-        "low": 1711.5,
-        "close": 1721.1,
-        "volume": 14760
-      },
-      {
-        "date": "2026-12-04",
-        "open": 1715.0,
-        "high": 1749.0,
-        "low": 1682.2,
-        "close": 1722.8,
-        "volume": 19033
-      },
-      {
-        "date": "2026-12-07",
-        "open": 1712.0,
-        "high": 1725.0,
-        "low": 1700.0,
-        "close": 1711.4,
-        "volume": 11976
-      },
-      {
-        "date": "2026-12-08",
-        "open": 1714.9,
-        "high": 1835.0,
-        "low": 1714.9,
-        "close": 1776.1,
-        "volume": 100070
-      },
-      {
-        "date": "2026-12-09",
-        "open": 1790.5,
-        "high": 1790.5,
-        "low": 1725.0,
-        "close": 1727.9,
-        "volume": 13697
-      },
-      {
-        "date": "2026-12-10",
-        "open": 1720.0,
-        "high": 1758.0,
-        "low": 1700.0,
-        "close": 1706.2,
-        "volume": 13626
-      },
-      {
-        "date": "2026-12-11",
-        "open": 1695.0,
-        "high": 1740.0,
-        "low": 1678.6,
-        "close": 1714.8,
-        "volume": 13023
-      },
-      {
-        "date": "2026-12-14",
-        "open": 1725.0,
-        "high": 1741.8,
-        "low": 1702.7,
-        "close": 1720.9,
-        "volume": 9490
-      },
-      {
-        "date": "2026-12-15",
-        "open": 1744.0,
-        "high": 1785.0,
-        "low": 1722.0,
-        "close": 1738.0,
-        "volume": 37911
-      },
-      {
-        "date": "2026-12-16",
-        "open": 1732.6,
-        "high": 1743.9,
-        "low": 1702.1,
-        "close": 1710.9,
-        "volume": 19357
-      },
-      {
-        "date": "2026-12-17",
-        "open": 1712.4,
-        "high": 1729.9,
-        "low": 1701.0,
-        "close": 1712.5,
-        "volume": 12268
-      },
-      {
-        "date": "2026-12-18",
-        "open": 1726.0,
-        "high": 1749.5,
-        "low": 1697.0,
-        "close": 1717.6,
-        "volume": 24510
-      }
-    ],
+    "candles": [],
     "radar": {
       "is_candidate": true,
       "is_perfect": false,
       "is_swing": true,
       "is_intraday": false,
-      "win_rate_score": 83.0,
+      "win_rate_score": 75.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "⛰️ Near 52W High (-6.4%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 102.8
+      "alpha_rank": 103.8
     }
   },
   {
