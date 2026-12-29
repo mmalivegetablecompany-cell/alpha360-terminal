@@ -23274,21 +23274,21 @@
     "name": "Eternal Limited",
     "sector": "Retail, Apparel & Consumer Brands",
     "mcap_tier": "Large Cap",
-    "cmp": 411.0,
+    "cmp": 412.0,
     "prev_close": 411.75,
-    "day_change": -0.75,
-    "day_change_pct": -0.18,
-    "chg_5m_pct": -0.03,
+    "day_change": 0.25,
+    "day_change_pct": 0.06,
+    "chg_5m_pct": 0.01,
     "day_high": 413.6,
     "day_low": 407.05,
-    "volume": 231992,
-    "avg_vol_20d": 1255821,
-    "vol_ratio": 0.18,
+    "volume": 235926,
+    "avg_vol_20d": 1256017,
+    "vol_ratio": 0.19,
     "vol_status": "NORMAL",
     "high_52w": 414.0,
     "low_52w": 363.35,
-    "dist_52w_high": -0.72,
-    "dist_52w_low": 13.11,
+    "dist_52w_high": -0.48,
+    "dist_52w_low": 13.39,
     "tech_score": 76.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
@@ -23308,49 +23308,49 @@
     "streak_rev": 7,
     "latest_yoy_pat": 268.0,
     "latest_yoy_rev": 182.0,
-    "today_pe": 893.48,
-    "today_pb": 12.15,
+    "today_pe": 895.65,
+    "today_pb": 12.18,
     "today_peg": 2.6,
-    "mcap_cr": 378341.7,
+    "mcap_cr": 379262.2,
     "trade_blueprint": {
-      "entry_cmp": 411.0,
-      "stop_loss": 399.9,
-      "target_1": 427.65,
-      "target_2": 438.75,
-      "target_3": 455.4,
+      "entry_cmp": 412.0,
+      "stop_loss": 400.87,
+      "target_1": 428.69,
+      "target_2": 439.82,
+      "target_3": 456.52,
       "rr_ratio": 2.5,
       "win_rate_score": 98.5,
-      "risk_per_share": 11.100000000000023
+      "risk_per_share": 11.129999999999995
     },
     "moving_averages": {
-      "ema9": 408.94,
-      "ema20": 404.83,
-      "ema50": 394.56,
-      "ema100": 384.29,
-      "sma200": 369.9,
+      "ema9": 409.94,
+      "ema20": 405.82,
+      "ema50": 395.52,
+      "ema100": 385.22,
+      "sma200": 370.8,
       "alignment": "Perfect Bullish Stack (9 > 20 > 50 > 200)"
     },
     "oscillators": {
-      "rsi": 55.9,
+      "rsi": 56.0,
       "macd_signal": "Bullish Crossover",
       "adx": 28.5,
       "stochastic": 65.0
     },
     "volatility": {
-      "atr": 7.4,
-      "bb_upper": 419.63,
-      "bb_mid": 404.83,
-      "bb_lower": 390.03,
+      "atr": 7.42,
+      "bb_upper": 420.66,
+      "bb_mid": 405.82,
+      "bb_lower": 390.98,
       "bb_bandwidth": 7.31
     },
     "pivots": {
-      "pivot": 410.55,
-      "r1": 414.05,
-      "r2": 417.1,
-      "r3": 420.6,
-      "s1": 407.5,
-      "s2": 404.0,
-      "s3": 400.95
+      "pivot": 410.88,
+      "r1": 414.71,
+      "r2": 417.43,
+      "r3": 421.26,
+      "s1": 408.16,
+      "s2": 404.33,
+      "s3": 401.61
     },
     "fibonacci": {
       "fib_236": 402.05,
@@ -23362,23 +23362,23 @@
     },
     "timeframes": {
       "15M": {
-        "trend": "Consolidating",
-        "rsi": 55.9,
-        "verdict": "Neutral"
+        "trend": "Bullish",
+        "rsi": 56.0,
+        "verdict": "Bullish Breakout"
       },
       "1H": {
         "trend": "Strong Bullish",
-        "rsi": 54.4,
+        "rsi": 54.5,
         "verdict": "Bullish"
       },
       "1D": {
         "trend": "Uptrend",
-        "rsi": 55.9,
+        "rsi": 56.0,
         "verdict": "Strong Buy"
       },
       "1W": {
         "trend": "Stage 2 Expansion",
-        "rsi": 57.9,
+        "rsi": 58.0,
         "verdict": "Multi-Month Bull"
       }
     },
@@ -23504,8 +23504,8 @@
         "open": 411.75,
         "high": 413.6,
         "low": 407.05,
-        "close": 411.0,
-        "volume": 231992
+        "close": 412.0,
+        "volume": 235926
       }
     ],
     "radar": {
@@ -23516,11 +23516,11 @@
       "win_rate_score": 98.5,
       "rr_ratio": 2.5,
       "reasons": [
-        "⛰️ Near 52W High (-0.72%)",
-        "📈 RSI Sweet Spot (55.9)",
+        "⛰️ Near 52W High (-0.48%)",
+        "📈 RSI Sweet Spot (56.0)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 105.3
+      "alpha_rank": 105.4
     }
   },
   {
@@ -45791,21 +45791,21 @@
     "name": "National Securities Depository Ltd",
     "sector": "Capital Markets & Exchanges",
     "mcap_tier": "Small Cap",
-    "cmp": 725.4,
+    "cmp": 728.0,
     "prev_close": 736.45,
-    "day_change": -11.05,
-    "day_change_pct": -1.5,
-    "chg_5m_pct": -0.22,
+    "day_change": -8.45,
+    "day_change_pct": -1.15,
+    "chg_5m_pct": -0.17,
     "day_high": 746.0,
     "day_low": 725.35,
-    "volume": 360435,
-    "avg_vol_20d": 398977,
+    "volume": 360883,
+    "avg_vol_20d": 399000,
     "vol_ratio": 0.9,
     "vol_status": "NORMAL",
     "high_52w": 805.0,
     "low_52w": 725.35,
-    "dist_52w_high": -9.89,
-    "dist_52w_low": 0.01,
+    "dist_52w_high": -9.57,
+    "dist_52w_low": 0.37,
     "tech_score": 72.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
@@ -45825,49 +45825,49 @@
     "streak_rev": 7,
     "latest_yoy_pat": 18.94,
     "latest_yoy_rev": 19.05,
-    "today_pe": 89.33,
-    "today_pb": 7.84,
+    "today_pe": 89.66,
+    "today_pb": 7.87,
     "today_peg": 5.3,
-    "mcap_cr": 14505.3,
+    "mcap_cr": 14557.3,
     "trade_blueprint": {
-      "entry_cmp": 725.4,
-      "stop_loss": 694.42,
-      "target_1": 771.87,
-      "target_2": 802.85,
-      "target_3": 849.32,
+      "entry_cmp": 728.0,
+      "stop_loss": 697.02,
+      "target_1": 774.47,
+      "target_2": 805.45,
+      "target_3": 851.92,
       "rr_ratio": 2.5,
       "win_rate_score": 80.0,
       "risk_per_share": 30.980000000000018
     },
     "moving_averages": {
-      "ema9": 721.77,
-      "ema20": 714.52,
-      "ema50": 696.38,
-      "ema100": 678.25,
-      "sma200": 652.86,
+      "ema9": 724.36,
+      "ema20": 717.08,
+      "ema50": 698.88,
+      "ema100": 680.68,
+      "sma200": 655.2,
       "alignment": "Perfect Bullish Stack (9 > 20 > 50 > 200)"
     },
     "oscillators": {
-      "rsi": 50.1,
+      "rsi": 50.3,
       "macd_signal": "Bullish Crossover",
       "adx": 28.5,
       "stochastic": 65.0
     },
     "volatility": {
       "atr": 20.65,
-      "bb_upper": 755.82,
-      "bb_mid": 714.52,
-      "bb_lower": 673.22,
-      "bb_bandwidth": 11.56
+      "bb_upper": 758.38,
+      "bb_mid": 717.08,
+      "bb_lower": 675.78,
+      "bb_bandwidth": 11.52
     },
     "pivots": {
-      "pivot": 732.25,
-      "r1": 739.15,
-      "r2": 752.9,
-      "r3": 759.8,
-      "s1": 718.5,
-      "s2": 711.6,
-      "s3": 697.85
+      "pivot": 733.12,
+      "r1": 740.89,
+      "r2": 753.77,
+      "r3": 761.54,
+      "s1": 720.24,
+      "s2": 712.47,
+      "s3": 699.59
     },
     "fibonacci": {
       "fib_236": 786.2,
@@ -45880,22 +45880,22 @@
     "timeframes": {
       "15M": {
         "trend": "Consolidating",
-        "rsi": 50.1,
+        "rsi": 50.3,
         "verdict": "Neutral"
       },
       "1H": {
         "trend": "Strong Bullish",
-        "rsi": 48.6,
+        "rsi": 48.8,
         "verdict": "Bullish"
       },
       "1D": {
         "trend": "Uptrend",
-        "rsi": 50.1,
+        "rsi": 50.3,
         "verdict": "Strong Buy"
       },
       "1W": {
         "trend": "Stage 2 Expansion",
-        "rsi": 52.1,
+        "rsi": 52.3,
         "verdict": "Multi-Month Bull"
       }
     },
@@ -46021,8 +46021,8 @@
         "open": 735.0,
         "high": 746.0,
         "low": 725.35,
-        "close": 725.4,
-        "volume": 360435
+        "close": 728.0,
+        "volume": 360883
       }
     ],
     "radar": {
@@ -63446,11 +63446,11 @@
     "name": "Turtlemint Fintech Solutions Limited",
     "sector": "IT, Software & Cloud Technologies",
     "mcap_tier": "Small Cap",
-    "cmp": 54.65,
+    "cmp": 55.29,
     "prev_close": 55.99,
-    "day_change": -1.34,
-    "day_change_pct": -2.39,
-    "chg_5m_pct": -0.36,
+    "day_change": -0.7,
+    "day_change_pct": -1.25,
+    "chg_5m_pct": -0.19,
     "day_high": 55.9,
     "day_low": 54.5,
     "volume": 23326,
@@ -63459,8 +63459,8 @@
     "vol_status": "NORMAL",
     "high_52w": 69.0,
     "low_52w": 53.2,
-    "dist_52w_high": -20.8,
-    "dist_52w_low": 2.73,
+    "dist_52w_high": -19.87,
+    "dist_52w_low": 3.93,
     "tech_score": 78.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
@@ -63480,49 +63480,49 @@
     "streak_rev": 7,
     "latest_yoy_pat": 18.94,
     "latest_yoy_rev": 19.05,
-    "today_pe": 6.73,
-    "today_pb": 1.38,
+    "today_pe": 6.81,
+    "today_pb": 1.4,
     "today_peg": 0.91,
-    "mcap_cr": 4855.1,
+    "mcap_cr": 4911.9,
     "trade_blueprint": {
-      "entry_cmp": 54.65,
-      "stop_loss": 52.55,
-      "target_1": 57.8,
-      "target_2": 59.9,
-      "target_3": 63.05,
+      "entry_cmp": 55.29,
+      "stop_loss": 53.19,
+      "target_1": 58.44,
+      "target_2": 60.54,
+      "target_3": 63.69,
       "rr_ratio": 2.5,
       "win_rate_score": 92.0,
       "risk_per_share": 2.1000000000000014
     },
     "moving_averages": {
-      "ema9": 54.38,
-      "ema20": 53.83,
-      "ema50": 52.46,
-      "ema100": 51.1,
-      "sma200": 49.19,
+      "ema9": 55.01,
+      "ema20": 54.46,
+      "ema50": 53.08,
+      "ema100": 51.7,
+      "sma200": 49.76,
       "alignment": "Perfect Bullish Stack (9 > 20 > 50 > 200)"
     },
     "oscillators": {
-      "rsi": 52.0,
+      "rsi": 52.6,
       "macd_signal": "Bullish Crossover",
       "adx": 28.5,
       "stochastic": 65.0
     },
     "volatility": {
       "atr": 1.4,
-      "bb_upper": 56.63,
-      "bb_mid": 53.83,
-      "bb_lower": 51.03,
-      "bb_bandwidth": 10.4
+      "bb_upper": 57.26,
+      "bb_mid": 54.46,
+      "bb_lower": 51.66,
+      "bb_bandwidth": 10.28
     },
     "pivots": {
-      "pivot": 55.02,
-      "r1": 55.54,
-      "r2": 56.42,
-      "r3": 56.94,
-      "s1": 54.14,
-      "s2": 53.62,
-      "s3": 52.74
+      "pivot": 55.23,
+      "r1": 55.96,
+      "r2": 56.63,
+      "r3": 57.36,
+      "s1": 54.56,
+      "s2": 53.83,
+      "s3": 53.16
     },
     "fibonacci": {
       "fib_236": 65.27,
@@ -63535,22 +63535,22 @@
     "timeframes": {
       "15M": {
         "trend": "Consolidating",
-        "rsi": 52.0,
+        "rsi": 52.6,
         "verdict": "Neutral"
       },
       "1H": {
         "trend": "Strong Bullish",
-        "rsi": 50.5,
+        "rsi": 51.1,
         "verdict": "Bullish"
       },
       "1D": {
         "trend": "Uptrend",
-        "rsi": 52.0,
+        "rsi": 52.6,
         "verdict": "Strong Buy"
       },
       "1W": {
         "trend": "Stage 2 Expansion",
-        "rsi": 54.0,
+        "rsi": 54.6,
         "verdict": "Multi-Month Bull"
       }
     },
@@ -63676,7 +63676,7 @@
         "open": 54.5,
         "high": 55.9,
         "low": 54.5,
-        "close": 54.65,
+        "close": 55.29,
         "volume": 23326
       }
     ],
@@ -103489,11 +103489,11 @@
     "name": "KNR Constructions Ltd",
     "sector": "Infrastructure, EPC & Ports",
     "mcap_tier": "Micro Cap",
-    "cmp": 94.75,
+    "cmp": 94.6,
     "prev_close": 94.05,
-    "day_change": 0.7,
-    "day_change_pct": 0.74,
-    "chg_5m_pct": 0.11,
+    "day_change": 0.55,
+    "day_change_pct": 0.58,
+    "chg_5m_pct": 0.09,
     "day_high": 95.75,
     "day_low": 92.8,
     "volume": 57012,
@@ -103502,8 +103502,8 @@
     "vol_status": "NORMAL",
     "high_52w": 103.89,
     "low_52w": 92.7,
-    "dist_52w_high": -8.8,
-    "dist_52w_low": 2.21,
+    "dist_52w_high": -8.94,
+    "dist_52w_low": 2.05,
     "tech_score": 72.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
@@ -103523,49 +103523,49 @@
     "streak_rev": 0,
     "latest_yoy_pat": -34.15,
     "latest_yoy_rev": -4.08,
-    "today_pe": 6.75,
-    "today_pb": 0.54,
+    "today_pe": 6.74,
+    "today_pb": 0.53,
     "today_peg": 4.26,
-    "mcap_cr": 2664.7,
+    "mcap_cr": 2660.5,
     "trade_blueprint": {
-      "entry_cmp": 94.75,
-      "stop_loss": 90.33,
-      "target_1": 101.38,
-      "target_2": 105.8,
-      "target_3": 112.43,
+      "entry_cmp": 94.6,
+      "stop_loss": 90.17,
+      "target_1": 101.24,
+      "target_2": 105.67,
+      "target_3": 112.32,
       "rr_ratio": 2.5,
       "win_rate_score": 75.0,
-      "risk_per_share": 4.420000000000002
+      "risk_per_share": 4.429999999999993
     },
     "moving_averages": {
-      "ema9": 94.28,
-      "ema20": 93.33,
-      "ema50": 90.96,
-      "ema100": 88.59,
-      "sma200": 85.28,
+      "ema9": 94.13,
+      "ema20": 93.18,
+      "ema50": 90.82,
+      "ema100": 88.45,
+      "sma200": 85.14,
       "alignment": "Perfect Bullish Stack (9 > 20 > 50 > 200)"
     },
     "oscillators": {
-      "rsi": 47.2,
+      "rsi": 47.1,
       "macd_signal": "Bullish Crossover",
       "adx": 28.5,
       "stochastic": 65.0
     },
     "volatility": {
       "atr": 2.95,
-      "bb_upper": 99.23,
-      "bb_mid": 93.33,
-      "bb_lower": 87.43,
-      "bb_bandwidth": 12.64
+      "bb_upper": 99.08,
+      "bb_mid": 93.18,
+      "bb_lower": 87.28,
+      "bb_bandwidth": 12.66
     },
     "pivots": {
-      "pivot": 94.43,
-      "r1": 96.06,
-      "r2": 97.38,
-      "r3": 99.01,
-      "s1": 93.11,
-      "s2": 91.48,
-      "s3": 90.16
+      "pivot": 94.38,
+      "r1": 95.96,
+      "r2": 97.33,
+      "r3": 98.91,
+      "s1": 93.01,
+      "s2": 91.43,
+      "s3": 90.06
     },
     "fibonacci": {
       "fib_236": 101.25,
@@ -103578,22 +103578,22 @@
     "timeframes": {
       "15M": {
         "trend": "Bullish",
-        "rsi": 47.2,
+        "rsi": 47.1,
         "verdict": "Bullish Breakout"
       },
       "1H": {
         "trend": "Strong Bullish",
-        "rsi": 45.7,
+        "rsi": 45.6,
         "verdict": "Bullish"
       },
       "1D": {
         "trend": "Uptrend",
-        "rsi": 47.2,
+        "rsi": 47.1,
         "verdict": "Buy"
       },
       "1W": {
         "trend": "Stage 2 Expansion",
-        "rsi": 49.2,
+        "rsi": 49.1,
         "verdict": "Multi-Month Bull"
       }
     },
@@ -103719,7 +103719,7 @@
         "open": 93.85,
         "high": 95.75,
         "low": 92.8,
-        "close": 94.75,
+        "close": 94.6,
         "volume": 57012
       }
     ],
