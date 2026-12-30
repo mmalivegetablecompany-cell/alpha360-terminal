@@ -312,7 +312,7 @@
       "day_high": 232.2,
       "day_low": 223.0,
       "volume": 1317986,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -5.45,
     "day_change_pct": -2.36,
@@ -684,7 +684,7 @@
       "day_high": 579.7,
       "day_low": 558.0,
       "volume": 1216852,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 7.45,
     "day_change_pct": 1.32,
@@ -1040,7 +1040,7 @@
       "day_high": 1635.0,
       "day_low": 1575.1,
       "volume": 1059149,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 38.8,
     "day_change_pct": 2.46,
@@ -1371,7 +1371,7 @@
       "day_high": 294.4,
       "day_low": 281.4,
       "volume": 23282,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -8.2,
     "day_change_pct": -2.81,
@@ -1742,8 +1742,8 @@
       "day_change_pct": -0.09,
       "day_high": 526.9,
       "day_low": 512.5,
-      "volume": 1865405,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1772070,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.45,
     "day_change_pct": -0.09,
@@ -1751,7 +1751,7 @@
     "month_change_pct": 0.73,
     "day_high": 526.9,
     "day_low": 512.5,
-    "volume": 1865405,
+    "volume": 1772070,
     "sub_industry": "Mining, Steel & Non-Ferrous Metals",
     "macro_sector": "Basic Materials",
     "book_value": 163.1,
@@ -2114,8 +2114,8 @@
       "day_change_pct": -1.83,
       "day_high": 1659.0,
       "day_low": 1612.0,
-      "volume": 12991680,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 8988582,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -30.1,
     "day_change_pct": -1.83,
@@ -2123,7 +2123,7 @@
     "month_change_pct": -1.19,
     "day_high": 1659.0,
     "day_low": 1612.0,
-    "volume": 12991680,
+    "volume": 8988582,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 857.22,
@@ -2487,7 +2487,7 @@
       "day_high": 222.05,
       "day_low": 206.0,
       "volume": 1167745,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -10.1,
     "day_change_pct": -4.61,
@@ -2859,7 +2859,7 @@
       "day_high": 1609.7,
       "day_low": 1498.3,
       "volume": 865359,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -71.3,
     "day_change_pct": -4.48,
@@ -3190,7 +3190,7 @@
       "day_high": 547.95,
       "day_low": 525.0,
       "volume": 48993,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 1.0,
     "day_change_pct": 0.19,
@@ -3562,7 +3562,7 @@
       "day_high": 1008.2,
       "day_low": 922.6,
       "volume": 1299167,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -62.9,
     "day_change_pct": -6.3,
@@ -3933,8 +3933,8 @@
       "day_change_pct": 4.12,
       "day_high": 745.0,
       "day_low": 716.75,
-      "volume": 19114197,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 16546322,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 29.5,
     "day_change_pct": 4.12,
@@ -3942,7 +3942,7 @@
     "month_change_pct": 17.44,
     "day_high": 745.0,
     "day_low": 716.75,
-    "volume": 19114197,
+    "volume": 16546322,
     "sub_industry": "Hyperlocal Delivery & Quick Commerce",
     "macro_sector": "Consumer Tech",
     "book_value": 52.69,
@@ -4306,7 +4306,7 @@
       "day_high": 838.9,
       "day_low": 810.6,
       "volume": 594438,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.6,
     "day_change_pct": -0.07,
@@ -4661,8 +4661,8 @@
       "day_change_pct": -0.78,
       "day_high": 706.8,
       "day_low": 684.05,
-      "volume": 2277862,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 2267190,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -5.45,
     "day_change_pct": -0.78,
@@ -4670,7 +4670,7 @@
     "month_change_pct": -5.09,
     "day_high": 706.8,
     "day_low": 684.05,
-    "volume": 2277862,
+    "volume": 2267190,
     "sub_industry": "Renewable Energy / Solar",
     "macro_sector": "Renewable Energy & Green Power",
     "book_value": 95.62,
@@ -5017,8 +5017,8 @@
       "day_change_pct": -1.53,
       "day_high": 3876.4,
       "day_low": 3780.0,
-      "volume": 3143462,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 2823903,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -59.2,
     "day_change_pct": -1.53,
@@ -5026,7 +5026,7 @@
     "month_change_pct": 20.27,
     "day_high": 3876.4,
     "day_low": 3780.0,
-    "volume": 3143462,
+    "volume": 2823903,
     "sub_industry": "Capital Markets & Exchanges",
     "macro_sector": "Capital Markets & Exchanges",
     "book_value": 165.34,
@@ -5373,8 +5373,8 @@
       "day_change_pct": -5.94,
       "day_high": 11777.0,
       "day_low": 10457.0,
-      "volume": 4191712,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 4172714,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -720.0,
     "day_change_pct": -5.94,
@@ -5382,7 +5382,7 @@
     "month_change_pct": 0.16,
     "day_high": 11777.0,
     "day_low": 10457.0,
-    "volume": 4191712,
+    "volume": 4172714,
     "sub_industry": "Consumer Electronics & EMS",
     "macro_sector": "Consumer Electronics & EMS",
     "book_value": 897.73,
@@ -5746,7 +5746,7 @@
       "day_high": 336.45,
       "day_low": 326.1,
       "volume": 63211,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -7.3,
     "day_change_pct": -2.18,
@@ -6117,8 +6117,8 @@
       "day_change_pct": -2.96,
       "day_high": 906.2,
       "day_low": 873.35,
-      "volume": 10269423,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 10265235,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -26.65,
     "day_change_pct": -2.96,
@@ -6126,7 +6126,7 @@
     "month_change_pct": -3.63,
     "day_high": 906.2,
     "day_low": 873.35,
-    "volume": 10269423,
+    "volume": 10265235,
     "sub_industry": "Non-Ferrous Metals (Aluminium & Copper)",
     "macro_sector": "Metals, Mining & Steel",
     "book_value": 615.28,
@@ -6490,7 +6490,7 @@
       "day_high": 1601.8,
       "day_low": 1555.1,
       "volume": 102449,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -22.4,
     "day_change_pct": -1.42,
@@ -6862,7 +6862,7 @@
       "day_high": 371.85,
       "day_low": 345.25,
       "volume": 9510568,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -23.1,
     "day_change_pct": -6.22,
@@ -7234,7 +7234,7 @@
       "day_high": 672.9,
       "day_low": 641.9,
       "volume": 56721,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.15,
     "day_change_pct": -0.64,
@@ -7606,7 +7606,7 @@
       "day_high": 1565.0,
       "day_low": 1525.7,
       "volume": 120971,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -22.9,
     "day_change_pct": -1.47,
@@ -7978,7 +7978,7 @@
       "day_high": 2245.0,
       "day_low": 2200.0,
       "volume": 118001,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 12.9,
     "day_change_pct": 0.58,
@@ -8350,7 +8350,7 @@
       "day_high": 386.2,
       "day_low": 354.35,
       "volume": 2044812,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 1.0,
     "day_change_pct": 0.28,
@@ -8722,7 +8722,7 @@
       "day_high": 918.8,
       "day_low": 873.3,
       "volume": 1112238,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 1.4,
     "day_change_pct": 0.15,
@@ -9094,7 +9094,7 @@
       "day_high": 4215.6,
       "day_low": 4042.6,
       "volume": 123989,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -100.3,
     "day_change_pct": -2.41,
@@ -9466,7 +9466,7 @@
       "day_high": 1188.0,
       "day_low": 1129.6,
       "volume": 1780429,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 32.3,
     "day_change_pct": 2.87,
@@ -9838,7 +9838,7 @@
       "day_high": 503.15,
       "day_low": 470.35,
       "volume": 450921,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -24.3,
     "day_change_pct": -4.89,
@@ -10210,7 +10210,7 @@
       "day_high": 590.0,
       "day_low": 558.25,
       "volume": 2789506,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.5,
     "day_change_pct": -0.77,
@@ -10581,8 +10581,8 @@
       "day_change_pct": 1.91,
       "day_high": 2310.0,
       "day_low": 2230.4,
-      "volume": 3329308,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 3182635,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 43.0,
     "day_change_pct": 1.91,
@@ -10590,7 +10590,7 @@
     "month_change_pct": 7.38,
     "day_high": 2310.0,
     "day_low": 2230.4,
-    "volume": 3329308,
+    "volume": 3182635,
     "sub_industry": "Enterprise Software & Cloud",
     "macro_sector": "Technology",
     "book_value": 435.26,
@@ -10954,7 +10954,7 @@
       "day_high": 329.6,
       "day_low": 308.55,
       "volume": 497215,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -9.15,
     "day_change_pct": -2.82,
@@ -11326,7 +11326,7 @@
       "day_high": 130.79,
       "day_low": 125.9,
       "volume": 433045,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.73,
     "day_change_pct": -0.57,
@@ -11698,7 +11698,7 @@
       "day_high": 1020.0,
       "day_low": 950.0,
       "volume": 98846,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -35.5,
     "day_change_pct": -3.52,
@@ -12069,8 +12069,8 @@
       "day_change_pct": -4.33,
       "day_high": 1267.5,
       "day_low": 1204.0,
-      "volume": 4732841,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 3495969,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -54.5,
     "day_change_pct": -4.33,
@@ -12078,7 +12078,7 @@
     "month_change_pct": -15.28,
     "day_high": 1267.5,
     "day_low": 1204.0,
-    "volume": 4732841,
+    "volume": 3495969,
     "sub_industry": "Solar, Wind & Clean Power Generation",
     "macro_sector": "Energy & Utilities",
     "book_value": 649.48,
@@ -12441,8 +12441,8 @@
       "day_change_pct": -4.45,
       "day_high": 616.2,
       "day_low": 577.0,
-      "volume": 4686063,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 4482056,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -27.0,
     "day_change_pct": -4.45,
@@ -12450,7 +12450,7 @@
     "month_change_pct": 24.46,
     "day_high": 616.2,
     "day_low": 577.0,
-    "volume": 4686063,
+    "volume": 4482056,
     "sub_industry": "AC Generators & Electrical Machinery",
     "macro_sector": "Power & Electrical Equipment",
     "book_value": 34.3,
@@ -12797,8 +12797,8 @@
       "day_change_pct": -0.65,
       "day_high": 1746.3,
       "day_low": 1692.6,
-      "volume": 964836,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 839512,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -11.0,
     "day_change_pct": -0.65,
@@ -12806,7 +12806,7 @@
     "month_change_pct": 2.43,
     "day_high": 1746.3,
     "day_low": 1692.6,
-    "volume": 964836,
+    "volume": 839512,
     "sub_industry": "Real Estate Development",
     "macro_sector": "Real Estate & Urban Development",
     "book_value": 492.89,
@@ -13170,7 +13170,7 @@
       "day_high": 244.98,
       "day_low": 236.41,
       "volume": 161989,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.34,
     "day_change_pct": -0.55,
@@ -13541,8 +13541,8 @@
       "day_change_pct": 0.88,
       "day_high": 1854.8,
       "day_low": 1822.1,
-      "volume": 1089373,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1002447,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 16.0,
     "day_change_pct": 0.88,
@@ -13550,7 +13550,7 @@
     "month_change_pct": 0.98,
     "day_high": 1854.8,
     "day_low": 1822.1,
-    "volume": 1089373,
+    "volume": 1002447,
     "sub_industry": "Solar, Wind & Clean Power Generation",
     "macro_sector": "Energy & Utilities",
     "book_value": 426.9,
@@ -13897,8 +13897,8 @@
       "day_change_pct": -1.57,
       "day_high": 3514.9,
       "day_low": 3402.9,
-      "volume": 2107416,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1749605,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -54.3,
     "day_change_pct": -1.57,
@@ -13906,7 +13906,7 @@
     "month_change_pct": -11.2,
     "day_high": 3514.9,
     "day_low": 3402.9,
-    "volume": 2107416,
+    "volume": 1749605,
     "sub_industry": "Automobiles & Farm Equipment",
     "macro_sector": "Automobiles & Auto Components",
     "book_value": 833.02,
@@ -14269,8 +14269,8 @@
       "day_change_pct": 2.62,
       "day_high": 20400.0,
       "day_low": 19565.0,
-      "volume": 191924,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 165800,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 520.0,
     "day_change_pct": 2.62,
@@ -14278,7 +14278,7 @@
     "month_change_pct": 18.6,
     "day_high": 20400.0,
     "day_low": 19565.0,
-    "volume": 191924,
+    "volume": 165800,
     "sub_industry": "Solar, Wind & Clean Power Generation",
     "macro_sector": "Energy & Utilities",
     "book_value": 6655.26,
@@ -14601,7 +14601,7 @@
       "day_high": 379.7,
       "day_low": 356.4,
       "volume": 453549,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -17.1,
     "day_change_pct": -4.54,
@@ -14964,8 +14964,8 @@
       "day_change_pct": -6.51,
       "day_high": 1608.0,
       "day_low": 1440.0,
-      "volume": 4325764,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 4292600,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -100.6,
     "day_change_pct": -6.51,
@@ -14973,7 +14973,7 @@
     "month_change_pct": -12.0,
     "day_high": 1608.0,
     "day_low": 1440.0,
-    "volume": 4325764,
+    "volume": 4292600,
     "sub_industry": "Metals, Mining & Energy",
     "macro_sector": "Metals, Mining & Steel",
     "book_value": 246.47,
@@ -15336,8 +15336,8 @@
       "day_change_pct": -3.74,
       "day_high": 405.35,
       "day_low": 386.5,
-      "volume": 4605996,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 4419724,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -15.1,
     "day_change_pct": -3.74,
@@ -15345,7 +15345,7 @@
     "month_change_pct": 5.37,
     "day_high": 405.35,
     "day_low": 386.5,
-    "volume": 4605996,
+    "volume": 4419724,
     "sub_industry": "Life Insurance Monopoly (PSU)",
     "macro_sector": "Banking & Financial Services (BFSI)",
     "book_value": 139.61,
@@ -15700,8 +15700,8 @@
       "day_change_pct": -5.84,
       "day_high": 290.05,
       "day_low": 268.0,
-      "volume": 33978980,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 28510569,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -16.85,
     "day_change_pct": -5.84,
@@ -15709,7 +15709,7 @@
     "month_change_pct": -1.61,
     "day_high": 290.05,
     "day_low": 268.0,
-    "volume": 33978980,
+    "volume": 28510569,
     "sub_industry": "Metals & Mining / Aluminium",
     "macro_sector": "Metals, Mining & Steel",
     "book_value": 117.65,
@@ -16072,8 +16072,8 @@
       "day_change_pct": -1.93,
       "day_high": 954.55,
       "day_low": 926.1,
-      "volume": 4009281,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 3030544,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -18.25,
     "day_change_pct": -1.93,
@@ -16081,7 +16081,7 @@
     "month_change_pct": -6.96,
     "day_high": 954.55,
     "day_low": 926.1,
-    "volume": 4009281,
+    "volume": 3030544,
     "sub_industry": "Packaged Foods & Beverages",
     "macro_sector": "Consumer Staples",
     "book_value": 114.5,
@@ -16444,8 +16444,8 @@
       "day_change_pct": 0.04,
       "day_high": 1413.0,
       "day_low": 1386.2,
-      "volume": 3621429,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 3106365,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.6,
     "day_change_pct": 0.04,
@@ -16453,7 +16453,7 @@
     "month_change_pct": 0.67,
     "day_high": 1413.0,
     "day_low": 1386.2,
-    "volume": 3621429,
+    "volume": 3106365,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 932.05,
@@ -16816,8 +16816,8 @@
       "day_change_pct": -6.3,
       "day_high": 4235.0,
       "day_low": 3966.0,
-      "volume": 7134341,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 5949688,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -266.7,
     "day_change_pct": -6.3,
@@ -16825,7 +16825,7 @@
     "month_change_pct": -5.85,
     "day_high": 4235.0,
     "day_low": 3966.0,
-    "volume": 7134341,
+    "volume": 5949688,
     "sub_industry": "Capital Markets & Exchanges",
     "macro_sector": "Capital Markets & Exchanges",
     "book_value": 194.17,
@@ -17189,7 +17189,7 @@
       "day_high": 1158.9,
       "day_low": 1110.0,
       "volume": 143292,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -32.0,
     "day_change_pct": -2.78,
@@ -17561,7 +17561,7 @@
       "day_high": 320.95,
       "day_low": 305.1,
       "volume": 2463533,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -6.75,
     "day_change_pct": -2.15,
@@ -17933,7 +17933,7 @@
       "day_high": 859.85,
       "day_low": 792.1,
       "volume": 1416960,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -53.85,
     "day_change_pct": -6.29,
@@ -18304,8 +18304,8 @@
       "day_change_pct": 0.49,
       "day_high": 4819.0,
       "day_low": 4728.7,
-      "volume": 907165,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 805031,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 23.2,
     "day_change_pct": 0.49,
@@ -18313,7 +18313,7 @@
     "month_change_pct": -1.98,
     "day_high": 4819.0,
     "day_low": 4728.7,
-    "volume": 907165,
+    "volume": 805031,
     "sub_industry": "Apparel, Jewellery & Footwear",
     "macro_sector": "Consumer Discretionary",
     "book_value": 713.48,
@@ -18668,8 +18668,8 @@
       "day_change_pct": -1.37,
       "day_high": 40.85,
       "day_low": 39.24,
-      "volume": 16469736,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 16206736,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.55,
     "day_change_pct": -1.37,
@@ -18677,7 +18677,7 @@
     "month_change_pct": 3.9,
     "day_high": 40.85,
     "day_low": 39.24,
-    "volume": 16469736,
+    "volume": 16206736,
     "sub_industry": "Healthcare & IT Services",
     "macro_sector": "Pharmaceuticals & Healthcare",
     "book_value": 20.99,
@@ -19041,7 +19041,7 @@
       "day_high": 1362.4,
       "day_low": 1335.0,
       "volume": 144278,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.3,
     "day_change_pct": 0.02,
@@ -19413,7 +19413,7 @@
       "day_high": 80.29,
       "day_low": 78.0,
       "volume": 957320,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.51,
     "day_change_pct": -0.64,
@@ -19744,7 +19744,7 @@
       "day_high": 73.7,
       "day_low": 70.01,
       "volume": 17983,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.45,
     "day_change_pct": -2.01,
@@ -20116,7 +20116,7 @@
       "day_high": 276.95,
       "day_low": 265.05,
       "volume": 357330,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -6.9,
     "day_change_pct": -2.53,
@@ -20488,7 +20488,7 @@
       "day_high": 3890.6,
       "day_low": 3762.6,
       "volume": 42610,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -74.8,
     "day_change_pct": -1.93,
@@ -20819,7 +20819,7 @@
       "day_high": 175.4,
       "day_low": 166.99,
       "volume": 10773038,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -8.78,
     "day_change_pct": -5.0,
@@ -21150,7 +21150,7 @@
       "day_high": 145.53,
       "day_low": 140.0,
       "volume": 792511,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.03,
     "day_change_pct": -2.79,
@@ -21521,8 +21521,8 @@
       "day_change_pct": 1.24,
       "day_high": 200.27,
       "day_low": 195.5,
-      "volume": 21772404,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 17995138,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 2.43,
     "day_change_pct": 1.24,
@@ -21530,7 +21530,7 @@
     "month_change_pct": 1.53,
     "day_high": 200.27,
     "day_low": 195.5,
-    "volume": 21772404,
+    "volume": 17995138,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 85.25,
@@ -21893,8 +21893,8 @@
       "day_change_pct": -1.41,
       "day_high": 195.57,
       "day_low": 188.0,
-      "volume": 8427309,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 8354047,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.72,
     "day_change_pct": -1.41,
@@ -21902,7 +21902,7 @@
     "month_change_pct": 9.9,
     "day_high": 195.57,
     "day_low": 188.0,
-    "volume": 8427309,
+    "volume": 8354047,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 185.16,
@@ -22265,8 +22265,8 @@
       "day_change_pct": 5.36,
       "day_high": 1709.0,
       "day_low": 1583.4,
-      "volume": 2952434,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 2713047,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 87.0,
     "day_change_pct": 5.36,
@@ -22274,7 +22274,7 @@
     "month_change_pct": 5.53,
     "day_high": 1709.0,
     "day_low": 1583.4,
-    "volume": 2952434,
+    "volume": 2713047,
     "sub_industry": "Enterprise Software & Cloud",
     "macro_sector": "Technology",
     "book_value": 236.51,
@@ -22638,7 +22638,7 @@
       "day_high": 1844.1,
       "day_low": 1791.8,
       "volume": 123895,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -29.4,
     "day_change_pct": -1.61,
@@ -23010,7 +23010,7 @@
       "day_high": 7130.0,
       "day_low": 6862.5,
       "volume": 391726,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -49.0,
     "day_change_pct": -0.69,
@@ -23382,7 +23382,7 @@
       "day_high": 654.8,
       "day_low": 606.1,
       "volume": 741702,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -32.8,
     "day_change_pct": -5.1,
@@ -23753,8 +23753,8 @@
       "day_change_pct": -0.35,
       "day_high": 10570.0,
       "day_low": 10372.0,
-      "volume": 699060,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 569693,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -37.0,
     "day_change_pct": -0.35,
@@ -23762,7 +23762,7 @@
     "month_change_pct": 0.57,
     "day_high": 10570.0,
     "day_low": 10372.0,
-    "volume": 699060,
+    "volume": 569693,
     "sub_industry": "OEMs & Precision Auto Ancillaries",
     "macro_sector": "Automotive",
     "book_value": 5234.13,
@@ -24126,7 +24126,7 @@
       "day_high": 449.4,
       "day_low": 433.45,
       "volume": 309847,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -9.45,
     "day_change_pct": -2.12,
@@ -24482,7 +24482,7 @@
       "day_high": 4191.4,
       "day_low": 3925.2,
       "volume": 546742,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -189.2,
     "day_change_pct": -4.58,
@@ -24853,8 +24853,8 @@
       "day_change_pct": 4.63,
       "day_high": 1700.0,
       "day_low": 1622.5,
-      "volume": 9106797,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 7353177,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 75.2,
     "day_change_pct": 4.63,
@@ -24862,7 +24862,7 @@
     "month_change_pct": 3.72,
     "day_high": 1700.0,
     "day_low": 1622.5,
-    "volume": 9106797,
+    "volume": 7353177,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 1056.25,
@@ -25226,7 +25226,7 @@
       "day_high": 221.02,
       "day_low": 207.21,
       "volume": 113300,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -10.33,
     "day_change_pct": -4.72,
@@ -25598,7 +25598,7 @@
       "day_high": 477.4,
       "day_low": 459.75,
       "volume": 99016,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -10.15,
     "day_change_pct": -2.14,
@@ -25969,8 +25969,8 @@
       "day_change_pct": -0.45,
       "day_high": 8524.0,
       "day_low": 8362.5,
-      "volume": 349310,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 290608,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -37.5,
     "day_change_pct": -0.45,
@@ -25978,7 +25978,7 @@
     "month_change_pct": -3.64,
     "day_high": 8524.0,
     "day_low": 8362.5,
-    "volume": 349310,
+    "volume": 290608,
     "sub_industry": "OEMs & Precision Auto Ancillaries",
     "macro_sector": "Automotive",
     "book_value": 3392.69,
@@ -26341,8 +26341,8 @@
       "day_change_pct": 0.56,
       "day_high": 1279.6,
       "day_low": 1241.4,
-      "volume": 3140871,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 2979839,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 7.1,
     "day_change_pct": 0.56,
@@ -26350,7 +26350,7 @@
     "month_change_pct": 11.53,
     "day_high": 1279.6,
     "day_low": 1241.4,
-    "volume": 3140871,
+    "volume": 2979839,
     "sub_industry": "Enterprise Software & Cloud",
     "macro_sector": "Technology",
     "book_value": 256.48,
@@ -26713,8 +26713,8 @@
       "day_change_pct": -8.37,
       "day_high": 2839.5,
       "day_low": 2596.0,
-      "volume": 9056797,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 8152119,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -240.4,
     "day_change_pct": -8.37,
@@ -26722,7 +26722,7 @@
     "month_change_pct": 2.27,
     "day_high": 2839.5,
     "day_low": 2596.0,
-    "volume": 9056797,
+    "volume": 8152119,
     "sub_industry": "Solar, Wind & Clean Power Generation",
     "macro_sector": "Energy & Utilities",
     "book_value": 462.81,
@@ -27086,7 +27086,7 @@
       "day_high": 413.85,
       "day_low": 400.0,
       "volume": 483593,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -8.25,
     "day_change_pct": -2.01,
@@ -27417,7 +27417,7 @@
       "day_high": 7181.0,
       "day_low": 7006.0,
       "volume": 18305,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -121.5,
     "day_change_pct": -1.7,
@@ -27789,7 +27789,7 @@
       "day_high": 290.42,
       "day_low": 275.0,
       "volume": 8564079,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -11.72,
     "day_change_pct": -4.07,
@@ -28161,7 +28161,7 @@
       "day_high": 229.0,
       "day_low": 220.0,
       "volume": 516902,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.92,
     "day_change_pct": -0.86,
@@ -28492,7 +28492,7 @@
       "day_high": 286.4,
       "day_low": 277.0,
       "volume": 17800,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 12.5,
     "day_change_pct": 4.59,
@@ -28823,7 +28823,7 @@
       "day_high": 189.09,
       "day_low": 173.31,
       "volume": 427406,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -11.76,
     "day_change_pct": -6.32,
@@ -29194,8 +29194,8 @@
       "day_change_pct": -2.83,
       "day_high": 54.19,
       "day_low": 51.0,
-      "volume": 14514953,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 14286633,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.51,
     "day_change_pct": -2.83,
@@ -29203,7 +29203,7 @@
     "month_change_pct": -6.91,
     "day_high": 54.19,
     "day_low": 51.0,
-    "volume": 14514953,
+    "volume": 14286633,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 44.36,
@@ -29567,7 +29567,7 @@
       "day_high": 349.0,
       "day_low": 328.15,
       "volume": 701856,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.3,
     "day_change_pct": -0.69,
@@ -29939,7 +29939,7 @@
       "day_high": 23580.0,
       "day_low": 22935.0,
       "volume": 61145,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 100.0,
     "day_change_pct": 0.43,
@@ -30311,7 +30311,7 @@
       "day_high": 1821.0,
       "day_low": 1750.1,
       "volume": 405576,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -30.9,
     "day_change_pct": -1.71,
@@ -30682,8 +30682,8 @@
       "day_change_pct": 0.15,
       "day_high": 1974.9,
       "day_low": 1932.7,
-      "volume": 4874885,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 4328571,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 3.0,
     "day_change_pct": 0.15,
@@ -30691,7 +30691,7 @@
     "month_change_pct": -5.57,
     "day_high": 1974.9,
     "day_low": 1932.7,
-    "volume": 4874885,
+    "volume": 4328571,
     "sub_industry": "Telecom Carriers, 5G Infra & Media",
     "macro_sector": "Communications",
     "book_value": 686.94,
@@ -31047,7 +31047,7 @@
       "day_high": 407.3,
       "day_low": 386.3,
       "volume": 876212,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -17.45,
     "day_change_pct": -4.31,
@@ -31418,8 +31418,8 @@
       "day_change_pct": -3.54,
       "day_high": 390.1,
       "day_low": 374.25,
-      "volume": 6151901,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 5892768,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -13.75,
     "day_change_pct": -3.54,
@@ -31427,7 +31427,7 @@
     "month_change_pct": 1.59,
     "day_high": 390.1,
     "day_low": 374.25,
-    "volume": 6151901,
+    "volume": 5892768,
     "sub_industry": "EPC, Logistics & Port Infrastructure",
     "macro_sector": "Infrastructure",
     "book_value": 69.63,
@@ -31790,8 +31790,8 @@
       "day_change_pct": -4.06,
       "day_high": 859.0,
       "day_low": 818.0,
-      "volume": 10595576,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 10260958,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -34.6,
     "day_change_pct": -4.06,
@@ -31799,7 +31799,7 @@
     "month_change_pct": -10.12,
     "day_high": 859.0,
     "day_low": 818.0,
-    "volume": 10595576,
+    "volume": 10260958,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 527.46,
@@ -32163,7 +32163,7 @@
       "day_high": 166.6,
       "day_low": 158.11,
       "volume": 2568300,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.91,
     "day_change_pct": -1.18,
@@ -32535,7 +32535,7 @@
       "day_high": 293.75,
       "day_low": 281.8,
       "volume": 78264,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -8.05,
     "day_change_pct": -2.76,
@@ -32907,7 +32907,7 @@
       "day_high": 14397.0,
       "day_low": 13441.0,
       "volume": 137694,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 552.0,
     "day_change_pct": 4.05,
@@ -33278,8 +33278,8 @@
       "day_change_pct": 0.28,
       "day_high": 13298.0,
       "day_low": 12914.0,
-      "volume": 2572715,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 2240392,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 37.0,
     "day_change_pct": 0.28,
@@ -33287,7 +33287,7 @@
     "month_change_pct": 12.65,
     "day_high": 13298.0,
     "day_low": 12914.0,
-    "volume": 2572715,
+    "volume": 2240392,
     "sub_industry": "Formulations, APIs & Hospitals",
     "macro_sector": "Healthcare",
     "book_value": 2632.84,
@@ -33651,7 +33651,7 @@
       "day_high": 1648.4,
       "day_low": 1465.7,
       "volume": 299493,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 100.1,
     "day_change_pct": 6.77,
@@ -33695,9 +33695,9 @@
     "score": 85.0,
     "tier": "Tier 2: Strong Momentum Compounder",
     "buy_rating": "⚖️ Fair Value",
-    "today_price": 412.4,
+    "today_price": 412.7,
     "today_ttm_eps": 0.46,
-    "today_pe": 896.52,
+    "today_pe": 897.17,
     "pe_8q_med": 659.64,
     "pe_8q_avg": 798.4,
     "pe_8q_min": 364.92,
@@ -34016,30 +34016,30 @@
     "master_rank": 93,
     "clean_sym": "ETERNAL",
     "live_movement": {
-      "curr_price": 412.4,
+      "curr_price": 412.7,
       "prev_close": 412.0,
-      "day_change": 0.4,
-      "day_change_pct": 0.1,
+      "day_change": 0.7,
+      "day_change_pct": 0.17,
       "day_high": 415.35,
       "day_low": 410.3,
-      "volume": 362304,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 363405,
+      "last_updated": "2026-12-30 17:42:50"
     },
-    "day_change": 0.4,
-    "day_change_pct": 0.1,
+    "day_change": 0.7,
+    "day_change_pct": 0.17,
     "week_change_pct": -1.91,
     "month_change_pct": 3.53,
     "day_high": 415.35,
     "day_low": 410.3,
-    "volume": 362304,
+    "volume": 363405,
     "sub_industry": "Consumer Apparel & Retail",
     "macro_sector": "Consumer Retail & Apparel",
     "book_value": 33.83,
-    "today_pb": 12.19,
+    "today_pb": 12.2,
     "today_peg": 2.6,
     "peg_growth_rate": 268.0,
     "peg_growth_type": "YoY PAT",
-    "mcap_cr": 379630.4,
+    "mcap_cr": 379906.6,
     "shares_outstanding": 9205393188,
     "mcap_tier": "Large Cap",
     "et_prime": {
@@ -34378,8 +34378,8 @@
       "day_change_pct": -1.52,
       "day_high": 731.85,
       "day_low": 715.0,
-      "volume": 12008064,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 11905155,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -11.0,
     "day_change_pct": -1.52,
@@ -34387,7 +34387,7 @@
     "month_change_pct": -0.39,
     "day_high": 731.85,
     "day_low": 715.0,
-    "volume": 12008064,
+    "volume": 11905155,
     "sub_industry": "Consumer Retail & Jewellery",
     "macro_sector": "Consumer Retail & Apparel",
     "book_value": 61.16,
@@ -34750,8 +34750,8 @@
       "day_change_pct": -0.27,
       "day_high": 2303.4,
       "day_low": 2249.1,
-      "volume": 280554,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 258533,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -6.1,
     "day_change_pct": -0.27,
@@ -34759,7 +34759,7 @@
     "month_change_pct": -6.06,
     "day_high": 2303.4,
     "day_low": 2249.1,
-    "volume": 280554,
+    "volume": 258533,
     "sub_industry": "Enterprise Software & Cloud",
     "macro_sector": "Technology",
     "book_value": 353.72,
@@ -35122,8 +35122,8 @@
       "day_change_pct": 2.3,
       "day_high": 1115.4,
       "day_low": 1078.0,
-      "volume": 18032591,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 13373166,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 25.1,
     "day_change_pct": 2.3,
@@ -35131,7 +35131,7 @@
     "month_change_pct": -4.37,
     "day_high": 1115.4,
     "day_low": 1078.0,
-    "volume": 18032591,
+    "volume": 13373166,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 637.1,
@@ -35495,7 +35495,7 @@
       "day_high": 2317.7,
       "day_low": 2138.0,
       "volume": 2093411,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -10.0,
     "day_change_pct": -0.45,
@@ -35867,7 +35867,7 @@
       "day_high": 526.5,
       "day_low": 519.9,
       "volume": 60126,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 4.1,
     "day_change_pct": 0.79,
@@ -36239,7 +36239,7 @@
       "day_high": 657.95,
       "day_low": 622.85,
       "volume": 230149,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -24.7,
     "day_change_pct": -3.8,
@@ -36610,8 +36610,8 @@
       "day_change_pct": -0.44,
       "day_high": 931.0,
       "day_low": 907.0,
-      "volume": 19155281,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 15673594,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.0,
     "day_change_pct": -0.44,
@@ -36619,7 +36619,7 @@
     "month_change_pct": -1.48,
     "day_high": 931.0,
     "day_low": 907.0,
-    "volume": 19155281,
+    "volume": 15673594,
     "sub_industry": "General Engineering & Manufacturing",
     "macro_sector": "Industrial Goods",
     "book_value": 164.85,
@@ -36983,7 +36983,7 @@
       "day_high": 624.5,
       "day_low": 600.4,
       "volume": 218865,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -13.9,
     "day_change_pct": -2.25,
@@ -37354,8 +37354,8 @@
       "day_change_pct": 2.62,
       "day_high": 385.15,
       "day_low": 372.2,
-      "volume": 26672393,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 20026784,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 9.8,
     "day_change_pct": 2.62,
@@ -37363,7 +37363,7 @@
     "month_change_pct": 3.99,
     "day_high": 385.15,
     "day_low": 372.2,
-    "volume": 26672393,
+    "volume": 20026784,
     "sub_industry": "Hyperlocal Delivery & Quick Commerce",
     "macro_sector": "Consumer Tech",
     "book_value": 47.0,
@@ -37727,7 +37727,7 @@
       "day_high": 342.9,
       "day_low": 327.0,
       "volume": 3735986,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -6.35,
     "day_change_pct": -1.85,
@@ -38091,7 +38091,7 @@
       "day_high": 716.4,
       "day_low": 687.1,
       "volume": 386419,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -16.65,
     "day_change_pct": -2.35,
@@ -38462,8 +38462,8 @@
       "day_change_pct": 0.96,
       "day_high": 4362.5,
       "day_low": 4266.3,
-      "volume": 2424141,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1794263,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 41.4,
     "day_change_pct": 0.96,
@@ -38471,7 +38471,7 @@
     "month_change_pct": -7.79,
     "day_high": 4362.5,
     "day_low": 4266.3,
-    "volume": 2424141,
+    "volume": 1794263,
     "sub_industry": "OEMs & Precision Auto Ancillaries",
     "macro_sector": "Automotive",
     "book_value": 1121.98,
@@ -38834,8 +38834,8 @@
       "day_change_pct": 0.13,
       "day_high": 2499.0,
       "day_low": 2440.0,
-      "volume": 199427,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 189081,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 3.3,
     "day_change_pct": 0.13,
@@ -38843,7 +38843,7 @@
     "month_change_pct": -2.87,
     "day_high": 2499.0,
     "day_low": 2440.0,
-    "volume": 199427,
+    "volume": 189081,
     "sub_industry": "OEMs & Precision Auto Ancillaries",
     "macro_sector": "Automotive",
     "book_value": 619.45,
@@ -39207,7 +39207,7 @@
       "day_high": 845.5,
       "day_low": 801.6,
       "volume": 75566,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -32.65,
     "day_change_pct": -3.87,
@@ -39579,7 +39579,7 @@
       "day_high": 514.0,
       "day_low": 486.75,
       "volume": 1299766,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -18.7,
     "day_change_pct": -3.68,
@@ -39950,8 +39950,8 @@
       "day_change_pct": -6.71,
       "day_high": 150.49,
       "day_low": 140.5,
-      "volume": 58572249,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 51616649,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -10.1,
     "day_change_pct": -6.71,
@@ -39959,7 +39959,7 @@
     "month_change_pct": 10.0,
     "day_high": 150.49,
     "day_low": 140.5,
-    "volume": 58572249,
+    "volume": 51616649,
     "sub_industry": "Mining, Steel & Non-Ferrous Metals",
     "macro_sector": "Basic Materials",
     "book_value": 46.64,
@@ -40322,8 +40322,8 @@
       "day_change_pct": -0.76,
       "day_high": 168.0,
       "day_low": 164.07,
-      "volume": 8496009,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 8108918,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.26,
     "day_change_pct": -0.76,
@@ -40331,7 +40331,7 @@
     "month_change_pct": -3.24,
     "day_high": 168.0,
     "day_low": 164.07,
-    "volume": 8496009,
+    "volume": 8108918,
     "sub_industry": "OEMs & Precision Auto Ancillaries",
     "macro_sector": "Automotive",
     "book_value": 37.33,
@@ -40695,7 +40695,7 @@
       "day_high": 120.9,
       "day_low": 116.1,
       "volume": 783842,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.71,
     "day_change_pct": -1.42,
@@ -41067,7 +41067,7 @@
       "day_high": 48.6,
       "day_low": 46.44,
       "volume": 5682526,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.85,
     "day_change_pct": -1.77,
@@ -41439,7 +41439,7 @@
       "day_high": 504.85,
       "day_low": 492.1,
       "volume": 736501,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.4,
     "day_change_pct": -0.88,
@@ -41802,8 +41802,8 @@
       "day_change_pct": -2.78,
       "day_high": 2169.3,
       "day_low": 2096.0,
-      "volume": 1919465,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1774939,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -60.0,
     "day_change_pct": -2.78,
@@ -41811,7 +41811,7 @@
     "month_change_pct": 8.92,
     "day_high": 2169.3,
     "day_low": 2096.0,
-    "volume": 1919465,
+    "volume": 1774939,
     "sub_industry": "Automobiles & EV",
     "macro_sector": "Automobiles & Auto Components",
     "book_value": 165.0,
@@ -42175,7 +42175,7 @@
       "day_high": 1801.7,
       "day_low": 1721.0,
       "volume": 141051,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -51.6,
     "day_change_pct": -2.9,
@@ -42547,7 +42547,7 @@
       "day_high": 337.2,
       "day_low": 317.2,
       "volume": 3855912,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 12.85,
     "day_change_pct": 3.99,
@@ -42919,7 +42919,7 @@
       "day_high": 1075.0,
       "day_low": 1015.5,
       "volume": 382189,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -33.4,
     "day_change_pct": -3.14,
@@ -43290,8 +43290,8 @@
       "day_change_pct": 0.02,
       "day_high": 2278.0,
       "day_low": 2206.1,
-      "volume": 1558014,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1355387,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.5,
     "day_change_pct": 0.02,
@@ -43299,7 +43299,7 @@
     "month_change_pct": -2.49,
     "day_high": 2278.0,
     "day_low": 2206.1,
-    "volume": 1558014,
+    "volume": 1355387,
     "sub_industry": "EPC, Logistics & Port Infrastructure",
     "macro_sector": "Infrastructure",
     "book_value": 755.17,
@@ -43621,8 +43621,8 @@
       "day_change_pct": -23.0,
       "day_high": 381.85,
       "day_low": 273.0,
-      "volume": 86695679,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 84569647,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -87.25,
     "day_change_pct": -23.0,
@@ -43630,7 +43630,7 @@
     "month_change_pct": 5.36,
     "day_high": 381.85,
     "day_low": 273.0,
-    "volume": 86695679,
+    "volume": 84569647,
     "sub_industry": "Apparel, Jewellery & Footwear",
     "macro_sector": "Consumer Discretionary",
     "book_value": 34.22,
@@ -43994,7 +43994,7 @@
       "day_high": 158.0,
       "day_low": 151.81,
       "volume": 4882599,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.23,
     "day_change_pct": 0.15,
@@ -44366,7 +44366,7 @@
       "day_high": 1375.0,
       "day_low": 1321.2,
       "volume": 43779,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -29.1,
     "day_change_pct": -2.13,
@@ -44737,8 +44737,8 @@
       "day_change_pct": -1.64,
       "day_high": 86.9,
       "day_low": 84.1,
-      "volume": 16452584,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 16237616,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.4,
     "day_change_pct": -1.64,
@@ -44746,7 +44746,7 @@
     "month_change_pct": -4.52,
     "day_high": 86.9,
     "day_low": 84.1,
-    "volume": 16452584,
+    "volume": 16237616,
     "sub_industry": "Defence Electronics & UAVs",
     "macro_sector": "Strategic Industries",
     "book_value": 15.86,
@@ -45110,7 +45110,7 @@
       "day_high": 289.8,
       "day_low": 268.61,
       "volume": 8108418,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -3.76,
     "day_change_pct": -1.36,
@@ -45482,7 +45482,7 @@
       "day_high": 140.96,
       "day_low": 135.75,
       "volume": 147593,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.77,
     "day_change_pct": -1.98,
@@ -45813,7 +45813,7 @@
       "day_high": 46.8,
       "day_low": 43.02,
       "volume": 13258,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.4,
     "day_change_pct": -3.06,
@@ -46184,8 +46184,8 @@
       "day_change_pct": 0.12,
       "day_high": 918.5,
       "day_low": 901.4,
-      "volume": 11131629,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 9208542,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 1.05,
     "day_change_pct": 0.12,
@@ -46193,7 +46193,7 @@
     "month_change_pct": -4.89,
     "day_high": 918.5,
     "day_low": 901.4,
-    "volume": 11131629,
+    "volume": 9208542,
     "sub_industry": "Enterprise Software & Cloud",
     "macro_sector": "Technology",
     "book_value": 233.83,
@@ -46556,8 +46556,8 @@
       "day_change_pct": -2.23,
       "day_high": 855.4,
       "day_low": 830.9,
-      "volume": 26629718,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 23820428,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -18.95,
     "day_change_pct": -2.23,
@@ -46565,7 +46565,7 @@
     "month_change_pct": -3.47,
     "day_high": 855.4,
     "day_low": 830.9,
-    "volume": 26629718,
+    "volume": 23820428,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 572.45,
@@ -46929,7 +46929,7 @@
       "day_high": 276.5,
       "day_low": 264.35,
       "volume": 11579705,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 9.4,
     "day_change_pct": 3.55,
@@ -47293,7 +47293,7 @@
       "day_high": 243.85,
       "day_low": 235.5,
       "volume": 259120,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -3.05,
     "day_change_pct": -1.27,
@@ -47649,7 +47649,7 @@
       "day_high": 2400.0,
       "day_low": 2307.0,
       "volume": 1054797,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 26.8,
     "day_change_pct": 1.14,
@@ -48020,8 +48020,8 @@
       "day_change_pct": 1.79,
       "day_high": 2206.2,
       "day_low": 2135.8,
-      "volume": 4784364,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 4269343,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 38.7,
     "day_change_pct": 1.79,
@@ -48029,7 +48029,7 @@
     "month_change_pct": -3.08,
     "day_high": 2206.2,
     "day_low": 2135.8,
-    "volume": 4784364,
+    "volume": 4269343,
     "sub_industry": "Formulations, APIs & Hospitals",
     "macro_sector": "Healthcare",
     "book_value": 448.19,
@@ -48393,7 +48393,7 @@
       "day_high": 3136.7,
       "day_low": 3054.6,
       "volume": 287006,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 18.9,
     "day_change_pct": 0.62,
@@ -48757,7 +48757,7 @@
       "day_high": 203.67,
       "day_low": 193.92,
       "volume": 865995,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -5.04,
     "day_change_pct": -2.52,
@@ -49088,7 +49088,7 @@
       "day_high": 117.89,
       "day_low": 110.5,
       "volume": 132548,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.07,
     "day_change_pct": -1.78,
@@ -49459,8 +49459,8 @@
       "day_change_pct": 1.57,
       "day_high": 87.56,
       "day_low": 85.65,
-      "volume": 25229627,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 21069000,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 1.35,
     "day_change_pct": 1.57,
@@ -49468,7 +49468,7 @@
     "month_change_pct": 6.88,
     "day_high": 87.56,
     "day_low": 85.65,
-    "volume": 25229627,
+    "volume": 21069000,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 71.92,
@@ -49831,8 +49831,8 @@
       "day_change_pct": -1.56,
       "day_high": 161.71,
       "day_low": 157.47,
-      "volume": 8100851,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 7306948,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.5,
     "day_change_pct": -1.56,
@@ -49840,7 +49840,7 @@
     "month_change_pct": 0.71,
     "day_high": 161.71,
     "day_low": 157.47,
-    "volume": 8100851,
+    "volume": 7306948,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 92.07,
@@ -50204,7 +50204,7 @@
       "day_high": 429.95,
       "day_low": 413.0,
       "volume": 79682,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 4.2,
     "day_change_pct": 0.99,
@@ -50576,7 +50576,7 @@
       "day_high": 4840.0,
       "day_low": 4648.5,
       "volume": 137680,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 29.2,
     "day_change_pct": 0.62,
@@ -50948,7 +50948,7 @@
       "day_high": 2453.7,
       "day_low": 2381.1,
       "volume": 472456,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -26.6,
     "day_change_pct": -1.1,
@@ -51303,8 +51303,8 @@
       "day_change_pct": -3.75,
       "day_high": 5485.0,
       "day_low": 5247.5,
-      "volume": 1508465,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1228047,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -204.5,
     "day_change_pct": -3.75,
@@ -51312,7 +51312,7 @@
     "month_change_pct": 1.61,
     "day_high": 5485.0,
     "day_low": 5247.5,
-    "volume": 1508465,
+    "volume": 1228047,
     "sub_industry": "Defence & Aerospace",
     "macro_sector": "Defence & Aerospace",
     "book_value": 613.68,
@@ -51675,8 +51675,8 @@
       "day_change_pct": -0.26,
       "day_high": 1595.0,
       "day_low": 1536.0,
-      "volume": 4629754,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 4550597,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.1,
     "day_change_pct": -0.26,
@@ -51684,7 +51684,7 @@
     "month_change_pct": 8.74,
     "day_high": 1595.0,
     "day_low": 1536.0,
-    "volume": 4629754,
+    "volume": 4550597,
     "sub_industry": "Mining, Steel & Non-Ferrous Metals",
     "macro_sector": "Basic Materials",
     "book_value": 573.87,
@@ -52048,7 +52048,7 @@
       "day_high": 223.56,
       "day_low": 213.1,
       "volume": 21570357,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.14,
     "day_change_pct": -0.07,
@@ -52419,8 +52419,8 @@
       "day_change_pct": -6.17,
       "day_high": 456.2,
       "day_low": 426.0,
-      "volume": 23172296,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 19783938,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -28.0,
     "day_change_pct": -6.17,
@@ -52428,7 +52428,7 @@
     "month_change_pct": 3.14,
     "day_high": 456.2,
     "day_low": 426.0,
-    "volume": 23172296,
+    "volume": 19783938,
     "sub_industry": "Cables, Transformers & Transmission",
     "macro_sector": "Capital Goods",
     "book_value": 157.72,
@@ -52751,7 +52751,7 @@
       "day_high": 38.55,
       "day_low": 37.92,
       "volume": 15992,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.39,
     "day_change_pct": -1.02,
@@ -53122,8 +53122,8 @@
       "day_change_pct": -1.87,
       "day_high": 421.0,
       "day_low": 407.75,
-      "volume": 2361589,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 2215550,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -7.8,
     "day_change_pct": -1.87,
@@ -53131,7 +53131,7 @@
     "month_change_pct": -9.24,
     "day_high": 421.0,
     "day_low": 407.75,
-    "volume": 2361589,
+    "volume": 2215550,
     "sub_industry": "Packaged Foods & Beverages",
     "macro_sector": "Consumer Staples",
     "book_value": 55.68,
@@ -53495,7 +53495,7 @@
       "day_high": 1490.2,
       "day_low": 1430.0,
       "volume": 141340,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -9.7,
     "day_change_pct": -0.67,
@@ -53867,7 +53867,7 @@
       "day_high": 1154.2,
       "day_low": 1105.0,
       "volume": 189375,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 6.0,
     "day_change_pct": 0.53,
@@ -54239,7 +54239,7 @@
       "day_high": 552.7,
       "day_low": 533.3,
       "volume": 780555,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 4.55,
     "day_change_pct": 0.84,
@@ -54594,8 +54594,8 @@
       "day_change_pct": -6.33,
       "day_high": 4137.0,
       "day_low": 3854.7,
-      "volume": 2519852,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1906669,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -260.3,
     "day_change_pct": -6.33,
@@ -54603,7 +54603,7 @@
     "month_change_pct": 8.47,
     "day_high": 4137.0,
     "day_low": 3854.7,
-    "volume": 2519852,
+    "volume": 1906669,
     "sub_industry": "Power Transmission & Equipment",
     "macro_sector": "Power & Electrical Equipment",
     "book_value": 105.08,
@@ -54967,7 +54967,7 @@
       "day_high": 920.2,
       "day_low": 901.7,
       "volume": 37196,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.85,
     "day_change_pct": 0.09,
@@ -55339,7 +55339,7 @@
       "day_high": 304.7,
       "day_low": 282.8,
       "volume": 1405679,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 3.9,
     "day_change_pct": 1.31,
@@ -55710,8 +55710,8 @@
       "day_change_pct": -1.48,
       "day_high": 320.6,
       "day_low": 310.0,
-      "volume": 22799970,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 15893491,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.7,
     "day_change_pct": -1.48,
@@ -55719,7 +55719,7 @@
     "month_change_pct": -1.73,
     "day_high": 320.6,
     "day_low": 310.0,
-    "volume": 22799970,
+    "volume": 15893491,
     "sub_industry": "Power Generation (Thermal + Renewable)",
     "macro_sector": "Renewable Energy & Green Power",
     "book_value": 209.44,
@@ -56083,7 +56083,7 @@
       "day_high": 2990.3,
       "day_low": 2914.6,
       "volume": 18689,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.9,
     "day_change_pct": -0.06,
@@ -56455,7 +56455,7 @@
       "day_high": 89.78,
       "day_low": 86.18,
       "volume": 4501586,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.25,
     "day_change_pct": -1.42,
@@ -56827,7 +56827,7 @@
       "day_high": 546.65,
       "day_low": 523.65,
       "volume": 234208,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -12.65,
     "day_change_pct": -2.33,
@@ -57199,7 +57199,7 @@
       "day_high": 1179.9,
       "day_low": 1130.0,
       "volume": 122081,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -42.3,
     "day_change_pct": -3.55,
@@ -57529,8 +57529,8 @@
       "day_change_pct": 2.8,
       "day_high": 761.0,
       "day_low": 723.3,
-      "volume": 2230427,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 2093255,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 20.75,
     "day_change_pct": 2.8,
@@ -57538,7 +57538,7 @@
     "month_change_pct": 1.04,
     "day_high": 761.0,
     "day_low": 723.3,
-    "volume": 2230427,
+    "volume": 2093255,
     "sub_industry": "Defence, Railways & Batteries",
     "macro_sector": "Defence & Aerospace",
     "book_value": 79.9,
@@ -57901,8 +57901,8 @@
       "day_change_pct": -1.23,
       "day_high": 2480.5,
       "day_low": 2411.9,
-      "volume": 1734450,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1408913,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -30.1,
     "day_change_pct": -1.23,
@@ -57910,7 +57910,7 @@
     "month_change_pct": -9.83,
     "day_high": 2480.5,
     "day_low": 2411.9,
-    "volume": 1734450,
+    "volume": 1408913,
     "sub_industry": "General Engineering & Manufacturing",
     "macro_sector": "Industrial Goods",
     "book_value": 639.18,
@@ -58274,7 +58274,7 @@
       "day_high": 203.9,
       "day_low": 196.99,
       "volume": 13440854,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 2.35,
     "day_change_pct": 1.19,
@@ -58646,7 +58646,7 @@
       "day_high": 699.55,
       "day_low": 685.0,
       "volume": 380406,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -6.15,
     "day_change_pct": -0.89,
@@ -59018,7 +59018,7 @@
       "day_high": 1516.3,
       "day_low": 1460.0,
       "volume": 43665,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -31.1,
     "day_change_pct": -2.08,
@@ -59349,7 +59349,7 @@
       "day_high": 112.35,
       "day_low": 109.87,
       "volume": 2709751,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 1.71,
     "day_change_pct": 1.57,
@@ -59720,8 +59720,8 @@
       "day_change_pct": -2.83,
       "day_high": 2486.4,
       "day_low": 2398.6,
-      "volume": 1419906,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1395892,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -70.4,
     "day_change_pct": -2.83,
@@ -59729,7 +59729,7 @@
     "month_change_pct": -0.94,
     "day_high": 2486.4,
     "day_low": 2398.6,
-    "volume": 1419906,
+    "volume": 1395892,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 1446.46,
@@ -60092,8 +60092,8 @@
       "day_change_pct": -0.99,
       "day_high": 1436.9,
       "day_low": 1396.1,
-      "volume": 1689667,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1512204,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -13.9,
     "day_change_pct": -0.99,
@@ -60101,7 +60101,7 @@
     "month_change_pct": -4.25,
     "day_high": 1436.9,
     "day_low": 1396.1,
-    "volume": 1689667,
+    "volume": 1512204,
     "sub_industry": "Auto Components & EV Electronics",
     "macro_sector": "Automobiles & Auto Components",
     "book_value": 118.28,
@@ -60465,7 +60465,7 @@
       "day_high": 9554.0,
       "day_low": 9317.5,
       "volume": 8474,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -173.0,
     "day_change_pct": -1.81,
@@ -60836,8 +60836,8 @@
       "day_change_pct": -1.23,
       "day_high": 1092.7,
       "day_low": 1071.7,
-      "volume": 7963609,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 6919375,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -13.4,
     "day_change_pct": -1.23,
@@ -60845,7 +60845,7 @@
     "month_change_pct": -6.25,
     "day_high": 1092.7,
     "day_low": 1071.7,
-    "volume": 7963609,
+    "volume": 6919375,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 507.9,
@@ -61209,7 +61209,7 @@
       "day_high": 1542.0,
       "day_low": 1481.8,
       "volume": 459530,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -22.0,
     "day_change_pct": -1.44,
@@ -61580,8 +61580,8 @@
       "day_change_pct": 1.15,
       "day_high": 293.85,
       "day_low": 286.45,
-      "volume": 8464509,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 6241524,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 3.35,
     "day_change_pct": 1.15,
@@ -61589,7 +61589,7 @@
     "month_change_pct": -4.38,
     "day_high": 293.85,
     "day_low": 286.45,
-    "volume": 8464509,
+    "volume": 6241524,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 140.63,
@@ -61953,7 +61953,7 @@
       "day_high": 194.32,
       "day_low": 187.15,
       "volume": 129810,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.76,
     "day_change_pct": -0.91,
@@ -62324,8 +62324,8 @@
       "day_change_pct": -0.02,
       "day_high": 1231.9,
       "day_low": 1201.0,
-      "volume": 22331642,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 20753743,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.3,
     "day_change_pct": -0.02,
@@ -62333,7 +62333,7 @@
     "month_change_pct": -1.89,
     "day_high": 1231.9,
     "day_low": 1201.0,
-    "volume": 22331642,
+    "volume": 20753743,
     "sub_industry": "O2C, Telecom, Retail & Clean Energy",
     "macro_sector": "Oil, Gas & Petrochemicals",
     "book_value": 668.04,
@@ -62697,7 +62697,7 @@
       "day_high": 5667.0,
       "day_low": 5232.5,
       "volume": 1636872,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 351.4,
     "day_change_pct": 6.69,
@@ -63068,8 +63068,8 @@
       "day_change_pct": -1.87,
       "day_high": 2858.7,
       "day_low": 2775.0,
-      "volume": 831595,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 737345,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -53.0,
     "day_change_pct": -1.87,
@@ -63077,7 +63077,7 @@
     "month_change_pct": -5.32,
     "day_high": 2858.7,
     "day_low": 2775.0,
-    "volume": 831595,
+    "volume": 737345,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 1507.93,
@@ -63440,8 +63440,8 @@
       "day_change_pct": -6.0,
       "day_high": 4533.3,
       "day_low": 4161.3,
-      "volume": 986554,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 932863,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -268.3,
     "day_change_pct": -6.0,
@@ -63449,7 +63449,7 @@
     "month_change_pct": -2.39,
     "day_high": 4533.3,
     "day_low": 4161.3,
-    "volume": 986554,
+    "volume": 932863,
     "sub_industry": "Specialty Chemicals & Agrochem",
     "macro_sector": "Chemicals",
     "book_value": 1018.62,
@@ -63813,7 +63813,7 @@
       "day_high": 4431.3,
       "day_low": 4256.3,
       "volume": 12386,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -123.7,
     "day_change_pct": -2.81,
@@ -64185,7 +64185,7 @@
       "day_high": 404.05,
       "day_low": 388.4,
       "volume": 106524,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -10.25,
     "day_change_pct": -2.56,
@@ -64556,8 +64556,8 @@
       "day_change_pct": -2.48,
       "day_high": 213.45,
       "day_low": 199.05,
-      "volume": 36523420,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 36292562,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -5.14,
     "day_change_pct": -2.48,
@@ -64565,7 +64565,7 @@
     "month_change_pct": -0.04,
     "day_high": 213.45,
     "day_low": 199.05,
-    "volume": 36523420,
+    "volume": 36292562,
     "sub_industry": "Hyperlocal Delivery & Quick Commerce",
     "macro_sector": "Consumer Tech",
     "book_value": 39.66,
@@ -64929,7 +64929,7 @@
       "day_high": 621.5,
       "day_low": 595.15,
       "volume": 80109,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -15.7,
     "day_change_pct": -2.56,
@@ -65300,8 +65300,8 @@
       "day_change_pct": -0.75,
       "day_high": 417.95,
       "day_low": 402.35,
-      "volume": 1497674,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1472210,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -3.05,
     "day_change_pct": -0.75,
@@ -65309,7 +65309,7 @@
     "month_change_pct": -4.26,
     "day_high": 417.95,
     "day_low": 402.35,
-    "volume": 1497674,
+    "volume": 1472210,
     "sub_industry": "Packaged Foods & Beverages",
     "macro_sector": "Consumer Staples",
     "book_value": 50.76,
@@ -65673,7 +65673,7 @@
       "day_high": 1003.7,
       "day_low": 929.25,
       "volume": 709863,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -51.65,
     "day_change_pct": -5.24,
@@ -66004,7 +66004,7 @@
       "day_high": 2029.0,
       "day_low": 1919.2,
       "volume": 92287,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 4.4,
     "day_change_pct": 0.22,
@@ -66335,7 +66335,7 @@
       "day_high": 604.75,
       "day_low": 561.25,
       "volume": 401858,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -31.45,
     "day_change_pct": -5.28,
@@ -66379,9 +66379,9 @@
     "score": 76.0,
     "tier": "Tier 3: Steady Watchlist Performer",
     "buy_rating": "⚖️ Fair Value",
-    "today_price": 724.0,
+    "today_price": 719.55,
     "today_ttm_eps": 8.12,
-    "today_pe": 89.16,
+    "today_pe": 88.61,
     "pe_8q_med": 31.75,
     "pe_8q_avg": 31.82,
     "pe_8q_min": 30.79,
@@ -66700,30 +66700,30 @@
     "master_rank": 182,
     "clean_sym": "NSDL",
     "live_movement": {
-      "curr_price": 724.0,
+      "curr_price": 719.55,
       "prev_close": 728.0,
-      "day_change": -4.0,
-      "day_change_pct": -0.55,
+      "day_change": -8.45,
+      "day_change_pct": -1.16,
       "day_high": 734.0,
       "day_low": 718.7,
-      "volume": 286144,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 286477,
+      "last_updated": "2026-12-30 17:42:50"
     },
-    "day_change": -4.0,
-    "day_change_pct": -0.55,
+    "day_change": -8.45,
+    "day_change_pct": -1.16,
     "week_change_pct": 0.46,
     "month_change_pct": -0.19,
     "day_high": 734.0,
     "day_low": 718.7,
-    "volume": 286144,
+    "volume": 286477,
     "sub_industry": "Capital Markets / Depository",
     "macro_sector": "Capital Markets & Exchanges",
     "book_value": 92.5,
-    "today_pb": 7.83,
+    "today_pb": 7.78,
     "today_peg": 5.3,
     "peg_growth_rate": 18.9,
     "peg_growth_type": "YoY PAT",
-    "mcap_cr": 14477.3,
+    "mcap_cr": 14388.3,
     "shares_outstanding": 199963099,
     "mcap_tier": "Small Cap",
     "et_prime": {
@@ -67079,7 +67079,7 @@
       "day_high": 1123.0,
       "day_low": 1030.7,
       "volume": 142763,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 8.5,
     "day_change_pct": 0.78,
@@ -67442,8 +67442,8 @@
       "day_change_pct": 0.3,
       "day_high": 405.15,
       "day_low": 395.2,
-      "volume": 29715497,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 21127150,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 1.2,
     "day_change_pct": 0.3,
@@ -67451,7 +67451,7 @@
     "month_change_pct": 1.78,
     "day_high": 405.15,
     "day_low": 395.2,
-    "volume": 29715497,
+    "volume": 21127150,
     "sub_industry": "Defence Electronics",
     "macro_sector": "Defence & Aerospace",
     "book_value": 32.82,
@@ -67815,7 +67815,7 @@
       "day_high": 2627.9,
       "day_low": 2526.9,
       "volume": 268852,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -61.2,
     "day_change_pct": -2.35,
@@ -68186,8 +68186,8 @@
       "day_change_pct": -2.7,
       "day_high": 3610.4,
       "day_low": 3391.5,
-      "volume": 1398909,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1223653,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -95.7,
     "day_change_pct": -2.7,
@@ -68195,7 +68195,7 @@
     "month_change_pct": -16.34,
     "day_high": 3610.4,
     "day_low": 3391.5,
-    "volume": 1398909,
+    "volume": 1223653,
     "sub_industry": "Cables, Transformers & Transmission",
     "macro_sector": "Capital Goods",
     "book_value": 1804.35,
@@ -68558,8 +68558,8 @@
       "day_change_pct": 1.24,
       "day_high": 1900.9,
       "day_low": 1809.3,
-      "volume": 853391,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 788592,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 23.0,
     "day_change_pct": 1.24,
@@ -68567,7 +68567,7 @@
     "month_change_pct": -4.59,
     "day_high": 1900.9,
     "day_low": 1809.3,
-    "volume": 853391,
+    "volume": 788592,
     "sub_industry": "Defence & Shipbuilding",
     "macro_sector": "Defence & Aerospace",
     "book_value": 241.83,
@@ -68930,8 +68930,8 @@
       "day_change_pct": -0.61,
       "day_high": 5169.0,
       "day_low": 4860.1,
-      "volume": 704902,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 683467,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -31.0,
     "day_change_pct": -0.61,
@@ -68939,7 +68939,7 @@
     "month_change_pct": 9.15,
     "day_high": 5169.0,
     "day_low": 4860.1,
-    "volume": 704902,
+    "volume": 683467,
     "sub_industry": "Defence Electronics",
     "macro_sector": "Defence & Aerospace",
     "book_value": 310.08,
@@ -69302,8 +69302,8 @@
       "day_change_pct": -1.48,
       "day_high": 94.28,
       "day_low": 90.44,
-      "volume": 25125317,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 24155025,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.37,
     "day_change_pct": -1.48,
@@ -69311,7 +69311,7 @@
     "month_change_pct": -9.18,
     "day_high": 94.28,
     "day_low": 90.44,
-    "volume": 25125317,
+    "volume": 24155025,
     "sub_industry": "Solar, Wind & Clean Power Generation",
     "macro_sector": "Energy & Utilities",
     "book_value": 39.7,
@@ -69659,7 +69659,7 @@
       "day_high": 554.85,
       "day_low": 527.1,
       "volume": 139266,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -17.1,
     "day_change_pct": -3.13,
@@ -70031,7 +70031,7 @@
       "day_high": 78.64,
       "day_low": 76.22,
       "volume": 1714199,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.7,
     "day_change_pct": -2.17,
@@ -70402,8 +70402,8 @@
       "day_change_pct": 0.01,
       "day_high": 4246.0,
       "day_low": 4171.4,
-      "volume": 1592014,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1467566,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.5,
     "day_change_pct": 0.01,
@@ -70411,7 +70411,7 @@
     "month_change_pct": -2.79,
     "day_high": 4246.0,
     "day_low": 4171.4,
-    "volume": 1592014,
+    "volume": 1467566,
     "sub_industry": "Solar, Wind & Clean Power Generation",
     "macro_sector": "Energy & Utilities",
     "book_value": 1835.44,
@@ -70774,8 +70774,8 @@
       "day_change_pct": -5.28,
       "day_high": 14842.0,
       "day_low": 13935.0,
-      "volume": 326251,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 293057,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -778.0,
     "day_change_pct": -5.28,
@@ -70783,7 +70783,7 @@
     "month_change_pct": 6.52,
     "day_high": 14842.0,
     "day_low": 13935.0,
-    "volume": 326251,
+    "volume": 293057,
     "sub_industry": "Cables, Transformers & Transmission",
     "macro_sector": "Capital Goods",
     "book_value": 7241.8,
@@ -71138,8 +71138,8 @@
       "day_change_pct": -2.11,
       "day_high": 204.85,
       "day_low": 194.3,
-      "volume": 26980691,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 25518990,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.25,
     "day_change_pct": -2.11,
@@ -71147,7 +71147,7 @@
     "month_change_pct": -8.03,
     "day_high": 204.85,
     "day_low": 194.3,
-    "volume": 26980691,
+    "volume": 25518990,
     "sub_industry": "Financial Services & NBFC",
     "macro_sector": "Banking & Financial Services (BFSI)",
     "book_value": 211.44,
@@ -71470,7 +71470,7 @@
       "day_high": 40.49,
       "day_low": 38.0,
       "volume": 599170,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.33,
     "day_change_pct": -3.35,
@@ -71801,7 +71801,7 @@
       "day_high": 260.0,
       "day_low": 247.5,
       "volume": 1297896,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 12.94,
     "day_change_pct": 5.29,
@@ -72132,7 +72132,7 @@
       "day_high": 520.6,
       "day_low": 474.75,
       "volume": 11758,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -32.45,
     "day_change_pct": -6.28,
@@ -72463,7 +72463,7 @@
       "day_high": 654.9,
       "day_low": 618.35,
       "volume": 93495,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -16.05,
     "day_change_pct": -2.49,
@@ -72835,7 +72835,7 @@
       "day_high": 2536.2,
       "day_low": 2441.7,
       "volume": 114594,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -13.7,
     "day_change_pct": -0.55,
@@ -73207,7 +73207,7 @@
       "day_high": 154.5,
       "day_low": 146.33,
       "volume": 1298629,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.98,
     "day_change_pct": -0.66,
@@ -73579,7 +73579,7 @@
       "day_high": 199.78,
       "day_low": 188.3,
       "volume": 618521,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -7.43,
     "day_change_pct": -3.77,
@@ -73951,7 +73951,7 @@
       "day_high": 1633.0,
       "day_low": 1560.7,
       "volume": 1752578,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 58.0,
     "day_change_pct": 3.72,
@@ -74282,7 +74282,7 @@
       "day_high": 31.99,
       "day_low": 31.31,
       "volume": 7460909,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.26,
     "day_change_pct": -0.82,
@@ -74654,7 +74654,7 @@
       "day_high": 2364.9,
       "day_low": 2268.0,
       "volume": 313975,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 2.0,
     "day_change_pct": 0.09,
@@ -75026,7 +75026,7 @@
       "day_high": 337.55,
       "day_low": 325.4,
       "volume": 5463644,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 8.25,
     "day_change_pct": 2.54,
@@ -75397,8 +75397,8 @@
       "day_change_pct": -5.52,
       "day_high": 30915.0,
       "day_low": 28910.0,
-      "volume": 383040,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 319347,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1690.0,
     "day_change_pct": -5.52,
@@ -75406,7 +75406,7 @@
     "month_change_pct": -15.15,
     "day_high": 30915.0,
     "day_low": 28910.0,
-    "volume": 383040,
+    "volume": 319347,
     "sub_industry": "Power Transmission & Grid Automation",
     "macro_sector": "Power & Electrical Equipment",
     "book_value": 1161.25,
@@ -75770,7 +75770,7 @@
       "day_high": 357.0,
       "day_low": 331.3,
       "volume": 7995,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -10.45,
     "day_change_pct": -3.03,
@@ -76141,8 +76141,8 @@
       "day_change_pct": 2.38,
       "day_high": 1034.0,
       "day_low": 1001.05,
-      "volume": 6527828,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 5604901,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 24.0,
     "day_change_pct": 2.38,
@@ -76150,7 +76150,7 @@
     "month_change_pct": -3.75,
     "day_high": 1034.0,
     "day_low": 1001.05,
-    "volume": 6527828,
+    "volume": 5604901,
     "sub_industry": "OEMs & Precision Auto Ancillaries",
     "macro_sector": "Automotive",
     "book_value": 257.65,
@@ -76513,8 +76513,8 @@
       "day_change_pct": 0.73,
       "day_high": 387.5,
       "day_low": 376.0,
-      "volume": 13822087,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 10757321,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 2.8,
     "day_change_pct": 0.73,
@@ -76522,7 +76522,7 @@
     "month_change_pct": 3.61,
     "day_high": 387.5,
     "day_low": 376.0,
-    "volume": 13822087,
+    "volume": 10757321,
     "sub_industry": "Mining, Steel & Non-Ferrous Metals",
     "macro_sector": "Basic Materials",
     "book_value": 203.98,
@@ -76877,8 +76877,8 @@
       "day_change_pct": 0.0,
       "day_high": 1358.9,
       "day_low": 1318.7,
-      "volume": 2711197,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 2438057,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.0,
     "day_change_pct": 0.0,
@@ -76886,7 +76886,7 @@
     "month_change_pct": 17.56,
     "day_high": 1358.9,
     "day_low": 1318.7,
-    "volume": 2711197,
+    "volume": 2438057,
     "sub_industry": "Capital Markets & Broking",
     "macro_sector": "Capital Markets & Exchanges",
     "book_value": 214.14,
@@ -77249,8 +77249,8 @@
       "day_change_pct": 2.39,
       "day_high": 11995.0,
       "day_low": 11604.0,
-      "volume": 438607,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 359080,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 280.0,
     "day_change_pct": 2.39,
@@ -77258,7 +77258,7 @@
     "month_change_pct": -7.66,
     "day_high": 11995.0,
     "day_low": 11604.0,
-    "volume": 438607,
+    "volume": 359080,
     "sub_industry": "Enterprise Software & Cloud",
     "macro_sector": "Technology",
     "book_value": 1541.57,
@@ -77622,7 +77622,7 @@
       "day_high": 141.53,
       "day_low": 135.69,
       "volume": 224388,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.82,
     "day_change_pct": -0.58,
@@ -77994,7 +77994,7 @@
       "day_high": 205.64,
       "day_low": 194.5,
       "volume": 1416808,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -8.51,
     "day_change_pct": -4.17,
@@ -78366,7 +78366,7 @@
       "day_high": 107.34,
       "day_low": 103.66,
       "volume": 2463281,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.9,
     "day_change_pct": -1.79,
@@ -78738,7 +78738,7 @@
       "day_high": 555.0,
       "day_low": 540.25,
       "volume": 252459,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -3.25,
     "day_change_pct": -0.59,
@@ -79110,7 +79110,7 @@
       "day_high": 566.05,
       "day_low": 550.2,
       "volume": 408059,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -6.15,
     "day_change_pct": -1.1,
@@ -79441,7 +79441,7 @@
       "day_high": 3763.2,
       "day_low": 3481.0,
       "volume": 19703,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -224.3,
     "day_change_pct": -6.04,
@@ -79772,7 +79772,7 @@
       "day_high": 1584.4,
       "day_low": 1466.0,
       "volume": 179888,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -43.4,
     "day_change_pct": -2.77,
@@ -80103,7 +80103,7 @@
       "day_high": 574.8,
       "day_low": 550.5,
       "volume": 253105,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -14.6,
     "day_change_pct": -2.58,
@@ -80434,7 +80434,7 @@
       "day_high": 377.0,
       "day_low": 361.3,
       "volume": 75297,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -8.55,
     "day_change_pct": -2.28,
@@ -80805,8 +80805,8 @@
       "day_change_pct": -1.24,
       "day_high": 13262.0,
       "day_low": 12802.0,
-      "volume": 388156,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 304284,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -161.0,
     "day_change_pct": -1.24,
@@ -80814,7 +80814,7 @@
     "month_change_pct": -10.28,
     "day_high": 13262.0,
     "day_low": 12802.0,
-    "volume": 388156,
+    "volume": 304284,
     "sub_industry": "OEMs & Precision Auto Ancillaries",
     "macro_sector": "Automotive",
     "book_value": 6034.68,
@@ -81178,7 +81178,7 @@
       "day_high": 349.6,
       "day_low": 332.05,
       "volume": 457426,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.5,
     "day_change_pct": 0.15,
@@ -81549,8 +81549,8 @@
       "day_change_pct": 0.83,
       "day_high": 4148.0,
       "day_low": 4080.0,
-      "volume": 206056,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 170393,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 33.8,
     "day_change_pct": 0.83,
@@ -81558,7 +81558,7 @@
     "month_change_pct": -7.49,
     "day_high": 4148.0,
     "day_low": 4080.0,
-    "volume": 206056,
+    "volume": 170393,
     "sub_industry": "General Engineering & Manufacturing",
     "macro_sector": "Industrial Goods",
     "book_value": 2000.75,
@@ -81921,8 +81921,8 @@
       "day_change_pct": 0.0,
       "day_high": 1840.7,
       "day_low": 1795.5,
-      "volume": 445830,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 436334,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.0,
     "day_change_pct": 0.0,
@@ -81930,7 +81930,7 @@
     "month_change_pct": -0.72,
     "day_high": 1840.7,
     "day_low": 1795.5,
-    "volume": 445830,
+    "volume": 436334,
     "sub_industry": "General Engineering & Manufacturing",
     "macro_sector": "Industrial Goods",
     "book_value": 650.7,
@@ -82293,8 +82293,8 @@
       "day_change_pct": -4.11,
       "day_high": 4749.0,
       "day_low": 4519.9,
-      "volume": 586268,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 401885,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -193.9,
     "day_change_pct": -4.11,
@@ -82302,7 +82302,7 @@
     "month_change_pct": -10.65,
     "day_high": 4749.0,
     "day_low": 4519.9,
-    "volume": 586268,
+    "volume": 401885,
     "sub_industry": "Packaged Foods & Beverages",
     "macro_sector": "Consumer Staples",
     "book_value": 619.12,
@@ -82625,7 +82625,7 @@
       "day_high": 2085.4,
       "day_low": 2015.0,
       "volume": 27627,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -43.1,
     "day_change_pct": -2.08,
@@ -82997,7 +82997,7 @@
       "day_high": 5611.0,
       "day_low": 5240.0,
       "volume": 1385294,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 245.2,
     "day_change_pct": 4.66,
@@ -83368,8 +83368,8 @@
       "day_change_pct": 0.51,
       "day_high": 6287.5,
       "day_low": 6079.5,
-      "volume": 976088,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 899239,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 31.0,
     "day_change_pct": 0.51,
@@ -83377,7 +83377,7 @@
     "month_change_pct": 1.1,
     "day_high": 6287.5,
     "day_low": 6079.5,
-    "volume": 976088,
+    "volume": 899239,
     "sub_industry": "Enterprise Software & Cloud",
     "macro_sector": "Technology",
     "book_value": 1055.68,
@@ -83741,7 +83741,7 @@
       "day_high": 4490.0,
       "day_low": 4260.0,
       "volume": 37113,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -107.7,
     "day_change_pct": -2.44,
@@ -84113,7 +84113,7 @@
       "day_high": 412.6,
       "day_low": 395.2,
       "volume": 125517,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -10.1,
     "day_change_pct": -2.47,
@@ -84444,7 +84444,7 @@
       "day_high": 749.8,
       "day_low": 704.05,
       "volume": 164676,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -37.05,
     "day_change_pct": -5.0,
@@ -84815,8 +84815,8 @@
       "day_change_pct": -1.55,
       "day_high": 2512.0,
       "day_low": 2432.4,
-      "volume": 2929559,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 2119049,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -38.3,
     "day_change_pct": -1.55,
@@ -84824,7 +84824,7 @@
     "month_change_pct": -6.82,
     "day_high": 2512.0,
     "day_low": 2432.4,
-    "volume": 2929559,
+    "volume": 2119049,
     "sub_industry": "Enterprise Software & Cloud",
     "macro_sector": "Technology",
     "book_value": 436.94,
@@ -85147,7 +85147,7 @@
       "day_high": 404.55,
       "day_low": 376.95,
       "volume": 2227696,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -12.45,
     "day_change_pct": -3.13,
@@ -85518,8 +85518,8 @@
       "day_change_pct": -2.23,
       "day_high": 401.25,
       "day_low": 384.85,
-      "volume": 1151098,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1126758,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -8.8,
     "day_change_pct": -2.23,
@@ -85527,7 +85527,7 @@
     "month_change_pct": -0.11,
     "day_high": 401.25,
     "day_low": 384.85,
-    "volume": 1151098,
+    "volume": 1126758,
     "sub_industry": "EPC, Logistics & Port Infrastructure",
     "macro_sector": "Infrastructure",
     "book_value": 238.36,
@@ -85891,7 +85891,7 @@
       "day_high": 196.54,
       "day_low": 196.54,
       "volume": 0,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.0,
     "day_change_pct": 0.0,
@@ -86262,8 +86262,8 @@
       "day_change_pct": 1.39,
       "day_high": 3362.0,
       "day_low": 3275.0,
-      "volume": 1924784,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1840460,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 45.5,
     "day_change_pct": 1.39,
@@ -86271,7 +86271,7 @@
     "month_change_pct": -8.36,
     "day_high": 3362.0,
     "day_low": 3275.0,
-    "volume": 1924784,
+    "volume": 1840460,
     "sub_industry": "Consumer Retail & Fashion",
     "macro_sector": "Consumer Retail & Apparel",
     "book_value": 130.99,
@@ -86634,8 +86634,8 @@
       "day_change_pct": -0.44,
       "day_high": 1154.4,
       "day_low": 1107.0,
-      "volume": 738508,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 714332,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -5.0,
     "day_change_pct": -0.44,
@@ -86643,7 +86643,7 @@
     "month_change_pct": 4.05,
     "day_high": 1154.4,
     "day_low": 1107.0,
-    "volume": 738508,
+    "volume": 714332,
     "sub_industry": "Defence Electronics & UAVs",
     "macro_sector": "Strategic Industries",
     "book_value": 261.17,
@@ -87006,8 +87006,8 @@
       "day_change_pct": -5.1,
       "day_high": 7140.0,
       "day_low": 6749.5,
-      "volume": 1421530,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1172057,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -363.0,
     "day_change_pct": -5.1,
@@ -87015,7 +87015,7 @@
     "month_change_pct": -9.55,
     "day_high": 7140.0,
     "day_low": 6749.5,
-    "volume": 1421530,
+    "volume": 1172057,
     "sub_industry": "Solar, Wind & Clean Power Generation",
     "macro_sector": "Energy & Utilities",
     "book_value": 2662.29,
@@ -87378,8 +87378,8 @@
       "day_change_pct": 1.64,
       "day_high": 219.55,
       "day_low": 212.9,
-      "volume": 14121975,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 9175994,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 3.55,
     "day_change_pct": 1.64,
@@ -87387,7 +87387,7 @@
     "month_change_pct": -2.3,
     "day_high": 219.55,
     "day_low": 212.9,
-    "volume": 14121975,
+    "volume": 9175994,
     "sub_industry": "Oil & Gas Exploration & Production (PSU)",
     "macro_sector": "Oil, Gas & Petrochemicals",
     "book_value": 295.5,
@@ -87710,7 +87710,7 @@
       "day_high": 151.99,
       "day_low": 137.01,
       "volume": 389858,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -9.94,
     "day_change_pct": -6.7,
@@ -88073,8 +88073,8 @@
       "day_change_pct": -3.53,
       "day_high": 65.28,
       "day_low": 61.8,
-      "volume": 39588888,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 37955429,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.29,
     "day_change_pct": -3.53,
@@ -88082,7 +88082,7 @@
     "month_change_pct": -1.51,
     "day_high": 65.28,
     "day_low": 61.8,
-    "volume": 39588888,
+    "volume": 37955429,
     "sub_industry": "Metals & Mining / Iron Ore",
     "macro_sector": "Metals, Mining & Steel",
     "book_value": 38.81,
@@ -88445,8 +88445,8 @@
       "day_change_pct": 1.62,
       "day_high": 2157.1,
       "day_low": 2085.0,
-      "volume": 1766506,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1563047,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 34.3,
     "day_change_pct": 1.62,
@@ -88454,7 +88454,7 @@
     "month_change_pct": -8.55,
     "day_high": 2157.1,
     "day_low": 2085.0,
-    "volume": 1766506,
+    "volume": 1563047,
     "sub_industry": "Formulations, APIs & Hospitals",
     "macro_sector": "Healthcare",
     "book_value": 760.52,
@@ -88818,7 +88818,7 @@
       "day_high": 1659.3,
       "day_low": 1580.4,
       "volume": 202612,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 53.7,
     "day_change_pct": 3.36,
@@ -89149,7 +89149,7 @@
       "day_high": 801.65,
       "day_low": 775.1,
       "volume": 311888,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -12.9,
     "day_change_pct": -1.62,
@@ -89480,7 +89480,7 @@
       "day_high": 691.2,
       "day_low": 651.6,
       "volume": 200179,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -31.55,
     "day_change_pct": -4.59,
@@ -89811,7 +89811,7 @@
       "day_high": 1772.8,
       "day_low": 1715.6,
       "volume": 246995,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -30.4,
     "day_change_pct": -1.72,
@@ -90142,7 +90142,7 @@
       "day_high": 82.61,
       "day_low": 79.6,
       "volume": 1032853,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.21,
     "day_change_pct": -1.48,
@@ -90473,7 +90473,7 @@
       "day_high": 280.0,
       "day_low": 265.75,
       "volume": 1600995,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.85,
     "day_change_pct": 0.31,
@@ -90804,7 +90804,7 @@
       "day_high": 256.95,
       "day_low": 256.95,
       "volume": 7942,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -13.5,
     "day_change_pct": -4.99,
@@ -91135,7 +91135,7 @@
       "day_high": 68.15,
       "day_low": 64.91,
       "volume": 197326,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.54,
     "day_change_pct": -3.74,
@@ -91466,7 +91466,7 @@
       "day_high": 85.24,
       "day_low": 80.0,
       "volume": 1683355,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -3.67,
     "day_change_pct": -4.33,
@@ -91797,7 +91797,7 @@
       "day_high": 55.67,
       "day_low": 52.53,
       "volume": 24086,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.76,
     "day_change_pct": -4.99,
@@ -92128,7 +92128,7 @@
       "day_high": 19.75,
       "day_low": 18.43,
       "volume": 220800,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.73,
     "day_change_pct": -3.78,
@@ -92459,7 +92459,7 @@
       "day_high": 1034.4,
       "day_low": 993.0,
       "volume": 192160,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -6.8,
     "day_change_pct": -0.67,
@@ -92790,7 +92790,7 @@
       "day_high": 43.78,
       "day_low": 41.5,
       "volume": 3904544,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.85,
     "day_change_pct": -4.24,
@@ -93121,7 +93121,7 @@
       "day_high": 466.25,
       "day_low": 457.85,
       "volume": 354923,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.25,
     "day_change_pct": -0.27,
@@ -93452,7 +93452,7 @@
       "day_high": 610.45,
       "day_low": 575.6,
       "volume": 697447,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -17.3,
     "day_change_pct": -2.9,
@@ -93783,7 +93783,7 @@
       "day_high": 35.23,
       "day_low": 33.5,
       "volume": 850782,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.23,
     "day_change_pct": -3.53,
@@ -94114,7 +94114,7 @@
       "day_high": 114.75,
       "day_low": 111.0,
       "volume": 813861,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.39,
     "day_change_pct": -1.23,
@@ -94445,7 +94445,7 @@
       "day_high": 218.95,
       "day_low": 210.65,
       "volume": 14471,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.4,
     "day_change_pct": -2.0,
@@ -94776,7 +94776,7 @@
       "day_high": 862.3,
       "day_low": 827.2,
       "volume": 74451,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -21.95,
     "day_change_pct": -2.57,
@@ -95107,7 +95107,7 @@
       "day_high": 121.3,
       "day_low": 112.9,
       "volume": 9055341,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -9.79,
     "day_change_pct": -7.9,
@@ -95438,7 +95438,7 @@
       "day_high": 266.9,
       "day_low": 259.1,
       "volume": 11772,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -3.35,
     "day_change_pct": -1.26,
@@ -95769,7 +95769,7 @@
       "day_high": 79.03,
       "day_low": 74.54,
       "volume": 555451,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -3.66,
     "day_change_pct": -4.62,
@@ -96100,7 +96100,7 @@
       "day_high": 1955.5,
       "day_low": 1875.3,
       "volume": 489678,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 47.4,
     "day_change_pct": 2.51,
@@ -96431,7 +96431,7 @@
       "day_high": 176.89,
       "day_low": 171.11,
       "volume": 335343,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.34,
     "day_change_pct": -1.34,
@@ -96795,7 +96795,7 @@
       "day_high": 410.0,
       "day_low": 392.0,
       "volume": 72752,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 7.9,
     "day_change_pct": 2.01,
@@ -97167,7 +97167,7 @@
       "day_high": 148.44,
       "day_low": 139.1,
       "volume": 1933936,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -7.24,
     "day_change_pct": -4.92,
@@ -97538,8 +97538,8 @@
       "day_change_pct": -0.21,
       "day_high": 1422.8,
       "day_low": 1397.0,
-      "volume": 2237494,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1977440,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.9,
     "day_change_pct": -0.21,
@@ -97547,7 +97547,7 @@
     "month_change_pct": -5.75,
     "day_high": 1422.8,
     "day_low": 1397.0,
-    "volume": 2237494,
+    "volume": 1977440,
     "sub_industry": "Enterprise Software & Cloud",
     "macro_sector": "Technology",
     "book_value": 224.52,
@@ -97869,8 +97869,8 @@
       "day_change_pct": -1.3,
       "day_high": 26990.0,
       "day_low": 26500.0,
-      "volume": 60699,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 59895,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -350.0,
     "day_change_pct": -1.3,
@@ -97878,7 +97878,7 @@
     "month_change_pct": -3.38,
     "day_high": 26990.0,
     "day_low": 26500.0,
-    "volume": 60699,
+    "volume": 59895,
     "sub_industry": "Specialized Auto & Engine Manufacturing",
     "macro_sector": "Automobiles & Auto Components",
     "book_value": 3127.62,
@@ -98241,8 +98241,8 @@
       "day_change_pct": 0.73,
       "day_high": 5187.5,
       "day_low": 5067.5,
-      "volume": 610094,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 451805,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 37.5,
     "day_change_pct": 0.73,
@@ -98250,7 +98250,7 @@
     "month_change_pct": -0.43,
     "day_high": 5187.5,
     "day_low": 5067.5,
-    "volume": 610094,
+    "volume": 451805,
     "sub_industry": "Formulations, APIs & Hospitals",
     "macro_sector": "Healthcare",
     "book_value": 1921.32,
@@ -98573,7 +98573,7 @@
       "day_high": 71.71,
       "day_low": 68.5,
       "volume": 4385027,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.02,
     "day_change_pct": -2.85,
@@ -98944,8 +98944,8 @@
       "day_change_pct": -1.01,
       "day_high": 5324.5,
       "day_low": 5208.0,
-      "volume": 458876,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 433806,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -53.0,
     "day_change_pct": -1.01,
@@ -98953,7 +98953,7 @@
     "month_change_pct": -9.38,
     "day_high": 5324.5,
     "day_low": 5208.0,
-    "volume": 458876,
+    "volume": 433806,
     "sub_industry": "Two-Wheelers / Automotive",
     "macro_sector": "Automobiles & Auto Components",
     "book_value": 1080.08,
@@ -99316,8 +99316,8 @@
       "day_change_pct": 1.78,
       "day_high": 147.17,
       "day_low": 144.1,
-      "volume": 14477226,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 12705373,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 2.57,
     "day_change_pct": 1.78,
@@ -99325,7 +99325,7 @@
     "month_change_pct": -3.97,
     "day_high": 147.17,
     "day_low": 144.1,
-    "volume": 14477226,
+    "volume": 12705373,
     "sub_industry": "Upstream E&P & City Gas Distribution",
     "macro_sector": "Energy",
     "book_value": 34.69,
@@ -99648,7 +99648,7 @@
       "day_high": 1009.0,
       "day_low": 952.6,
       "volume": 742969,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -36.85,
     "day_change_pct": -3.69,
@@ -100011,8 +100011,8 @@
       "day_change_pct": 0.42,
       "day_high": 466.25,
       "day_low": 457.5,
-      "volume": 1143948,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1088853,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 1.95,
     "day_change_pct": 0.42,
@@ -100020,7 +100020,7 @@
     "month_change_pct": -5.47,
     "day_high": 466.25,
     "day_low": 457.5,
-    "volume": 1143948,
+    "volume": 1088853,
     "sub_industry": "Logistics & Supply Chain",
     "macro_sector": "Infrastructure, EPC & Logistics",
     "book_value": 129.79,
@@ -100383,8 +100383,8 @@
       "day_change_pct": -2.61,
       "day_high": 1360.9,
       "day_low": 1304.5,
-      "volume": 1252641,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1182003,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -35.0,
     "day_change_pct": -2.61,
@@ -100392,7 +100392,7 @@
     "month_change_pct": 5.48,
     "day_high": 1360.9,
     "day_low": 1304.5,
-    "volume": 1252641,
+    "volume": 1182003,
     "sub_industry": "Capital Markets / Depository",
     "macro_sector": "Capital Markets & Exchanges",
     "book_value": 93.77,
@@ -100755,8 +100755,8 @@
       "day_change_pct": -0.92,
       "day_high": 492.35,
       "day_low": 469.95,
-      "volume": 4546059,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 4322722,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.45,
     "day_change_pct": -0.92,
@@ -100764,7 +100764,7 @@
     "month_change_pct": -8.82,
     "day_high": 492.35,
     "day_low": 469.95,
-    "volume": 4546059,
+    "volume": 4322722,
     "sub_industry": "Solar, Wind & Clean Power Generation",
     "macro_sector": "Energy & Utilities",
     "book_value": 144.89,
@@ -101128,7 +101128,7 @@
       "day_high": 1537.0,
       "day_low": 1460.5,
       "volume": 892243,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -45.9,
     "day_change_pct": -3.03,
@@ -101499,8 +101499,8 @@
       "day_change_pct": -1.61,
       "day_high": 284.3,
       "day_low": 271.35,
-      "volume": 3910059,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 3207342,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.5,
     "day_change_pct": -1.61,
@@ -101508,7 +101508,7 @@
     "month_change_pct": -7.86,
     "day_high": 284.3,
     "day_low": 271.35,
-    "volume": 3910059,
+    "volume": 3207342,
     "sub_industry": "Power Finance / NBFC",
     "macro_sector": "Banking & Financial Services (BFSI)",
     "book_value": 319.8,
@@ -101872,7 +101872,7 @@
       "day_high": 1124.2,
       "day_low": 1066.5,
       "volume": 164862,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -40.8,
     "day_change_pct": -3.65,
@@ -102235,8 +102235,8 @@
       "day_change_pct": -0.05,
       "day_high": 1104.0,
       "day_low": 1082.5,
-      "volume": 5407612,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 4599992,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.5,
     "day_change_pct": -0.05,
@@ -102244,7 +102244,7 @@
     "month_change_pct": -8.22,
     "day_high": 1104.0,
     "day_low": 1082.5,
-    "volume": 5407612,
+    "volume": 4599992,
     "sub_industry": "IT Services & Consulting",
     "macro_sector": "IT & Cloud Technologies",
     "book_value": 226.75,
@@ -102607,8 +102607,8 @@
       "day_change_pct": -2.5,
       "day_high": 136.9,
       "day_low": 130.72,
-      "volume": 39829276,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 36864616,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -3.35,
     "day_change_pct": -2.5,
@@ -102616,7 +102616,7 @@
     "month_change_pct": -3.1,
     "day_high": 136.9,
     "day_low": 130.72,
-    "volume": 39829276,
+    "volume": 36864616,
     "sub_industry": "Commercial Vehicles / Auto",
     "macro_sector": "Automobiles & Auto Components",
     "book_value": 24.25,
@@ -102980,7 +102980,7 @@
       "day_high": 2198.0,
       "day_low": 2074.8,
       "volume": 1333017,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 53.0,
     "day_change_pct": 2.53,
@@ -103351,8 +103351,8 @@
       "day_change_pct": -5.32,
       "day_high": 4329.3,
       "day_low": 4100.0,
-      "volume": 2445548,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1741038,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -230.4,
     "day_change_pct": -5.32,
@@ -103360,7 +103360,7 @@
     "month_change_pct": -8.54,
     "day_high": 4329.3,
     "day_low": 4100.0,
-    "volume": 2445548,
+    "volume": 1741038,
     "sub_industry": "Heavy Engines & Power Gen",
     "macro_sector": "Capital Goods",
     "book_value": 1678.33,
@@ -103724,7 +103724,7 @@
       "day_high": 786.7,
       "day_low": 755.0,
       "volume": 35057,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -15.25,
     "day_change_pct": -1.98,
@@ -104095,8 +104095,8 @@
       "day_change_pct": 1.19,
       "day_high": 5444.5,
       "day_low": 5323.5,
-      "volume": 1006073,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 983621,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 63.0,
     "day_change_pct": 1.19,
@@ -104104,7 +104104,7 @@
     "month_change_pct": -6.92,
     "day_high": 5444.5,
     "day_low": 5323.5,
-    "volume": 1006073,
+    "volume": 983621,
     "sub_industry": "Defence Electronics & UAVs",
     "macro_sector": "Strategic Industries",
     "book_value": 690.36,
@@ -104468,7 +104468,7 @@
       "day_high": 3163.5,
       "day_low": 3011.2,
       "volume": 292161,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -128.9,
     "day_change_pct": -4.07,
@@ -104839,8 +104839,8 @@
       "day_change_pct": 0.43,
       "day_high": 1764.4,
       "day_low": 1710.9,
-      "volume": 995306,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 829191,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 7.5,
     "day_change_pct": 0.43,
@@ -104848,7 +104848,7 @@
     "month_change_pct": -7.13,
     "day_high": 1764.4,
     "day_low": 1710.9,
-    "volume": 995306,
+    "volume": 829191,
     "sub_industry": "Life Insurance Monopoly",
     "macro_sector": "Insurance",
     "book_value": 1109.38,
@@ -105212,7 +105212,7 @@
       "day_high": 834.75,
       "day_low": 794.0,
       "volume": 339293,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -30.6,
     "day_change_pct": -3.68,
@@ -105584,7 +105584,7 @@
       "day_high": 153.53,
       "day_low": 146.0,
       "volume": 604321,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.56,
     "day_change_pct": -3.01,
@@ -105915,7 +105915,7 @@
       "day_high": 3773.0,
       "day_low": 3500.0,
       "volume": 15193,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 148.1,
     "day_change_pct": 4.12,
@@ -106279,7 +106279,7 @@
       "day_high": 118.02,
       "day_low": 113.0,
       "volume": 3428483,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -3.93,
     "day_change_pct": -3.33,
@@ -106650,8 +106650,8 @@
       "day_change_pct": -1.82,
       "day_high": 159.98,
       "day_low": 152.22,
-      "volume": 49073518,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 37499586,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.88,
     "day_change_pct": -1.82,
@@ -106659,7 +106659,7 @@
     "month_change_pct": -2.46,
     "day_high": 159.98,
     "day_low": 152.22,
-    "volume": 49073518,
+    "volume": 37499586,
     "sub_industry": "Mining, Steel & Non-Ferrous Metals",
     "macro_sector": "Basic Materials",
     "book_value": 86.36,
@@ -107023,7 +107023,7 @@
       "day_high": 419.7,
       "day_low": 390.0,
       "volume": 1517483,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -22.35,
     "day_change_pct": -5.34,
@@ -107395,7 +107395,7 @@
       "day_high": 216.71,
       "day_low": 204.0,
       "volume": 912415,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -9.57,
     "day_change_pct": -4.44,
@@ -107759,7 +107759,7 @@
       "day_high": 2169.5,
       "day_low": 2077.1,
       "volume": 588448,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -32.4,
     "day_change_pct": -1.51,
@@ -108090,7 +108090,7 @@
       "day_high": 13.04,
       "day_low": 11.92,
       "volume": 347351370,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.91,
     "day_change_pct": -7.05,
@@ -108446,7 +108446,7 @@
       "day_high": 155.1,
       "day_low": 146.3,
       "volume": 4915546,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -6.34,
     "day_change_pct": -4.12,
@@ -108777,7 +108777,7 @@
       "day_high": 621.35,
       "day_low": 618.0,
       "volume": 152,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 1.7,
     "day_change_pct": 0.27,
@@ -109148,8 +109148,8 @@
       "day_change_pct": -4.38,
       "day_high": 543.85,
       "day_low": 521.15,
-      "volume": 1224501,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1201060,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -23.85,
     "day_change_pct": -4.38,
@@ -109157,7 +109157,7 @@
     "month_change_pct": -10.78,
     "day_high": 543.85,
     "day_low": 521.15,
-    "volume": 1224501,
+    "volume": 1201060,
     "sub_industry": "Consumer Electronics & EMS",
     "macro_sector": "Consumer Electronics & EMS",
     "book_value": 106.69,
@@ -109520,8 +109520,8 @@
       "day_change_pct": -4.75,
       "day_high": 32.24,
       "day_low": 30.14,
-      "volume": 60697728,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 58827358,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.52,
     "day_change_pct": -4.75,
@@ -109529,7 +109529,7 @@
     "month_change_pct": -4.17,
     "day_high": 32.24,
     "day_low": 30.14,
-    "volume": 60697728,
+    "volume": 58827358,
     "sub_industry": "Renewable Energy / Wind",
     "macro_sector": "Renewable Energy & Green Power",
     "book_value": 7.11,
@@ -109893,7 +109893,7 @@
       "day_high": 1094.0,
       "day_low": 1075.3,
       "volume": 54042,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 1.1,
     "day_change_pct": 0.1,
@@ -110264,8 +110264,8 @@
       "day_change_pct": -1.38,
       "day_high": 1105.6,
       "day_low": 1063.0,
-      "volume": 619883,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 594388,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -15.0,
     "day_change_pct": -1.38,
@@ -110273,7 +110273,7 @@
     "month_change_pct": 2.09,
     "day_high": 1105.6,
     "day_low": 1063.0,
-    "volume": 619883,
+    "volume": 594388,
     "sub_industry": "Mining, Steel & Non-Ferrous Metals",
     "macro_sector": "Basic Materials",
     "book_value": 491.5,
@@ -110596,7 +110596,7 @@
       "day_high": 411.45,
       "day_low": 390.25,
       "volume": 75495,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -13.1,
     "day_change_pct": -3.2,
@@ -110968,7 +110968,7 @@
       "day_high": 1025.7,
       "day_low": 998.0,
       "volume": 21796,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.2,
     "day_change_pct": -0.12,
@@ -111340,7 +111340,7 @@
       "day_high": 234.75,
       "day_low": 217.0,
       "volume": 130125,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -12.3,
     "day_change_pct": -5.32,
@@ -111703,8 +111703,8 @@
       "day_change_pct": 1.07,
       "day_high": 1775.9,
       "day_low": 1739.3,
-      "volume": 468835,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 457420,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 18.7,
     "day_change_pct": 1.07,
@@ -111712,7 +111712,7 @@
     "month_change_pct": -10.1,
     "day_high": 1775.9,
     "day_low": 1739.3,
-    "volume": 468835,
+    "volume": 457420,
     "sub_industry": "Real Estate & Agri-Business",
     "macro_sector": "Real Estate & Urban Development",
     "book_value": 635.96,
@@ -112035,7 +112035,7 @@
       "day_high": 438.0,
       "day_low": 416.1,
       "volume": 560571,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -21.9,
     "day_change_pct": -5.0,
@@ -112407,7 +112407,7 @@
       "day_high": 5195.0,
       "day_low": 4962.0,
       "volume": 46898,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -74.0,
     "day_change_pct": -1.45,
@@ -112778,8 +112778,8 @@
       "day_change_pct": 0.92,
       "day_high": 298.9,
       "day_low": 291.85,
-      "volume": 4389219,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 3906500,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 2.7,
     "day_change_pct": 0.92,
@@ -112787,7 +112787,7 @@
     "month_change_pct": -2.07,
     "day_high": 298.9,
     "day_low": 291.85,
-    "volume": 4389219,
+    "volume": 3906500,
     "sub_industry": "Specialty Chemicals & Agrochem",
     "macro_sector": "Chemicals",
     "book_value": 73.88,
@@ -113151,7 +113151,7 @@
       "day_high": 432.9,
       "day_low": 425.25,
       "volume": 938575,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 2.15,
     "day_change_pct": 0.5,
@@ -113522,8 +113522,8 @@
       "day_change_pct": -5.41,
       "day_high": 10.64,
       "day_low": 9.73,
-      "volume": 1097420043,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1003573999,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.57,
     "day_change_pct": -5.41,
@@ -113531,7 +113531,7 @@
     "month_change_pct": 18.73,
     "day_high": 10.64,
     "day_low": 9.73,
-    "volume": 1097420043,
+    "volume": 1003573999,
     "sub_industry": "Telecom Carriers, 5G Infra & Media",
     "macro_sector": "Communications",
     "book_value": 6.34,
@@ -113894,8 +113894,8 @@
       "day_change_pct": -2.15,
       "day_high": 2166.6,
       "day_low": 2103.6,
-      "volume": 1343140,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1194564,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -46.2,
     "day_change_pct": -2.15,
@@ -113903,7 +113903,7 @@
     "month_change_pct": -5.88,
     "day_high": 2166.6,
     "day_low": 2103.6,
-    "volume": 1343140,
+    "volume": 1194564,
     "sub_industry": "Packaged Foods & Beverages",
     "macro_sector": "Consumer Staples",
     "book_value": 324.71,
@@ -114266,8 +114266,8 @@
       "day_change_pct": 3.24,
       "day_high": 3520.0,
       "day_low": 3396.0,
-      "volume": 647567,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 625336,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 110.5,
     "day_change_pct": 3.24,
@@ -114275,7 +114275,7 @@
     "month_change_pct": -8.98,
     "day_high": 3520.0,
     "day_low": 3396.0,
-    "volume": 647567,
+    "volume": 625336,
     "sub_industry": "General Engineering & Manufacturing",
     "macro_sector": "Industrial Goods",
     "book_value": 1840.21,
@@ -114638,8 +114638,8 @@
       "day_change_pct": 0.6,
       "day_high": 851.0,
       "day_low": 830.4,
-      "volume": 783686,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 753527,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 5.0,
     "day_change_pct": 0.6,
@@ -114647,7 +114647,7 @@
     "month_change_pct": -16.49,
     "day_high": 851.0,
     "day_low": 830.4,
-    "volume": 783686,
+    "volume": 753527,
     "sub_industry": "Packaged Foods & Beverages",
     "macro_sector": "Consumer Staples",
     "book_value": 116.14,
@@ -115011,7 +115011,7 @@
       "day_high": 162.94,
       "day_low": 158.15,
       "volume": 272334,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.89,
     "day_change_pct": -0.55,
@@ -115383,7 +115383,7 @@
       "day_high": 436.4,
       "day_low": 409.2,
       "volume": 263083,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -18.85,
     "day_change_pct": -4.35,
@@ -115755,7 +115755,7 @@
       "day_high": 14971.0,
       "day_low": 14322.0,
       "volume": 24917,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 574.0,
     "day_change_pct": 4.01,
@@ -116127,7 +116127,7 @@
       "day_high": 1321.0,
       "day_low": 1261.1,
       "volume": 184231,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -37.6,
     "day_change_pct": -2.87,
@@ -116499,7 +116499,7 @@
       "day_high": 244.06,
       "day_low": 239.54,
       "volume": 150183,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.03,
     "day_change_pct": -0.01,
@@ -116871,7 +116871,7 @@
       "day_high": 322.75,
       "day_low": 309.95,
       "volume": 131134,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -5.3,
     "day_change_pct": -1.67,
@@ -117242,8 +117242,8 @@
       "day_change_pct": -0.91,
       "day_high": 3763.6,
       "day_low": 3648.9,
-      "volume": 487312,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 423129,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -33.4,
     "day_change_pct": -0.91,
@@ -117251,7 +117251,7 @@
     "month_change_pct": -8.65,
     "day_high": 3763.6,
     "day_low": 3648.9,
-    "volume": 487312,
+    "volume": 423129,
     "sub_industry": "Enterprise Software & Cloud",
     "macro_sector": "Technology",
     "book_value": 876.95,
@@ -117574,7 +117574,7 @@
       "day_high": 129.67,
       "day_low": 115.0,
       "volume": 23443,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.75,
     "day_change_pct": -1.39,
@@ -117945,8 +117945,8 @@
       "day_change_pct": -1.52,
       "day_high": 22800.0,
       "day_low": 21975.0,
-      "volume": 25739,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 24821,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -340.0,
     "day_change_pct": -1.52,
@@ -117954,7 +117954,7 @@
     "month_change_pct": -10.23,
     "day_high": 22800.0,
     "day_low": 21975.0,
-    "volume": 25739,
+    "volume": 24821,
     "sub_industry": "Enterprise Software & Cloud",
     "macro_sector": "Technology",
     "book_value": 2961.05,
@@ -118277,7 +118277,7 @@
       "day_high": 501.7,
       "day_low": 395.3,
       "volume": 2161753,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -96.4,
     "day_change_pct": -19.51,
@@ -118608,7 +118608,7 @@
       "day_high": 1872.2,
       "day_low": 1806.2,
       "volume": 15349,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -26.6,
     "day_change_pct": -1.43,
@@ -118939,7 +118939,7 @@
       "day_high": 176.65,
       "day_low": 171.0,
       "volume": 71250,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.1,
     "day_change_pct": -0.06,
@@ -119270,7 +119270,7 @@
       "day_high": 9.0,
       "day_low": 8.5,
       "volume": 3845,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.25,
     "day_change_pct": -2.84,
@@ -119642,7 +119642,7 @@
       "day_high": 160.96,
       "day_low": 152.98,
       "volume": 636953,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -5.63,
     "day_change_pct": -3.51,
@@ -120014,7 +120014,7 @@
       "day_high": 348.95,
       "day_low": 335.1,
       "volume": 98840,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -6.6,
     "day_change_pct": -1.92,
@@ -120385,8 +120385,8 @@
       "day_change_pct": -0.11,
       "day_high": 1319.8,
       "day_low": 1293.5,
-      "volume": 1278029,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1225571,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.4,
     "day_change_pct": -0.11,
@@ -120394,7 +120394,7 @@
     "month_change_pct": 2.89,
     "day_high": 1319.8,
     "day_low": 1293.5,
-    "volume": 1278029,
+    "volume": 1225571,
     "sub_industry": "Formulations, APIs & Hospitals",
     "macro_sector": "Healthcare",
     "book_value": 261.2,
@@ -120757,8 +120757,8 @@
       "day_change_pct": 2.67,
       "day_high": 152.74,
       "day_low": 145.13,
-      "volume": 29315725,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 28265383,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 3.88,
     "day_change_pct": 2.67,
@@ -120766,7 +120766,7 @@
     "month_change_pct": -1.76,
     "day_high": 152.74,
     "day_low": 145.13,
-    "volume": 29315725,
+    "volume": 28265383,
     "sub_industry": "Private / Public Banking & NBFCs",
     "macro_sector": "BFSI",
     "book_value": 89.79,
@@ -121129,8 +121129,8 @@
       "day_change_pct": -3.22,
       "day_high": 1151.3,
       "day_low": 1109.8,
-      "volume": 434621,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 386862,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -36.9,
     "day_change_pct": -3.22,
@@ -121138,7 +121138,7 @@
     "month_change_pct": -9.21,
     "day_high": 1151.3,
     "day_low": 1109.8,
-    "volume": 434621,
+    "volume": 386862,
     "sub_industry": "Cables, Transformers & Transmission",
     "macro_sector": "Capital Goods",
     "book_value": 279.48,
@@ -121501,8 +121501,8 @@
       "day_change_pct": -1.43,
       "day_high": 1038.8,
       "day_low": 1011.9,
-      "volume": 309029,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 290175,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -14.7,
     "day_change_pct": -1.43,
@@ -121510,7 +121510,7 @@
     "month_change_pct": -11.55,
     "day_high": 1038.8,
     "day_low": 1011.9,
-    "volume": 309029,
+    "volume": 290175,
     "sub_industry": "FMEG & Cables Flagship",
     "macro_sector": "Consumer Electricals",
     "book_value": 384.67,
@@ -121874,7 +121874,7 @@
       "day_high": 3509.7,
       "day_low": 3389.8,
       "volume": 32981,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -23.3,
     "day_change_pct": -0.68,
@@ -122245,8 +122245,8 @@
       "day_change_pct": 0.03,
       "day_high": 1529.4,
       "day_low": 1498.8,
-      "volume": 2027451,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1832246,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.5,
     "day_change_pct": 0.03,
@@ -122254,7 +122254,7 @@
     "month_change_pct": -5.37,
     "day_high": 1529.4,
     "day_low": 1498.8,
-    "volume": 2027451,
+    "volume": 1832246,
     "sub_industry": "Formulations, APIs & Hospitals",
     "macro_sector": "Healthcare",
     "book_value": 552.75,
@@ -122577,7 +122577,7 @@
       "day_high": 411.8,
       "day_low": 386.45,
       "volume": 284232,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -15.65,
     "day_change_pct": -3.85,
@@ -122948,8 +122948,8 @@
       "day_change_pct": 3.8,
       "day_high": 448.4,
       "day_low": 423.7,
-      "volume": 10027949,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 9062160,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 16.4,
     "day_change_pct": 3.8,
@@ -122957,7 +122957,7 @@
     "month_change_pct": -7.37,
     "day_high": 448.4,
     "day_low": 423.7,
-    "volume": 10027949,
+    "volume": 9062160,
     "sub_industry": "Formulations, APIs & Hospitals",
     "macro_sector": "Healthcare",
     "book_value": 88.64,
@@ -123321,7 +123321,7 @@
       "day_high": 145.44,
       "day_low": 138.69,
       "volume": 2091695,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.32,
     "day_change_pct": -2.99,
@@ -123652,7 +123652,7 @@
       "day_high": 9.16,
       "day_low": 9.16,
       "volume": 0,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.0,
     "day_change_pct": 0.0,
@@ -123983,7 +123983,7 @@
       "day_high": 28.3,
       "day_low": 26.42,
       "volume": 13347163,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.7,
     "day_change_pct": -2.49,
@@ -124355,7 +124355,7 @@
       "day_high": 61.95,
       "day_low": 57.1,
       "volume": 8793215,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.19,
     "day_change_pct": -2.01,
@@ -124685,8 +124685,8 @@
       "day_change_pct": 3.4,
       "day_high": 2358.0,
       "day_low": 2234.0,
-      "volume": 3192032,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 3032281,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 76.1,
     "day_change_pct": 3.4,
@@ -124694,7 +124694,7 @@
     "month_change_pct": 13.97,
     "day_high": 2358.0,
     "day_low": 2234.0,
-    "volume": 3192032,
+    "volume": 3032281,
     "sub_industry": "Formulations, APIs & Hospitals",
     "macro_sector": "Healthcare",
     "book_value": 945.43,
@@ -125049,8 +125049,8 @@
       "day_change_pct": 0.27,
       "day_high": 1088.8,
       "day_low": 1037.2,
-      "volume": 762929,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 695135,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 2.9,
     "day_change_pct": 0.27,
@@ -125058,7 +125058,7 @@
     "month_change_pct": -4.88,
     "day_high": 1088.8,
     "day_low": 1037.2,
-    "volume": 762929,
+    "volume": 695135,
     "sub_industry": "Defence & Aerospace",
     "macro_sector": "Defence & Aerospace",
     "book_value": 115.78,
@@ -125421,8 +125421,8 @@
       "day_change_pct": -1.66,
       "day_high": 301.6,
       "day_low": 293.1,
-      "volume": 12886208,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 10659313,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.95,
     "day_change_pct": -1.66,
@@ -125430,7 +125430,7 @@
     "month_change_pct": -6.78,
     "day_high": 301.6,
     "day_low": 293.1,
-    "volume": 12886208,
+    "volume": 10659313,
     "sub_industry": "Diversified FMCG, Hotels, Agri & Paper",
     "macro_sector": "FMCG & Consumer Products",
     "book_value": 57.87,
@@ -125778,7 +125778,7 @@
       "day_high": 147.74,
       "day_low": 139.49,
       "volume": 793858,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -6.26,
     "day_change_pct": -4.28,
@@ -126150,7 +126150,7 @@
       "day_high": 6102.0,
       "day_low": 5751.0,
       "volume": 65458,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -335.0,
     "day_change_pct": -5.49,
@@ -126481,7 +126481,7 @@
       "day_high": 75.99,
       "day_low": 71.36,
       "volume": 250210,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.23,
     "day_change_pct": -1.64,
@@ -126812,7 +126812,7 @@
       "day_high": 415.0,
       "day_low": 402.4,
       "volume": 2660402,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -5.35,
     "day_change_pct": -1.3,
@@ -127184,7 +127184,7 @@
       "day_high": 916.9,
       "day_low": 872.2,
       "volume": 661054,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -31.0,
     "day_change_pct": -3.39,
@@ -127556,7 +127556,7 @@
       "day_high": 206.84,
       "day_low": 198.14,
       "volume": 5014834,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.6,
     "day_change_pct": -0.3,
@@ -127928,7 +127928,7 @@
       "day_high": 1205.9,
       "day_low": 1159.9,
       "volume": 328001,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -11.6,
     "day_change_pct": -0.98,
@@ -128259,7 +128259,7 @@
       "day_high": 50.0,
       "day_low": 46.25,
       "volume": 15408,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 1.15,
     "day_change_pct": 2.37,
@@ -128590,7 +128590,7 @@
       "day_high": 400.45,
       "day_low": 385.0,
       "volume": 751936,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -13.1,
     "day_change_pct": -3.28,
@@ -128961,8 +128961,8 @@
       "day_change_pct": -1.96,
       "day_high": 340.25,
       "day_low": 316.25,
-      "volume": 8983330,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 8831173,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -6.4,
     "day_change_pct": -1.96,
@@ -128970,7 +128970,7 @@
     "month_change_pct": -7.89,
     "day_high": 340.25,
     "day_low": 316.25,
-    "volume": 8983330,
+    "volume": 8831173,
     "sub_industry": "Cement, Pipes & Ceramic Surfaces",
     "macro_sector": "Construction Materials",
     "book_value": 90.02,
@@ -129334,7 +129334,7 @@
       "day_high": 1385.0,
       "day_low": 1338.2,
       "volume": 387059,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.7,
     "day_change_pct": 0.05,
@@ -129706,7 +129706,7 @@
       "day_high": 589.0,
       "day_low": 571.65,
       "volume": 61027,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.5,
     "day_change_pct": -0.78,
@@ -130078,7 +130078,7 @@
       "day_high": 53.41,
       "day_low": 50.65,
       "volume": 389421,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.62,
     "day_change_pct": -3.09,
@@ -130409,7 +130409,7 @@
       "day_high": 147.6,
       "day_low": 140.48,
       "volume": 866736,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.24,
     "day_change_pct": -1.55,
@@ -130740,7 +130740,7 @@
       "day_high": 67.0,
       "day_low": 63.5,
       "volume": 861180,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.37,
     "day_change_pct": -3.58,
@@ -131112,7 +131112,7 @@
       "day_high": 1890.4,
       "day_low": 1812.5,
       "volume": 697269,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 41.3,
     "day_change_pct": 2.27,
@@ -131484,7 +131484,7 @@
       "day_high": 2077.4,
       "day_low": 1994.7,
       "volume": 39566,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -71.7,
     "day_change_pct": -3.46,
@@ -131840,7 +131840,7 @@
       "day_high": 229.78,
       "day_low": 215.31,
       "volume": 1000151,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -9.46,
     "day_change_pct": -4.15,
@@ -132212,7 +132212,7 @@
       "day_high": 308.7,
       "day_low": 292.6,
       "volume": 970311,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -8.4,
     "day_change_pct": -2.77,
@@ -132584,7 +132584,7 @@
       "day_high": 509.8,
       "day_low": 487.85,
       "volume": 54428,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -10.1,
     "day_change_pct": -2.02,
@@ -132915,7 +132915,7 @@
       "day_high": 192.43,
       "day_low": 185.5,
       "volume": 274131,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.62,
     "day_change_pct": -0.85,
@@ -133246,7 +133246,7 @@
       "day_high": 49.31,
       "day_low": 46.1,
       "volume": 9816987,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.08,
     "day_change_pct": -4.3,
@@ -133618,7 +133618,7 @@
       "day_high": 398.25,
       "day_low": 379.4,
       "volume": 6848111,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -10.45,
     "day_change_pct": -2.66,
@@ -133989,8 +133989,8 @@
       "day_change_pct": 0.87,
       "day_high": 250.6,
       "day_low": 240.95,
-      "volume": 11943878,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 10155966,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 2.15,
     "day_change_pct": 0.87,
@@ -133998,7 +133998,7 @@
     "month_change_pct": -12.4,
     "day_high": 250.6,
     "day_low": 240.95,
-    "volume": 11943878,
+    "volume": 10155966,
     "sub_industry": "Automobiles & EV",
     "macro_sector": "Automobiles & Auto Components",
     "book_value": 67.8,
@@ -134362,7 +134362,7 @@
       "day_high": 27135.0,
       "day_low": 26110.0,
       "volume": 14789,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -795.0,
     "day_change_pct": -2.93,
@@ -134693,7 +134693,7 @@
       "day_high": 451.2,
       "day_low": 424.0,
       "volume": 459984,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -19.4,
     "day_change_pct": -4.36,
@@ -135024,7 +135024,7 @@
       "day_high": 132.79,
       "day_low": 122.5,
       "volume": 1610256,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -7.7,
     "day_change_pct": -5.86,
@@ -135387,8 +135387,8 @@
       "day_change_pct": -6.14,
       "day_high": 51.52,
       "day_low": 45.61,
-      "volume": 48321141,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 48103156,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -3.04,
     "day_change_pct": -6.14,
@@ -135396,7 +135396,7 @@
     "month_change_pct": 1.96,
     "day_high": 51.52,
     "day_low": 45.61,
-    "volume": 48321141,
+    "volume": 48103156,
     "sub_industry": "Renewable Energy / Wind",
     "macro_sector": "Renewable Energy & Green Power",
     "book_value": 42.66,
@@ -135719,7 +135719,7 @@
       "day_high": 527.9,
       "day_low": 527.9,
       "volume": 15428,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.0,
     "day_change_pct": 0.0,
@@ -136091,7 +136091,7 @@
       "day_high": 234.83,
       "day_low": 224.5,
       "volume": 448145,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -7.54,
     "day_change_pct": -3.23,
@@ -136422,7 +136422,7 @@
       "day_high": 209.85,
       "day_low": 200.0,
       "volume": 149763,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.3,
     "day_change_pct": -2.07,
@@ -136793,8 +136793,8 @@
       "day_change_pct": -3.93,
       "day_high": 1858.4,
       "day_low": 1770.0,
-      "volume": 5023250,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 3939514,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -72.5,
     "day_change_pct": -3.93,
@@ -136802,7 +136802,7 @@
     "month_change_pct": -7.51,
     "day_high": 1858.4,
     "day_low": 1770.0,
-    "volume": 5023250,
+    "volume": 3939514,
     "sub_industry": "OEMs & Precision Auto Ancillaries",
     "macro_sector": "Automotive",
     "book_value": 557.98,
@@ -137125,7 +137125,7 @@
       "day_high": 486.15,
       "day_low": 436.25,
       "volume": 3249417,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -39.35,
     "day_change_pct": -8.17,
@@ -137456,7 +137456,7 @@
       "day_high": 94.0,
       "day_low": 91.37,
       "volume": 1645094,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 1.97,
     "day_change_pct": 2.16,
@@ -137787,7 +137787,7 @@
       "day_high": 32.27,
       "day_low": 30.0,
       "volume": 467641,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.61,
     "day_change_pct": -5.06,
@@ -138158,8 +138158,8 @@
       "day_change_pct": -0.54,
       "day_high": 364.45,
       "day_low": 351.6,
-      "volume": 8713754,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 8275377,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.95,
     "day_change_pct": -0.54,
@@ -138167,7 +138167,7 @@
     "month_change_pct": 1.55,
     "day_high": 364.45,
     "day_low": 351.6,
-    "volume": 8713754,
+    "volume": 8275377,
     "sub_industry": "Telecom Carriers, 5G Infra & Media",
     "macro_sector": "Communications",
     "book_value": 84.97,
@@ -138490,7 +138490,7 @@
       "day_high": 242.95,
       "day_low": 230.5,
       "volume": 245046,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -7.85,
     "day_change_pct": -3.27,
@@ -138862,7 +138862,7 @@
       "day_high": 7.61,
       "day_low": 7.61,
       "volume": 0,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.0,
     "day_change_pct": 0.0,
@@ -139234,7 +139234,7 @@
       "day_high": 1841.0,
       "day_low": 1762.6,
       "volume": 350267,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -53.8,
     "day_change_pct": -2.94,
@@ -139565,7 +139565,7 @@
       "day_high": 9.19,
       "day_low": 8.59,
       "volume": 95788,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.25,
     "day_change_pct": -2.81,
@@ -139936,8 +139936,8 @@
       "day_change_pct": 2.62,
       "day_high": 273.7,
       "day_low": 264.55,
-      "volume": 19727877,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 13554376,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 7.0,
     "day_change_pct": 2.62,
@@ -139945,7 +139945,7 @@
     "month_change_pct": -1.78,
     "day_high": 273.7,
     "day_low": 264.55,
-    "volume": 19727877,
+    "volume": 13554376,
     "sub_industry": "Power Transmission Utility (PSU)",
     "macro_sector": "Power & Electrical Equipment",
     "book_value": 108.05,
@@ -140309,7 +140309,7 @@
       "day_high": 234.55,
       "day_low": 205.99,
       "volume": 5740370,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -22.52,
     "day_change_pct": -9.75,
@@ -140673,7 +140673,7 @@
       "day_high": 28.79,
       "day_low": 27.02,
       "volume": 58520945,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.68,
     "day_change_pct": -5.81,
@@ -141004,7 +141004,7 @@
       "day_high": 28.27,
       "day_low": 26.25,
       "volume": 1197999,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.13,
     "day_change_pct": -4.05,
@@ -141335,7 +141335,7 @@
       "day_high": 108.81,
       "day_low": 95.69,
       "volume": 8174,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.67,
     "day_change_pct": -0.69,
@@ -141666,7 +141666,7 @@
       "day_high": 15.28,
       "day_low": 14.1,
       "volume": 20957715,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.77,
     "day_change_pct": -5.14,
@@ -142038,7 +142038,7 @@
       "day_high": 442.8,
       "day_low": 407.1,
       "volume": 1821134,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -20.45,
     "day_change_pct": -4.76,
@@ -142410,7 +142410,7 @@
       "day_high": 426.65,
       "day_low": 400.0,
       "volume": 276305,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -27.85,
     "day_change_pct": -6.49,
@@ -142782,7 +142782,7 @@
       "day_high": 135.23,
       "day_low": 129.0,
       "volume": 388728,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.24,
     "day_change_pct": -3.17,
@@ -143154,7 +143154,7 @@
       "day_high": 1094.4,
       "day_low": 1022.1,
       "volume": 396376,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -20.6,
     "day_change_pct": -1.95,
@@ -143485,7 +143485,7 @@
       "day_high": 76.4,
       "day_low": 72.5,
       "volume": 2423909,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.68,
     "day_change_pct": -3.54,
@@ -143816,7 +143816,7 @@
       "day_high": 271.05,
       "day_low": 253.3,
       "volume": 39891,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.2,
     "day_change_pct": -0.85,
@@ -144187,8 +144187,8 @@
       "day_change_pct": -2.55,
       "day_high": 1652.4,
       "day_low": 1590.3,
-      "volume": 216528,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 206429,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -41.8,
     "day_change_pct": -2.55,
@@ -144196,7 +144196,7 @@
     "month_change_pct": -3.65,
     "day_high": 1652.4,
     "day_low": 1590.3,
-    "volume": 216528,
+    "volume": 206429,
     "sub_industry": "Cables, Transformers & Transmission",
     "macro_sector": "Capital Goods",
     "book_value": 610.65,
@@ -144559,8 +144559,8 @@
       "day_change_pct": 2.6,
       "day_high": 187.94,
       "day_low": 182.53,
-      "volume": 9229782,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 6512978,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 4.76,
     "day_change_pct": 2.6,
@@ -144568,7 +144568,7 @@
     "month_change_pct": -7.51,
     "day_high": 187.94,
     "day_low": 182.53,
-    "volume": 9229782,
+    "volume": 6512978,
     "sub_industry": "Enterprise Software & Cloud",
     "macro_sector": "Technology",
     "book_value": 31.77,
@@ -144931,8 +144931,8 @@
       "day_change_pct": -1.57,
       "day_high": 1285.9,
       "day_low": 1236.2,
-      "volume": 545082,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 525472,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -20.0,
     "day_change_pct": -1.57,
@@ -144940,7 +144940,7 @@
     "month_change_pct": -12.46,
     "day_high": 1285.9,
     "day_low": 1236.2,
-    "volume": 545082,
+    "volume": 525472,
     "sub_industry": "Agrochem CSM & Synthesis",
     "macro_sector": "Specialty Chemicals",
     "book_value": 586.9,
@@ -145263,7 +145263,7 @@
       "day_high": 5.6,
       "day_low": 5.27,
       "volume": 10997,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.04,
     "day_change_pct": -0.75,
@@ -145634,8 +145634,8 @@
       "day_change_pct": 0.84,
       "day_high": 1065.0,
       "day_low": 1023.4,
-      "volume": 1005136,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 833149,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 8.8,
     "day_change_pct": 0.84,
@@ -145643,7 +145643,7 @@
     "month_change_pct": 0.91,
     "day_high": 1065.0,
     "day_low": 1023.4,
-    "volume": 1005136,
+    "volume": 833149,
     "sub_industry": "Defence & Shipbuilding",
     "macro_sector": "Defence & Aerospace",
     "book_value": 223.24,
@@ -145990,8 +145990,8 @@
       "day_change_pct": -1.09,
       "day_high": 77.8,
       "day_low": 73.86,
-      "volume": 18392237,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 18291216,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.82,
     "day_change_pct": -1.09,
@@ -145999,7 +145999,7 @@
     "month_change_pct": -6.64,
     "day_high": 77.8,
     "day_low": 73.86,
-    "volume": 18392237,
+    "volume": 18291216,
     "sub_industry": "Railways Finance / NBFC",
     "macro_sector": "Railways & Mass Transit",
     "book_value": 43.46,
@@ -146363,7 +146363,7 @@
       "day_high": 358.4,
       "day_low": 343.25,
       "volume": 118876,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -10.05,
     "day_change_pct": -2.83,
@@ -146726,8 +146726,8 @@
       "day_change_pct": -3.92,
       "day_high": 183.7,
       "day_low": 171.86,
-      "volume": 8612174,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 8574236,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -7.05,
     "day_change_pct": -3.92,
@@ -146735,7 +146735,7 @@
     "month_change_pct": -8.78,
     "day_high": 183.7,
     "day_low": 171.86,
-    "volume": 8612174,
+    "volume": 8574236,
     "sub_industry": "Railways Infrastructure",
     "macro_sector": "Railways & Mass Transit",
     "book_value": 47.11,
@@ -147058,7 +147058,7 @@
       "day_high": 2.3,
       "day_low": 1.91,
       "volume": 566927,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.1,
     "day_change_pct": -4.37,
@@ -147430,7 +147430,7 @@
       "day_high": 575.0,
       "day_low": 548.0,
       "volume": 616686,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -18.95,
     "day_change_pct": -3.3,
@@ -147802,7 +147802,7 @@
       "day_high": 107.79,
       "day_low": 100.59,
       "volume": 3972042,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -4.42,
     "day_change_pct": -4.17,
@@ -148174,7 +148174,7 @@
       "day_high": 448.75,
       "day_low": 430.1,
       "volume": 653365,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -12.95,
     "day_change_pct": -2.91,
@@ -148218,9 +148218,9 @@
     "score": 30.0,
     "tier": "Tier 5: Avoid / Growth Deceleration",
     "buy_rating": "⚠️ Overextended (Hold/Trim)",
-    "today_price": 94.0,
+    "today_price": 94.4,
     "today_ttm_eps": 14.03,
-    "today_pe": 6.7,
+    "today_pe": 6.73,
     "pe_8q_med": 7.02,
     "pe_8q_avg": 6.85,
     "pe_8q_min": 4.42,
@@ -148539,17 +148539,17 @@
     "master_rank": 411,
     "clean_sym": "KNRCON",
     "live_movement": {
-      "curr_price": 94.0,
+      "curr_price": 94.4,
       "prev_close": 94.6,
-      "day_change": -0.6,
-      "day_change_pct": -0.63,
+      "day_change": -0.2,
+      "day_change_pct": -0.21,
       "day_high": 95.25,
       "day_low": 93.5,
       "volume": 23800,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
-    "day_change": -0.6,
-    "day_change_pct": -0.63,
+    "day_change": -0.2,
+    "day_change_pct": -0.21,
     "week_change_pct": 0.33,
     "month_change_pct": -14.55,
     "day_high": 95.25,
@@ -148562,7 +148562,7 @@
     "today_peg": 4.26,
     "peg_growth_rate": 2.0,
     "peg_growth_type": "3Y CAGR",
-    "mcap_cr": 2643.6,
+    "mcap_cr": 2654.9,
     "shares_outstanding": 281236964,
     "mcap_tier": "Micro Cap",
     "et_prime": {
@@ -148877,7 +148877,7 @@
       "day_high": 32.4,
       "day_low": 28.65,
       "volume": 32983,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -1.69,
     "day_change_pct": -5.38,
@@ -149248,8 +149248,8 @@
       "day_change_pct": -1.44,
       "day_high": 553.95,
       "day_low": 531.85,
-      "volume": 1968699,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1663337,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -7.75,
     "day_change_pct": -1.44,
@@ -149257,7 +149257,7 @@
     "month_change_pct": -10.3,
     "day_high": 553.95,
     "day_low": 531.85,
-    "volume": 1968699,
+    "volume": 1663337,
     "sub_industry": "Enterprise Software & Cloud",
     "macro_sector": "Technology",
     "book_value": 117.46,
@@ -149620,8 +149620,8 @@
       "day_change_pct": -9.94,
       "day_high": 2580.0,
       "day_low": 2301.0,
-      "volume": 4823937,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 4816438,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -256.9,
     "day_change_pct": -9.94,
@@ -149629,7 +149629,7 @@
     "month_change_pct": -2.14,
     "day_high": 2580.0,
     "day_low": 2301.0,
-    "volume": 4823937,
+    "volume": 4816438,
     "sub_industry": "Consumer Electronics & EMS",
     "macro_sector": "Consumer Electronics & EMS",
     "book_value": 693.34,
@@ -149993,7 +149993,7 @@
       "day_high": 1616.7,
       "day_low": 1579.9,
       "volume": 13603,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -6.5,
     "day_change_pct": -0.41,
@@ -150364,8 +150364,8 @@
       "day_change_pct": -2.44,
       "day_high": 1364.0,
       "day_low": 1324.9,
-      "volume": 1788505,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1596502,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -33.1,
     "day_change_pct": -2.44,
@@ -150373,7 +150373,7 @@
     "month_change_pct": -1.07,
     "day_high": 1364.0,
     "day_low": 1324.9,
-    "volume": 1788505,
+    "volume": 1596502,
     "sub_industry": "Formulations, APIs & Hospitals",
     "macro_sector": "Healthcare",
     "book_value": 478.96,
@@ -150696,7 +150696,7 @@
       "day_high": 13.96,
       "day_low": 13.38,
       "volume": 89250,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 0.33,
     "day_change_pct": 2.49,
@@ -151068,7 +151068,7 @@
       "day_high": 2656.5,
       "day_low": 2485.7,
       "volume": 928137,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -134.7,
     "day_change_pct": -5.07,
@@ -151399,7 +151399,7 @@
       "day_high": 255.6,
       "day_low": 231.75,
       "volume": 267279,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -17.2,
     "day_change_pct": -6.82,
@@ -151730,7 +151730,7 @@
       "day_high": 1914.4,
       "day_low": 1702.0,
       "volume": 2420359,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": 160.7,
     "day_change_pct": 9.44,
@@ -152060,8 +152060,8 @@
       "day_change_pct": -2.75,
       "day_high": 1932.2,
       "day_low": 1835.1,
-      "volume": 1642980,
-      "last_updated": "2026-12-30 10:15:03"
+      "volume": 1628794,
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -52.6,
     "day_change_pct": -2.75,
@@ -152069,7 +152069,7 @@
     "month_change_pct": -3.74,
     "day_high": 1932.2,
     "day_low": 1835.1,
-    "volume": 1642980,
+    "volume": 1628794,
     "sub_industry": "Renewable Energy / Solar",
     "macro_sector": "Renewable Energy & Green Power",
     "book_value": 502.2,
@@ -152392,7 +152392,7 @@
       "day_high": 58.31,
       "day_low": 55.1,
       "volume": 115464,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -2.75,
     "day_change_pct": -4.74,
@@ -152723,7 +152723,7 @@
       "day_high": 193.15,
       "day_low": 183.73,
       "volume": 12870,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -9.67,
     "day_change_pct": -5.0,
@@ -153054,7 +153054,7 @@
       "day_high": 8.95,
       "day_low": 8.32,
       "volume": 269182,
-      "last_updated": "2026-12-30 10:15:03"
+      "last_updated": "2026-12-30 17:42:50"
     },
     "day_change": -0.39,
     "day_change_pct": -4.46,

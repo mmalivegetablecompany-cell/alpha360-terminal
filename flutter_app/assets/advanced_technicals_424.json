@@ -1022,15 +1022,15 @@
     "chg_5m_pct": -0.01,
     "day_high": 526.9,
     "day_low": 512.5,
-    "volume": 1865405,
-    "avg_vol_20d": 2423147,
-    "vol_ratio": 0.77,
+    "volume": 1772070,
+    "avg_vol_20d": 2418480,
+    "vol_ratio": 0.73,
     "vol_status": "NORMAL",
     "high_52w": 558.2,
     "low_52w": 512.5,
     "dist_52w_high": -6.49,
     "dist_52w_low": 1.85,
-    "tech_score": 82.0,
+    "tech_score": 81.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -1246,7 +1246,7 @@
         "high": 526.9,
         "low": 512.5,
         "close": 522.0,
-        "volume": 1865405
+        "volume": 1772070
       }
     ],
     "radar": {
@@ -1260,7 +1260,7 @@
         "⛰️ Near 52W High (-6.49%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 112.7
+      "alpha_rank": 112.0
     }
   },
   {
@@ -1275,18 +1275,18 @@
     "chg_5m_pct": -0.27,
     "day_high": 1659.0,
     "day_low": 1612.0,
-    "volume": 12991680,
-    "avg_vol_20d": 10433355,
-    "vol_ratio": 1.25,
+    "volume": 8988582,
+    "avg_vol_20d": 10233201,
+    "vol_ratio": 0.88,
     "vol_status": "NORMAL",
     "high_52w": 1685.1,
     "low_52w": 1608.6,
     "dist_52w_high": -4.34,
     "dist_52w_low": 0.21,
-    "tech_score": 80.0,
+    "tech_score": 77.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
-    "setup_type": "Stage 2 Confluence Breakout",
+    "setup_type": "Swing Pullback",
     "primary_pattern": "Ascending Consolidation Breakout",
     "master_score": 87.9,
     "master_category": "💎 High-Conviction Compounder (Score 80–87.9)",
@@ -1499,22 +1499,21 @@
         "high": 1659.0,
         "low": 1612.0,
         "close": 1612.0,
-        "volume": 12991680
+        "volume": 8988582
       }
     ],
     "radar": {
       "is_candidate": true,
-      "is_perfect": true,
+      "is_perfect": false,
       "is_swing": true,
       "is_intraday": false,
       "win_rate_score": 88.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🌟 High Confluence Synergy",
         "⛰️ Near 52W High (-4.34%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 113.3
+      "alpha_rank": 108.8
     }
   },
   {
@@ -2542,9 +2541,9 @@
     "chg_5m_pct": 0.62,
     "day_high": 745.0,
     "day_low": 716.75,
-    "volume": 19114197,
-    "avg_vol_20d": 4541596,
-    "vol_ratio": 4.21,
+    "volume": 16546322,
+    "avg_vol_20d": 4413202,
+    "vol_ratio": 3.75,
     "vol_status": "HIGH SURGE",
     "high_52w": 747.25,
     "low_52w": 695.6,
@@ -2766,7 +2765,7 @@
         "high": 745.0,
         "low": 716.75,
         "close": 745.0,
-        "volume": 19114197
+        "volume": 16546322
       }
     ],
     "radar": {
@@ -2778,10 +2777,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (4.21x)",
+        "🔥 Vol Surge (3.75x)",
         "⛰️ Near 52W High (-0.3%)"
       ],
-      "alpha_rank": 151.2
+      "alpha_rank": 146.6
     }
   },
   {
@@ -3049,8 +3048,8 @@
     "chg_5m_pct": -0.12,
     "day_high": 706.8,
     "day_low": 684.05,
-    "volume": 2277862,
-    "avg_vol_20d": 2637489,
+    "volume": 2267190,
+    "avg_vol_20d": 2636956,
     "vol_ratio": 0.86,
     "vol_status": "NORMAL",
     "high_52w": 853.0,
@@ -3273,7 +3272,7 @@
         "high": 706.8,
         "low": 684.05,
         "close": 692.4,
-        "volume": 2277862
+        "volume": 2267190
       }
     ],
     "radar": {
@@ -3301,15 +3300,15 @@
     "chg_5m_pct": -0.23,
     "day_high": 3876.4,
     "day_low": 3780.0,
-    "volume": 3143462,
-    "avg_vol_20d": 2012696,
-    "vol_ratio": 1.56,
-    "vol_status": "HIGH SURGE",
+    "volume": 2823903,
+    "avg_vol_20d": 1996718,
+    "vol_ratio": 1.41,
+    "vol_status": "NORMAL",
     "high_52w": 4178.9,
     "low_52w": 3780.0,
     "dist_52w_high": -8.83,
     "dist_52w_low": 0.79,
-    "tech_score": 89.0,
+    "tech_score": 87.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -3525,7 +3524,7 @@
         "high": 3876.4,
         "low": 3780.0,
         "close": 3809.8,
-        "volume": 3143462
+        "volume": 2823903
       }
     ],
     "radar": {
@@ -3537,10 +3536,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.56x)",
+        "🔥 Vol Surge (1.41x)",
         "📈 RSI Sweet Spot (62.1)"
       ],
-      "alpha_rank": 121.8
+      "alpha_rank": 119.8
     }
   },
   {
@@ -3555,9 +3554,9 @@
     "chg_5m_pct": -0.89,
     "day_high": 11777.0,
     "day_low": 10457.0,
-    "volume": 4191712,
-    "avg_vol_20d": 549222,
-    "vol_ratio": 7.63,
+    "volume": 4172714,
+    "avg_vol_20d": 548272,
+    "vol_ratio": 7.61,
     "vol_status": "HIGH SURGE",
     "high_52w": 13812.0,
     "low_52w": 10457.0,
@@ -3779,7 +3778,7 @@
         "high": 11777.0,
         "low": 10457.0,
         "close": 11400.0,
-        "volume": 4191712
+        "volume": 4172714
       }
     ],
     "radar": {
@@ -3790,10 +3789,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (7.63x)",
+        "🔥 Vol Surge (7.61x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 180.8
+      "alpha_rank": 180.6
     }
   },
   {
@@ -4061,8 +4060,8 @@
     "chg_5m_pct": -0.44,
     "day_high": 906.2,
     "day_low": 873.35,
-    "volume": 10269423,
-    "avg_vol_20d": 5061056,
+    "volume": 10265235,
+    "avg_vol_20d": 5060846,
     "vol_ratio": 2.03,
     "vol_status": "HIGH SURGE",
     "high_52w": 939.95,
@@ -4285,7 +4284,7 @@
         "high": 906.2,
         "low": 873.35,
         "close": 875.05,
-        "volume": 10269423
+        "volume": 10265235
       }
     ],
     "radar": {
@@ -7102,15 +7101,15 @@
     "chg_5m_pct": 0.29,
     "day_high": 2310.0,
     "day_low": 2230.4,
-    "volume": 3329308,
-    "avg_vol_20d": 2015003,
-    "vol_ratio": 1.65,
+    "volume": 3182635,
+    "avg_vol_20d": 2007669,
+    "vol_ratio": 1.59,
     "vol_status": "HIGH SURGE",
     "high_52w": 2353.0,
     "low_52w": 1982.0,
     "dist_52w_high": -2.63,
     "dist_52w_low": 15.59,
-    "tech_score": 91.0,
+    "tech_score": 90.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -7326,7 +7325,7 @@
         "high": 2310.0,
         "low": 2230.4,
         "close": 2291.0,
-        "volume": 3329308
+        "volume": 3182635
       }
     ],
     "radar": {
@@ -7338,10 +7337,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.65x)",
+        "🔥 Vol Surge (1.59x)",
         "⛰️ Near 52W High (-2.63%)"
       ],
-      "alpha_rank": 123.7
+      "alpha_rank": 122.9
     }
   },
   {
@@ -8116,15 +8115,15 @@
     "chg_5m_pct": -0.65,
     "day_high": 1267.5,
     "day_low": 1204.0,
-    "volume": 4732841,
-    "avg_vol_20d": 2174884,
-    "vol_ratio": 2.18,
+    "volume": 3495969,
+    "avg_vol_20d": 2113041,
+    "vol_ratio": 1.65,
     "vol_status": "HIGH SURGE",
     "high_52w": 1388.8,
     "low_52w": 1204.0,
     "dist_52w_high": -13.31,
     "dist_52w_low": 0.0,
-    "tech_score": 91.0,
+    "tech_score": 86.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -8340,7 +8339,7 @@
         "high": 1267.5,
         "low": 1204.0,
         "close": 1204.0,
-        "volume": 4732841
+        "volume": 3495969
       }
     ],
     "radar": {
@@ -8352,10 +8351,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.18x)",
+        "🔥 Vol Surge (1.65x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 126.0
+      "alpha_rank": 119.5
     }
   },
   {
@@ -8370,15 +8369,15 @@
     "chg_5m_pct": -0.67,
     "day_high": 616.2,
     "day_low": 577.0,
-    "volume": 4686063,
-    "avg_vol_20d": 2525861,
-    "vol_ratio": 1.86,
+    "volume": 4482056,
+    "avg_vol_20d": 2515660,
+    "vol_ratio": 1.78,
     "vol_status": "HIGH SURGE",
     "high_52w": 708.35,
     "low_52w": 577.0,
     "dist_52w_high": -18.17,
     "dist_52w_low": 0.46,
-    "tech_score": 92.0,
+    "tech_score": 91.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -8594,7 +8593,7 @@
         "high": 616.2,
         "low": 577.0,
         "close": 579.65,
-        "volume": 4686063
+        "volume": 4482056
       }
     ],
     "radar": {
@@ -8606,10 +8605,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.86x)",
+        "🔥 Vol Surge (1.78x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 125.5
+      "alpha_rank": 124.5
     }
   },
   {
@@ -8624,15 +8623,15 @@
     "chg_5m_pct": -0.1,
     "day_high": 1746.3,
     "day_low": 1692.6,
-    "volume": 964836,
-    "avg_vol_20d": 390513,
-    "vol_ratio": 2.47,
+    "volume": 839512,
+    "avg_vol_20d": 384247,
+    "vol_ratio": 2.18,
     "vol_status": "HIGH SURGE",
     "high_52w": 2002.3,
     "low_52w": 1692.6,
     "dist_52w_high": -15.47,
     "dist_52w_low": 0.0,
-    "tech_score": 94.0,
+    "tech_score": 91.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -8848,7 +8847,7 @@
         "high": 1746.3,
         "low": 1692.6,
         "close": 1692.6,
-        "volume": 964836
+        "volume": 839512
       }
     ],
     "radar": {
@@ -8860,10 +8859,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.47x)",
+        "🔥 Vol Surge (2.18x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 129.7
+      "alpha_rank": 126.0
     }
   },
   {
@@ -9131,15 +9130,15 @@
     "chg_5m_pct": 0.13,
     "day_high": 1854.8,
     "day_low": 1822.1,
-    "volume": 1089373,
-    "avg_vol_20d": 2152251,
-    "vol_ratio": 0.51,
+    "volume": 1002447,
+    "avg_vol_20d": 2147905,
+    "vol_ratio": 0.47,
     "vol_status": "NORMAL",
     "high_52w": 1940.0,
     "low_52w": 1782.4,
     "dist_52w_high": -5.36,
     "dist_52w_low": 3.01,
-    "tech_score": 73.0,
+    "tech_score": 72.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -9355,7 +9354,7 @@
         "high": 1854.8,
         "low": 1822.1,
         "close": 1836.0,
-        "volume": 1089373
+        "volume": 1002447
       }
     ],
     "radar": {
@@ -9369,7 +9368,7 @@
         "⛰️ Near 52W High (-5.36%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 104.1
+      "alpha_rank": 103.5
     }
   },
   {
@@ -9384,18 +9383,18 @@
     "chg_5m_pct": -0.24,
     "day_high": 3514.9,
     "day_low": 3402.9,
-    "volume": 2107416,
-    "avg_vol_20d": 1619897,
-    "vol_ratio": 1.3,
+    "volume": 1749605,
+    "avg_vol_20d": 1602007,
+    "vol_ratio": 1.09,
     "vol_status": "NORMAL",
     "high_52w": 3542.0,
     "low_52w": 3337.3,
     "dist_52w_high": -3.93,
     "dist_52w_low": 1.97,
-    "tech_score": 87.0,
-    "action": "STRONG BUY",
-    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
-    "setup_type": "Stage 2 Confluence Breakout",
+    "tech_score": 79.0,
+    "action": "BUY ON DIPS",
+    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
+    "setup_type": "Swing Pullback",
     "primary_pattern": "Ascending Consolidation Breakout",
     "master_score": 80.8,
     "master_category": "💎 High-Conviction Compounder (Score 80–87.9)",
@@ -9422,7 +9421,7 @@
       "target_2": 3822.9,
       "target_3": 4074.9,
       "rr_ratio": 2.5,
-      "win_rate_score": 98.0,
+      "win_rate_score": 88.0,
       "risk_per_share": 168.0
     },
     "moving_averages": {
@@ -9486,7 +9485,7 @@
       }
     },
     "confluence": {
-      "score": 98.0,
+      "score": 88.0,
       "badge": "High Institutional Confluence"
     },
     "candles": [
@@ -9608,22 +9607,21 @@
         "high": 3514.9,
         "low": 3402.9,
         "close": 3402.9,
-        "volume": 2107416
+        "volume": 1749605
       }
     ],
     "radar": {
       "is_candidate": true,
-      "is_perfect": true,
+      "is_perfect": false,
       "is_swing": true,
       "is_intraday": false,
-      "win_rate_score": 98.0,
+      "win_rate_score": 88.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.3x)",
-        "⛰️ Near 52W High (-3.93%)"
+        "⛰️ Near 52W High (-3.93%)",
+        "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 119.0
+      "alpha_rank": 111.5
     }
   },
   {
@@ -9638,15 +9636,15 @@
     "chg_5m_pct": 0.39,
     "day_high": 20400.0,
     "day_low": 19565.0,
-    "volume": 191924,
-    "avg_vol_20d": 99665,
-    "vol_ratio": 1.93,
+    "volume": 165800,
+    "avg_vol_20d": 98359,
+    "vol_ratio": 1.69,
     "vol_status": "HIGH SURGE",
     "high_52w": 20765.0,
     "low_52w": 19250.0,
     "dist_52w_high": -1.76,
     "dist_52w_low": 5.97,
-    "tech_score": 93.0,
+    "tech_score": 91.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -9862,7 +9860,7 @@
         "high": 20400.0,
         "low": 19565.0,
         "close": 20400.0,
-        "volume": 191924
+        "volume": 165800
       }
     ],
     "radar": {
@@ -9874,10 +9872,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.93x)",
+        "🔥 Vol Surge (1.69x)",
         "⛰️ Near 52W High (-1.76%)"
       ],
-      "alpha_rank": 126.8
+      "alpha_rank": 123.9
     }
   },
   {
@@ -10146,9 +10144,9 @@
     "chg_5m_pct": -0.98,
     "day_high": 1608.0,
     "day_low": 1440.0,
-    "volume": 4325764,
-    "avg_vol_20d": 629083,
-    "vol_ratio": 6.88,
+    "volume": 4292600,
+    "avg_vol_20d": 627424,
+    "vol_ratio": 6.84,
     "vol_status": "HIGH SURGE",
     "high_52w": 1661.1,
     "low_52w": 1440.0,
@@ -10370,7 +10368,7 @@
         "high": 1608.0,
         "low": 1440.0,
         "close": 1445.9,
-        "volume": 4325764
+        "volume": 4292600
       }
     ],
     "radar": {
@@ -10382,10 +10380,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (6.88x)",
+        "🔥 Vol Surge (6.84x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 175.1
+      "alpha_rank": 174.7
     }
   },
   {
@@ -10400,9 +10398,9 @@
     "chg_5m_pct": -0.56,
     "day_high": 405.35,
     "day_low": 386.5,
-    "volume": 4605996,
-    "avg_vol_20d": 4390707,
-    "vol_ratio": 1.05,
+    "volume": 4419724,
+    "avg_vol_20d": 4381393,
+    "vol_ratio": 1.01,
     "vol_status": "NORMAL",
     "high_52w": 419.9,
     "low_52w": 386.5,
@@ -10624,7 +10622,7 @@
         "high": 405.35,
         "low": 386.5,
         "close": 388.5,
-        "volume": 4605996
+        "volume": 4419724
       }
     ],
     "radar": {
@@ -10638,7 +10636,7 @@
         "⛰️ Near 52W High (-7.48%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 108.3
+      "alpha_rank": 107.9
     }
   },
   {
@@ -10653,9 +10651,9 @@
     "chg_5m_pct": -0.88,
     "day_high": 290.05,
     "day_low": 268.0,
-    "volume": 33978980,
-    "avg_vol_20d": 5720349,
-    "vol_ratio": 5.94,
+    "volume": 28510569,
+    "avg_vol_20d": 5446928,
+    "vol_ratio": 5.23,
     "vol_status": "HIGH SURGE",
     "high_52w": 313.25,
     "low_52w": 268.0,
@@ -10877,7 +10875,7 @@
         "high": 290.05,
         "low": 268.0,
         "close": 271.45,
-        "volume": 33978980
+        "volume": 28510569
       }
     ],
     "radar": {
@@ -10889,10 +10887,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (5.94x)",
+        "🔥 Vol Surge (5.23x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 165.7
+      "alpha_rank": 158.6
     }
   },
   {
@@ -10907,15 +10905,15 @@
     "chg_5m_pct": -0.29,
     "day_high": 954.55,
     "day_low": 926.1,
-    "volume": 4009281,
-    "avg_vol_20d": 1648313,
-    "vol_ratio": 2.43,
+    "volume": 3030544,
+    "avg_vol_20d": 1599376,
+    "vol_ratio": 1.89,
     "vol_status": "HIGH SURGE",
     "high_52w": 972.0,
     "low_52w": 915.2,
     "dist_52w_high": -4.72,
     "dist_52w_low": 1.19,
-    "tech_score": 95.0,
+    "tech_score": 90.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -11131,7 +11129,7 @@
         "high": 954.55,
         "low": 926.1,
         "close": 926.1,
-        "volume": 4009281
+        "volume": 3030544
       }
     ],
     "radar": {
@@ -11143,10 +11141,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.43x)",
+        "🔥 Vol Surge (1.89x)",
         "⛰️ Near 52W High (-4.72%)"
       ],
-      "alpha_rank": 130.6
+      "alpha_rank": 123.9
     }
   },
   {
@@ -11161,15 +11159,15 @@
     "chg_5m_pct": 0.01,
     "day_high": 1413.0,
     "day_low": 1386.2,
-    "volume": 3621429,
-    "avg_vol_20d": 5354923,
-    "vol_ratio": 0.68,
+    "volume": 3106365,
+    "avg_vol_20d": 5329170,
+    "vol_ratio": 0.58,
     "vol_status": "NORMAL",
     "high_52w": 1481.0,
     "low_52w": 1374.0,
     "dist_52w_high": -5.77,
     "dist_52w_low": 1.56,
-    "tech_score": 81.0,
+    "tech_score": 80.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -11385,7 +11383,7 @@
         "high": 1413.0,
         "low": 1386.2,
         "close": 1395.5,
-        "volume": 3621429
+        "volume": 3106365
       }
     ],
     "radar": {
@@ -11399,7 +11397,7 @@
         "⛰️ Near 52W High (-5.77%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 111.5
+      "alpha_rank": 110.3
     }
   },
   {
@@ -11414,15 +11412,15 @@
     "chg_5m_pct": -0.94,
     "day_high": 4235.0,
     "day_low": 3966.0,
-    "volume": 7134341,
-    "avg_vol_20d": 3600373,
-    "vol_ratio": 1.98,
+    "volume": 5949688,
+    "avg_vol_20d": 3541141,
+    "vol_ratio": 1.68,
     "vol_status": "HIGH SURGE",
     "high_52w": 4386.9,
     "low_52w": 3923.0,
     "dist_52w_high": -9.59,
     "dist_52w_low": 1.1,
-    "tech_score": 89.0,
+    "tech_score": 86.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -11638,7 +11636,7 @@
         "high": 4235.0,
         "low": 3966.0,
         "close": 3966.0,
-        "volume": 7134341
+        "volume": 5949688
       }
     ],
     "radar": {
@@ -11650,10 +11648,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.98x)",
+        "🔥 Vol Surge (1.68x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 123.5
+      "alpha_rank": 119.8
     }
   },
   {
@@ -12427,15 +12425,15 @@
     "chg_5m_pct": 0.07,
     "day_high": 4819.0,
     "day_low": 4728.7,
-    "volume": 907165,
-    "avg_vol_20d": 985844,
-    "vol_ratio": 0.92,
+    "volume": 805031,
+    "avg_vol_20d": 980737,
+    "vol_ratio": 0.82,
     "vol_status": "NORMAL",
     "high_52w": 4929.9,
     "low_52w": 4538.0,
     "dist_52w_high": -2.73,
     "dist_52w_low": 5.67,
-    "tech_score": 74.0,
+    "tech_score": 73.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -12651,7 +12649,7 @@
         "high": 4819.0,
         "low": 4728.7,
         "close": 4795.2,
-        "volume": 907165
+        "volume": 805031
       }
     ],
     "radar": {
@@ -12665,7 +12663,7 @@
         "⛰️ Near 52W High (-2.73%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 106.8
+      "alpha_rank": 105.5
     }
   },
   {
@@ -12680,9 +12678,9 @@
     "chg_5m_pct": -0.21,
     "day_high": 40.85,
     "day_low": 39.24,
-    "volume": 16469736,
-    "avg_vol_20d": 21393742,
-    "vol_ratio": 0.77,
+    "volume": 16206736,
+    "avg_vol_20d": 21380592,
+    "vol_ratio": 0.76,
     "vol_status": "NORMAL",
     "high_52w": 47.36,
     "low_52w": 39.24,
@@ -12904,7 +12902,7 @@
         "high": 40.85,
         "low": 39.24,
         "close": 39.51,
-        "volume": 16469736
+        "volume": 16206736
       }
     ],
     "radar": {
@@ -12918,7 +12916,7 @@
         "📈 RSI Sweet Spot (63.1)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 109.4
+      "alpha_rank": 109.3
     }
   },
   {
@@ -14703,18 +14701,18 @@
     "chg_5m_pct": 0.19,
     "day_high": 200.27,
     "day_low": 195.5,
-    "volume": 21772404,
-    "avg_vol_20d": 15559314,
-    "vol_ratio": 1.4,
+    "volume": 17995138,
+    "avg_vol_20d": 15370451,
+    "vol_ratio": 1.17,
     "vol_status": "NORMAL",
     "high_52w": 218.75,
     "low_52w": 190.2,
     "dist_52w_high": -9.28,
     "dist_52w_low": 4.34,
-    "tech_score": 88.0,
-    "action": "STRONG BUY",
-    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
-    "setup_type": "Stage 2 Confluence Breakout",
+    "tech_score": 82.0,
+    "action": "BUY ON DIPS",
+    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
+    "setup_type": "Swing Pullback",
     "primary_pattern": "Ascending Consolidation Breakout",
     "master_score": 78.6,
     "master_category": "⚖️ Resilient Watchlist Compounder",
@@ -14741,7 +14739,7 @@
       "target_2": 216.34,
       "target_3": 227.06,
       "rr_ratio": 2.5,
-      "win_rate_score": 98.5,
+      "win_rate_score": 92.0,
       "risk_per_share": 7.150000000000006
     },
     "moving_averages": {
@@ -14805,7 +14803,7 @@
       }
     },
     "confluence": {
-      "score": 98.5,
+      "score": 92.0,
       "badge": "High Institutional Confluence"
     },
     "candles": [
@@ -14927,22 +14925,20 @@
         "high": 200.27,
         "low": 195.5,
         "close": 198.46,
-        "volume": 21772404
+        "volume": 17995138
       }
     ],
     "radar": {
       "is_candidate": true,
-      "is_perfect": true,
+      "is_perfect": false,
       "is_swing": true,
       "is_intraday": true,
-      "win_rate_score": 98.5,
+      "win_rate_score": 92.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.4x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 120.5
+      "alpha_rank": 114.4
     }
   },
   {
@@ -14957,9 +14953,9 @@
     "chg_5m_pct": -0.21,
     "day_high": 195.57,
     "day_low": 188.0,
-    "volume": 8427309,
-    "avg_vol_20d": 8613487,
-    "vol_ratio": 0.98,
+    "volume": 8354047,
+    "avg_vol_20d": 8609824,
+    "vol_ratio": 0.97,
     "vol_status": "NORMAL",
     "high_52w": 238.71,
     "low_52w": 188.0,
@@ -15181,7 +15177,7 @@
         "high": 195.57,
         "low": 188.0,
         "close": 190.58,
-        "volume": 8427309
+        "volume": 8354047
       }
     ],
     "radar": {
@@ -15195,7 +15191,7 @@
         "📈 RSI Sweet Spot (65.0)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 112.0
+      "alpha_rank": 111.9
     }
   },
   {
@@ -15210,15 +15206,15 @@
     "chg_5m_pct": 0.8,
     "day_high": 1709.0,
     "day_low": 1583.4,
-    "volume": 2952434,
-    "avg_vol_20d": 1278704,
-    "vol_ratio": 2.31,
+    "volume": 2713047,
+    "avg_vol_20d": 1266735,
+    "vol_ratio": 2.14,
     "vol_status": "HIGH SURGE",
     "high_52w": 1740.0,
     "low_52w": 1513.8,
     "dist_52w_high": -1.78,
     "dist_52w_low": 12.89,
-    "tech_score": 97.0,
+    "tech_score": 95.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -15434,7 +15430,7 @@
         "high": 1709.0,
         "low": 1583.4,
         "close": 1709.0,
-        "volume": 2952434
+        "volume": 2713047
       }
     ],
     "radar": {
@@ -15446,10 +15442,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.31x)",
+        "🔥 Vol Surge (2.14x)",
         "⛰️ Near 52W High (-1.78%)"
       ],
-      "alpha_rank": 131.7
+      "alpha_rank": 129.4
     }
   },
   {
@@ -16223,15 +16219,15 @@
     "chg_5m_pct": -0.05,
     "day_high": 10570.0,
     "day_low": 10372.0,
-    "volume": 699060,
-    "avg_vol_20d": 357852,
-    "vol_ratio": 1.95,
+    "volume": 569693,
+    "avg_vol_20d": 351384,
+    "vol_ratio": 1.62,
     "vol_status": "HIGH SURGE",
     "high_52w": 10911.0,
     "low_52w": 9967.0,
     "dist_52w_high": -4.68,
     "dist_52w_low": 4.34,
-    "tech_score": 93.0,
+    "tech_score": 90.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -16447,7 +16443,7 @@
         "high": 10570.0,
         "low": 10372.0,
         "close": 10400.0,
-        "volume": 699060
+        "volume": 569693
       }
     ],
     "radar": {
@@ -16459,10 +16455,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.95x)",
+        "🔥 Vol Surge (1.62x)",
         "⛰️ Near 52W High (-4.68%)"
       ],
-      "alpha_rank": 127.0
+      "alpha_rank": 123.0
     }
   },
   {
@@ -16982,15 +16978,15 @@
     "chg_5m_pct": 0.69,
     "day_high": 1700.0,
     "day_low": 1622.5,
-    "volume": 9106797,
-    "avg_vol_20d": 3977653,
-    "vol_ratio": 2.29,
+    "volume": 7353177,
+    "avg_vol_20d": 3889972,
+    "vol_ratio": 1.89,
     "vol_status": "HIGH SURGE",
     "high_52w": 1849.6,
     "low_52w": 1580.2,
     "dist_52w_high": -8.09,
     "dist_52w_low": 7.58,
-    "tech_score": 97.0,
+    "tech_score": 93.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -17206,7 +17202,7 @@
         "high": 1700.0,
         "low": 1622.5,
         "close": 1700.0,
-        "volume": 9106797
+        "volume": 7353177
       }
     ],
     "radar": {
@@ -17218,10 +17214,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.29x)",
+        "🔥 Vol Surge (1.89x)",
         "📈 RSI Sweet Spot (64.0)"
       ],
-      "alpha_rank": 131.6
+      "alpha_rank": 126.6
     }
   },
   {
@@ -17741,15 +17737,15 @@
     "chg_5m_pct": -0.07,
     "day_high": 8524.0,
     "day_low": 8362.5,
-    "volume": 349310,
-    "avg_vol_20d": 349197,
-    "vol_ratio": 1.0,
+    "volume": 290608,
+    "avg_vol_20d": 346262,
+    "vol_ratio": 0.84,
     "vol_status": "NORMAL",
     "high_52w": 8530.0,
     "low_52w": 7890.5,
     "dist_52w_high": -1.96,
     "dist_52w_low": 5.98,
-    "tech_score": 75.0,
+    "tech_score": 73.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -17965,7 +17961,7 @@
         "high": 8524.0,
         "low": 8362.5,
         "close": 8362.5,
-        "volume": 349310
+        "volume": 290608
       }
     ],
     "radar": {
@@ -17979,7 +17975,7 @@
         "⛰️ Near 52W High (-1.96%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 107.8
+      "alpha_rank": 105.7
     }
   },
   {
@@ -17994,9 +17990,9 @@
     "chg_5m_pct": 0.08,
     "day_high": 1279.6,
     "day_low": 1241.4,
-    "volume": 3140871,
-    "avg_vol_20d": 2586426,
-    "vol_ratio": 1.21,
+    "volume": 2979839,
+    "avg_vol_20d": 2578374,
+    "vol_ratio": 1.16,
     "vol_status": "NORMAL",
     "high_52w": 1279.6,
     "low_52w": 1146.0,
@@ -18218,7 +18214,7 @@
         "high": 1279.6,
         "low": 1241.4,
         "close": 1272.0,
-        "volume": 3140871
+        "volume": 2979839
       }
     ],
     "radar": {
@@ -18233,7 +18229,7 @@
         "📈 RSI Sweet Spot (57.7)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 116.3
+      "alpha_rank": 115.8
     }
   },
   {
@@ -18248,9 +18244,9 @@
     "chg_5m_pct": -1.26,
     "day_high": 2839.5,
     "day_low": 2596.0,
-    "volume": 9056797,
-    "avg_vol_20d": 2580282,
-    "vol_ratio": 3.51,
+    "volume": 8152119,
+    "avg_vol_20d": 2535048,
+    "vol_ratio": 3.22,
     "vol_status": "HIGH SURGE",
     "high_52w": 2931.3,
     "low_52w": 2431.0,
@@ -18472,7 +18468,7 @@
         "high": 2839.5,
         "low": 2596.0,
         "close": 2631.3,
-        "volume": 9056797
+        "volume": 8152119
       }
     ],
     "radar": {
@@ -18484,10 +18480,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (3.51x)",
+        "🔥 Vol Surge (3.22x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 144.3
+      "alpha_rank": 141.4
     }
   },
   {
@@ -20016,9 +20012,9 @@
     "chg_5m_pct": -0.42,
     "day_high": 54.19,
     "day_low": 51.0,
-    "volume": 14514953,
-    "avg_vol_20d": 19732226,
-    "vol_ratio": 0.74,
+    "volume": 14286633,
+    "avg_vol_20d": 19720810,
+    "vol_ratio": 0.72,
     "vol_status": "NORMAL",
     "high_52w": 58.46,
     "low_52w": 48.8,
@@ -20240,7 +20236,7 @@
         "high": 54.19,
         "low": 51.0,
         "close": 51.84,
-        "volume": 14514953
+        "volume": 14286633
       }
     ],
     "radar": {
@@ -20253,7 +20249,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 102.9
+      "alpha_rank": 102.7
     }
   },
   {
@@ -21029,15 +21025,15 @@
     "chg_5m_pct": 0.02,
     "day_high": 1974.9,
     "day_low": 1932.7,
-    "volume": 4874885,
-    "avg_vol_20d": 5910370,
-    "vol_ratio": 0.82,
+    "volume": 4328571,
+    "avg_vol_20d": 5883054,
+    "vol_ratio": 0.74,
     "vol_status": "NORMAL",
     "high_52w": 2146.3,
     "low_52w": 1929.0,
     "dist_52w_high": -8.82,
     "dist_52w_low": 1.45,
-    "tech_score": 71.0,
+    "tech_score": 70.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -21253,7 +21249,7 @@
         "high": 1974.9,
         "low": 1932.7,
         "close": 1957.0,
-        "volume": 4874885
+        "volume": 4328571
       }
     ],
     "radar": {
@@ -21266,7 +21262,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 104.0
+      "alpha_rank": 102.9
     }
   },
   {
@@ -21534,9 +21530,9 @@
     "chg_5m_pct": -0.53,
     "day_high": 390.1,
     "day_low": 374.25,
-    "volume": 6151901,
-    "avg_vol_20d": 7853489,
-    "vol_ratio": 0.78,
+    "volume": 5892768,
+    "avg_vol_20d": 7840532,
+    "vol_ratio": 0.75,
     "vol_status": "NORMAL",
     "high_52w": 410.85,
     "low_52w": 370.8,
@@ -21758,7 +21754,7 @@
         "high": 390.1,
         "low": 374.25,
         "close": 374.25,
-        "volume": 6151901
+        "volume": 5892768
       }
     ],
     "radar": {
@@ -21772,7 +21768,7 @@
         "📈 RSI Sweet Spot (55.5)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 107.0
+      "alpha_rank": 106.7
     }
   },
   {
@@ -21787,15 +21783,15 @@
     "chg_5m_pct": -0.61,
     "day_high": 859.0,
     "day_low": 818.0,
-    "volume": 10595576,
-    "avg_vol_20d": 8989083,
-    "vol_ratio": 1.18,
+    "volume": 10260958,
+    "avg_vol_20d": 8972352,
+    "vol_ratio": 1.14,
     "vol_status": "NORMAL",
     "high_52w": 953.0,
     "low_52w": 818.0,
     "dist_52w_high": -14.17,
     "dist_52w_low": 0.0,
-    "tech_score": 75.0,
+    "tech_score": 74.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -22011,7 +22007,7 @@
         "high": 859.0,
         "low": 818.0,
         "close": 818.0,
-        "volume": 10595576
+        "volume": 10260958
       }
     ],
     "radar": {
@@ -22024,7 +22020,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 108.5
+      "alpha_rank": 107.9
     }
   },
   {
@@ -22798,9 +22794,9 @@
     "chg_5m_pct": 0.04,
     "day_high": 13298.0,
     "day_low": 12914.0,
-    "volume": 2572715,
-    "avg_vol_20d": 626294,
-    "vol_ratio": 4.11,
+    "volume": 2240392,
+    "avg_vol_20d": 609678,
+    "vol_ratio": 3.67,
     "vol_status": "HIGH SURGE",
     "high_52w": 13298.0,
     "low_52w": 11488.0,
@@ -23022,7 +23018,7 @@
         "high": 13298.0,
         "low": 12914.0,
         "close": 13290.0,
-        "volume": 2572715
+        "volume": 2240392
       }
     ],
     "radar": {
@@ -23034,10 +23030,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (4.11x)",
+        "🔥 Vol Surge (3.67x)",
         "⛰️ Near 52W High (-0.06%)"
       ],
-      "alpha_rank": 148.4
+      "alpha_rank": 144.0
     }
   },
   {
@@ -23299,21 +23295,21 @@
     "name": "Eternal Limited",
     "sector": "Retail, Apparel & Consumer Brands",
     "mcap_tier": "Large Cap",
-    "cmp": 412.4,
+    "cmp": 412.7,
     "prev_close": 412.0,
-    "day_change": 0.4,
-    "day_change_pct": 0.1,
-    "chg_5m_pct": 0.01,
+    "day_change": 0.7,
+    "day_change_pct": 0.17,
+    "chg_5m_pct": 0.03,
     "day_high": 415.35,
     "day_low": 410.3,
-    "volume": 362304,
-    "avg_vol_20d": 1187279,
+    "volume": 363405,
+    "avg_vol_20d": 1187334,
     "vol_ratio": 0.31,
     "vol_status": "NORMAL",
     "high_52w": 415.35,
     "low_52w": 363.35,
-    "dist_52w_high": -0.71,
-    "dist_52w_low": 13.5,
+    "dist_52w_high": -0.64,
+    "dist_52w_low": 13.58,
     "tech_score": 77.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
@@ -23333,26 +23329,26 @@
     "streak_rev": 7,
     "latest_yoy_pat": 268.0,
     "latest_yoy_rev": 182.0,
-    "today_pe": 896.52,
-    "today_pb": 12.19,
+    "today_pe": 897.17,
+    "today_pb": 12.2,
     "today_peg": 2.6,
-    "mcap_cr": 379630.4,
+    "mcap_cr": 379906.6,
     "trade_blueprint": {
-      "entry_cmp": 412.4,
-      "stop_loss": 401.27,
-      "target_1": 429.09,
-      "target_2": 440.22,
-      "target_3": 456.92,
+      "entry_cmp": 412.7,
+      "stop_loss": 401.56,
+      "target_1": 429.41,
+      "target_2": 440.55,
+      "target_3": 457.26,
       "rr_ratio": 2.5,
       "win_rate_score": 98.5,
-      "risk_per_share": 11.129999999999995
+      "risk_per_share": 11.139999999999986
     },
     "moving_averages": {
-      "ema9": 410.34,
-      "ema20": 406.21,
-      "ema50": 395.9,
-      "ema100": 385.59,
-      "sma200": 371.16,
+      "ema9": 410.64,
+      "ema20": 406.51,
+      "ema50": 396.19,
+      "ema100": 385.87,
+      "sma200": 371.43,
       "alignment": "Perfect Bullish Stack (9 > 20 > 50 > 200)"
     },
     "oscillators": {
@@ -23362,20 +23358,20 @@
       "stochastic": 65.0
     },
     "volatility": {
-      "atr": 7.42,
-      "bb_upper": 421.05,
-      "bb_mid": 406.21,
-      "bb_lower": 391.37,
+      "atr": 7.43,
+      "bb_upper": 421.37,
+      "bb_mid": 406.51,
+      "bb_lower": 391.65,
       "bb_bandwidth": 7.31
     },
     "pivots": {
-      "pivot": 412.68,
-      "r1": 415.06,
-      "r2": 417.73,
-      "r3": 420.11,
-      "s1": 410.01,
-      "s2": 407.63,
-      "s3": 404.96
+      "pivot": 412.78,
+      "r1": 415.26,
+      "r2": 417.83,
+      "r3": 420.31,
+      "s1": 410.21,
+      "s2": 407.73,
+      "s3": 405.16
     },
     "fibonacci": {
       "fib_236": 403.08,
@@ -23529,8 +23525,8 @@
         "open": 415.0,
         "high": 415.35,
         "low": 410.3,
-        "close": 412.4,
-        "volume": 362304
+        "close": 412.7,
+        "volume": 363405
       }
     ],
     "radar": {
@@ -23541,7 +23537,7 @@
       "win_rate_score": 98.5,
       "rr_ratio": 2.5,
       "reasons": [
-        "⛰️ Near 52W High (-0.71%)",
+        "⛰️ Near 52W High (-0.64%)",
         "📈 RSI Sweet Spot (56.1)",
         "🎯 High R:R (1:2.5)"
       ],
@@ -23560,15 +23556,15 @@
     "chg_5m_pct": -0.23,
     "day_high": 731.85,
     "day_low": 715.0,
-    "volume": 12008064,
-    "avg_vol_20d": 9454807,
-    "vol_ratio": 1.27,
+    "volume": 11905155,
+    "avg_vol_20d": 9449662,
+    "vol_ratio": 1.26,
     "vol_status": "NORMAL",
     "high_52w": 734.0,
     "low_52w": 656.85,
     "dist_52w_high": -2.59,
     "dist_52w_low": 8.85,
-    "tech_score": 78.0,
+    "tech_score": 77.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -23784,7 +23780,7 @@
         "high": 731.85,
         "low": 715.0,
         "close": 715.0,
-        "volume": 12008064
+        "volume": 11905155
       }
     ],
     "radar": {
@@ -23798,7 +23794,7 @@
         "⛰️ Near 52W High (-2.59%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 111.2
+      "alpha_rank": 110.9
     }
   },
   {
@@ -23813,15 +23809,15 @@
     "chg_5m_pct": -0.04,
     "day_high": 2303.4,
     "day_low": 2249.1,
-    "volume": 280554,
-    "avg_vol_20d": 1111154,
-    "vol_ratio": 0.25,
+    "volume": 258533,
+    "avg_vol_20d": 1110053,
+    "vol_ratio": 0.23,
     "vol_status": "NORMAL",
     "high_52w": 2544.2,
     "low_52w": 2245.1,
     "dist_52w_high": -11.54,
     "dist_52w_low": 0.24,
-    "tech_score": 66.0,
+    "tech_score": 65.0,
     "action": "HOLD",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">HOLD</span>",
     "setup_type": "Swing Pullback",
@@ -24037,7 +24033,7 @@
         "high": 2303.4,
         "low": 2249.1,
         "close": 2250.6,
-        "volume": 280554
+        "volume": 258533
       }
     ],
     "radar": {
@@ -24050,7 +24046,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 97.0
+      "alpha_rank": 96.5
     }
   },
   {
@@ -24065,15 +24061,15 @@
     "chg_5m_pct": 0.34,
     "day_high": 1115.4,
     "day_low": 1078.0,
-    "volume": 18032591,
-    "avg_vol_20d": 6388955,
-    "vol_ratio": 2.82,
+    "volume": 13373166,
+    "avg_vol_20d": 6155984,
+    "vol_ratio": 2.17,
     "vol_status": "HIGH SURGE",
     "high_52w": 1115.4,
     "low_52w": 1043.6,
     "dist_52w_high": 0.0,
     "dist_52w_low": 6.88,
-    "tech_score": 99.0,
+    "tech_score": 96.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -24289,7 +24285,7 @@
         "high": 1115.4,
         "low": 1078.0,
         "close": 1115.4,
-        "volume": 18032591
+        "volume": 13373166
       }
     ],
     "radar": {
@@ -24301,10 +24297,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.82x)",
+        "🔥 Vol Surge (2.17x)",
         "⛰️ Near 52W High (0.0%)"
       ],
-      "alpha_rank": 137.2
+      "alpha_rank": 130.0
     }
   },
   {
@@ -25079,9 +25075,9 @@
     "chg_5m_pct": -0.07,
     "day_high": 931.0,
     "day_low": 907.0,
-    "volume": 19155281,
-    "avg_vol_20d": 3680834,
-    "vol_ratio": 5.2,
+    "volume": 15673594,
+    "avg_vol_20d": 3506750,
+    "vol_ratio": 4.47,
     "vol_status": "HIGH SURGE",
     "high_52w": 934.1,
     "low_52w": 819.0,
@@ -25303,7 +25299,7 @@
         "high": 931.0,
         "low": 907.0,
         "close": 907.0,
-        "volume": 19155281
+        "volume": 15673594
       }
     ],
     "radar": {
@@ -25315,10 +25311,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (5.2x)",
+        "🔥 Vol Surge (4.47x)",
         "⛰️ Near 52W High (-2.9%)"
       ],
-      "alpha_rank": 159.3
+      "alpha_rank": 152.0
     }
   },
   {
@@ -25586,9 +25582,9 @@
     "chg_5m_pct": 0.39,
     "day_high": 385.15,
     "day_low": 372.2,
-    "volume": 26672393,
-    "avg_vol_20d": 5410282,
-    "vol_ratio": 4.93,
+    "volume": 20026784,
+    "avg_vol_20d": 5078001,
+    "vol_ratio": 3.94,
     "vol_status": "HIGH SURGE",
     "high_52w": 387.0,
     "low_52w": 349.3,
@@ -25810,7 +25806,7 @@
         "high": 385.15,
         "low": 372.2,
         "close": 383.8,
-        "volume": 26672393
+        "volume": 20026784
       }
     ],
     "radar": {
@@ -25822,10 +25818,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (4.93x)",
+        "🔥 Vol Surge (3.94x)",
         "⛰️ Near 52W High (-0.83%)"
       ],
-      "alpha_rank": 158.5
+      "alpha_rank": 148.6
     }
   },
   {
@@ -26347,15 +26343,15 @@
     "chg_5m_pct": 0.14,
     "day_high": 4362.5,
     "day_low": 4266.3,
-    "volume": 2424141,
-    "avg_vol_20d": 816939,
-    "vol_ratio": 2.97,
+    "volume": 1794263,
+    "avg_vol_20d": 785445,
+    "vol_ratio": 2.28,
     "vol_status": "HIGH SURGE",
     "high_52w": 4614.0,
     "low_52w": 4201.7,
     "dist_52w_high": -5.74,
     "dist_52w_low": 3.51,
-    "tech_score": 99.0,
+    "tech_score": 97.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -26571,7 +26567,7 @@
         "high": 4362.5,
         "low": 4266.3,
         "close": 4349.0,
-        "volume": 2424141
+        "volume": 1794263
       }
     ],
     "radar": {
@@ -26583,10 +26579,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.97x)",
+        "🔥 Vol Surge (2.28x)",
         "⛰️ Near 52W High (-5.74%)"
       ],
-      "alpha_rank": 138.8
+      "alpha_rank": 131.3
     }
   },
   {
@@ -26601,9 +26597,9 @@
     "chg_5m_pct": 0.02,
     "day_high": 2499.0,
     "day_low": 2440.0,
-    "volume": 199427,
-    "avg_vol_20d": 367660,
-    "vol_ratio": 0.54,
+    "volume": 189081,
+    "avg_vol_20d": 367143,
+    "vol_ratio": 0.52,
     "vol_status": "NORMAL",
     "high_52w": 2778.0,
     "low_52w": 2395.9,
@@ -26825,7 +26821,7 @@
         "high": 2499.0,
         "low": 2440.0,
         "close": 2457.0,
-        "volume": 199427
+        "volume": 189081
       }
     ],
     "radar": {
@@ -26838,7 +26834,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 100.4
+      "alpha_rank": 100.2
     }
   },
   {
@@ -27359,15 +27355,15 @@
     "chg_5m_pct": -1.01,
     "day_high": 150.49,
     "day_low": 140.5,
-    "volume": 58572249,
-    "avg_vol_20d": 25201113,
-    "vol_ratio": 2.32,
+    "volume": 51616649,
+    "avg_vol_20d": 24853333,
+    "vol_ratio": 2.08,
     "vol_status": "HIGH SURGE",
     "high_52w": 165.09,
     "low_52w": 140.5,
     "dist_52w_high": -14.89,
     "dist_52w_low": 0.0,
-    "tech_score": 97.0,
+    "tech_score": 95.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -27583,7 +27579,7 @@
         "high": 150.49,
         "low": 140.5,
         "close": 140.5,
-        "volume": 58572249
+        "volume": 51616649
       }
     ],
     "radar": {
@@ -27595,10 +27591,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.32x)",
+        "🔥 Vol Surge (2.08x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 131.9
+      "alpha_rank": 129.0
     }
   },
   {
@@ -27613,9 +27609,9 @@
     "chg_5m_pct": -0.11,
     "day_high": 168.0,
     "day_low": 164.07,
-    "volume": 8496009,
-    "avg_vol_20d": 20621919,
-    "vol_ratio": 0.41,
+    "volume": 8108918,
+    "avg_vol_20d": 20602564,
+    "vol_ratio": 0.39,
     "vol_status": "NORMAL",
     "high_52w": 174.98,
     "low_52w": 162.02,
@@ -27837,7 +27833,7 @@
         "high": 168.0,
         "low": 164.07,
         "close": 165.24,
-        "volume": 8496009
+        "volume": 8108918
       }
     ],
     "radar": {
@@ -27851,7 +27847,7 @@
         "⛰️ Near 52W High (-5.57%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 102.9
+      "alpha_rank": 102.7
     }
   },
   {
@@ -28622,15 +28618,15 @@
     "chg_5m_pct": -0.42,
     "day_high": 2169.3,
     "day_low": 2096.0,
-    "volume": 1919465,
-    "avg_vol_20d": 1594958,
-    "vol_ratio": 1.2,
+    "volume": 1774939,
+    "avg_vol_20d": 1587732,
+    "vol_ratio": 1.12,
     "vol_status": "NORMAL",
     "high_52w": 2253.7,
     "low_52w": 1895.0,
     "dist_52w_high": -6.82,
     "dist_52w_low": 10.82,
-    "tech_score": 86.0,
+    "tech_score": 85.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Swing Pullback",
@@ -28846,7 +28842,7 @@
         "high": 2169.3,
         "low": 2096.0,
         "close": 2100.0,
-        "volume": 1919465
+        "volume": 1774939
       }
     ],
     "radar": {
@@ -28861,7 +28857,7 @@
         "📈 RSI Sweet Spot (58.1)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 118.0
+      "alpha_rank": 116.9
     }
   },
   {
@@ -29637,9 +29633,9 @@
     "chg_5m_pct": 0.0,
     "day_high": 2278.0,
     "day_low": 2206.1,
-    "volume": 1558014,
-    "avg_vol_20d": 5481584,
-    "vol_ratio": 0.28,
+    "volume": 1355387,
+    "avg_vol_20d": 5471452,
+    "vol_ratio": 0.25,
     "vol_status": "NORMAL",
     "high_52w": 2725.0,
     "low_52w": 2170.0,
@@ -29861,7 +29857,7 @@
         "high": 2278.0,
         "low": 2206.1,
         "close": 2256.5,
-        "volume": 1558014
+        "volume": 1355387
       }
     ],
     "radar": {
@@ -29874,7 +29870,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 97.3
+      "alpha_rank": 97.0
     }
   },
   {
@@ -29889,9 +29885,9 @@
     "chg_5m_pct": -3.45,
     "day_high": 381.85,
     "day_low": 273.0,
-    "volume": 86695679,
-    "avg_vol_20d": 19617640,
-    "vol_ratio": 4.42,
+    "volume": 84569647,
+    "avg_vol_20d": 19511338,
+    "vol_ratio": 4.33,
     "vol_status": "HIGH SURGE",
     "high_52w": 475.0,
     "low_52w": 273.0,
@@ -30113,7 +30109,7 @@
         "high": 381.85,
         "low": 273.0,
         "close": 292.05,
-        "volume": 86695679
+        "volume": 84569647
       }
     ],
     "radar": {
@@ -30125,10 +30121,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (4.42x)",
+        "🔥 Vol Surge (4.33x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 150.4
+      "alpha_rank": 149.6
     }
   },
   {
@@ -30649,9 +30645,9 @@
     "chg_5m_pct": -0.25,
     "day_high": 86.9,
     "day_low": 84.1,
-    "volume": 16452584,
-    "avg_vol_20d": 21251447,
-    "vol_ratio": 0.77,
+    "volume": 16237616,
+    "avg_vol_20d": 21240699,
+    "vol_ratio": 0.76,
     "vol_status": "NORMAL",
     "high_52w": 100.0,
     "low_52w": 76.1,
@@ -30873,7 +30869,7 @@
         "high": 86.9,
         "low": 84.1,
         "close": 84.1,
-        "volume": 16452584
+        "volume": 16237616
       }
     ],
     "radar": {
@@ -30886,7 +30882,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 101.0
+      "alpha_rank": 100.8
     }
   },
   {
@@ -31657,15 +31653,15 @@
     "chg_5m_pct": 0.02,
     "day_high": 918.5,
     "day_low": 901.4,
-    "volume": 11131629,
-    "avg_vol_20d": 5576386,
-    "vol_ratio": 2.0,
+    "volume": 9208542,
+    "avg_vol_20d": 5480232,
+    "vol_ratio": 1.68,
     "vol_status": "HIGH SURGE",
     "high_52w": 978.9,
     "low_52w": 884.2,
     "dist_52w_high": -7.41,
     "dist_52w_low": 2.51,
-    "tech_score": 94.0,
+    "tech_score": 91.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -31881,7 +31877,7 @@
         "high": 918.5,
         "low": 901.4,
         "close": 906.35,
-        "volume": 11131629
+        "volume": 9208542
       }
     ],
     "radar": {
@@ -31893,10 +31889,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.0x)",
+        "🔥 Vol Surge (1.68x)",
         "⛰️ Near 52W High (-7.41%)"
       ],
-      "alpha_rank": 127.8
+      "alpha_rank": 123.8
     }
   },
   {
@@ -31911,15 +31907,15 @@
     "chg_5m_pct": -0.33,
     "day_high": 855.4,
     "day_low": 830.9,
-    "volume": 26629718,
-    "avg_vol_20d": 22818353,
-    "vol_ratio": 1.17,
+    "volume": 23820428,
+    "avg_vol_20d": 22677889,
+    "vol_ratio": 1.05,
     "vol_status": "NORMAL",
     "high_52w": 886.3,
     "low_52w": 830.9,
     "dist_52w_high": -6.15,
     "dist_52w_low": 0.11,
-    "tech_score": 80.0,
+    "tech_score": 78.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -32135,7 +32131,7 @@
         "high": 855.4,
         "low": 830.9,
         "close": 831.8,
-        "volume": 26629718
+        "volume": 23820428
       }
     ],
     "radar": {
@@ -32149,7 +32145,7 @@
         "⛰️ Near 52W High (-6.15%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 112.5
+      "alpha_rank": 110.8
     }
   },
   {
@@ -32924,15 +32920,15 @@
     "chg_5m_pct": 0.27,
     "day_high": 2206.2,
     "day_low": 2135.8,
-    "volume": 4784364,
-    "avg_vol_20d": 2824449,
-    "vol_ratio": 1.69,
+    "volume": 4269343,
+    "avg_vol_20d": 2798698,
+    "vol_ratio": 1.53,
     "vol_status": "HIGH SURGE",
     "high_52w": 2206.2,
     "low_52w": 1872.4,
     "dist_52w_high": 0.0,
     "dist_52w_low": 17.83,
-    "tech_score": 88.0,
+    "tech_score": 86.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -33148,7 +33144,7 @@
         "high": 2206.2,
         "low": 2135.8,
         "close": 2206.2,
-        "volume": 4784364
+        "volume": 4269343
       }
     ],
     "radar": {
@@ -33160,10 +33156,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.69x)",
+        "🔥 Vol Surge (1.53x)",
         "⛰️ Near 52W High (0.0%)"
       ],
-      "alpha_rank": 121.4
+      "alpha_rank": 119.3
     }
   },
   {
@@ -33936,15 +33932,15 @@
     "chg_5m_pct": 0.24,
     "day_high": 87.56,
     "day_low": 85.65,
-    "volume": 25229627,
-    "avg_vol_20d": 38138003,
-    "vol_ratio": 0.66,
+    "volume": 21069000,
+    "avg_vol_20d": 37929972,
+    "vol_ratio": 0.56,
     "vol_status": "NORMAL",
     "high_52w": 107.56,
     "low_52w": 84.31,
     "dist_52w_high": -18.65,
     "dist_52w_low": 3.78,
-    "tech_score": 77.0,
+    "tech_score": 76.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -34160,7 +34156,7 @@
         "high": 87.56,
         "low": 85.65,
         "close": 87.5,
-        "volume": 25229627
+        "volume": 21069000
       }
     ],
     "radar": {
@@ -34174,7 +34170,7 @@
         "📈 RSI Sweet Spot (59.7)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 108.0
+      "alpha_rank": 106.8
     }
   },
   {
@@ -34189,15 +34185,15 @@
     "chg_5m_pct": -0.23,
     "day_high": 161.71,
     "day_low": 157.47,
-    "volume": 8100851,
-    "avg_vol_20d": 13870485,
-    "vol_ratio": 0.58,
+    "volume": 7306948,
+    "avg_vol_20d": 13830790,
+    "vol_ratio": 0.53,
     "vol_status": "NORMAL",
     "high_52w": 184.0,
     "low_52w": 154.68,
     "dist_52w_high": -14.42,
     "dist_52w_low": 1.8,
-    "tech_score": 69.0,
+    "tech_score": 68.0,
     "action": "HOLD",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">HOLD</span>",
     "setup_type": "Swing Pullback",
@@ -34413,7 +34409,7 @@
         "high": 161.71,
         "low": 157.47,
         "close": 157.47,
-        "volume": 8100851
+        "volume": 7306948
       }
     ],
     "radar": {
@@ -34426,7 +34422,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 101.0
+      "alpha_rank": 100.3
     }
   },
   {
@@ -35199,15 +35195,15 @@
     "chg_5m_pct": -0.56,
     "day_high": 5485.0,
     "day_low": 5247.5,
-    "volume": 1508465,
-    "avg_vol_20d": 1011296,
-    "vol_ratio": 1.49,
+    "volume": 1228047,
+    "avg_vol_20d": 997275,
+    "vol_ratio": 1.23,
     "vol_status": "NORMAL",
     "high_52w": 5965.0,
     "low_52w": 5089.1,
     "dist_52w_high": -12.03,
     "dist_52w_low": 3.11,
-    "tech_score": 81.0,
+    "tech_score": 72.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -35237,7 +35233,7 @@
       "target_2": 6138.12,
       "target_3": 6672.5,
       "rr_ratio": 2.5,
-      "win_rate_score": 85.0,
+      "win_rate_score": 75.0,
       "risk_per_share": 356.25
     },
     "moving_averages": {
@@ -35292,7 +35288,7 @@
       "1D": {
         "trend": "Uptrend",
         "rsi": 51.8,
-        "verdict": "Strong Buy"
+        "verdict": "Buy"
       },
       "1W": {
         "trend": "Stage 2 Expansion",
@@ -35301,7 +35297,7 @@
       }
     },
     "confluence": {
-      "score": 85.0,
+      "score": 75.0,
       "badge": "High Institutional Confluence"
     },
     "candles": [
@@ -35423,7 +35419,7 @@
         "high": 5485.0,
         "low": 5247.5,
         "close": 5247.5,
-        "volume": 1508465
+        "volume": 1228047
       }
     ],
     "radar": {
@@ -35431,13 +35427,12 @@
       "is_perfect": false,
       "is_swing": true,
       "is_intraday": false,
-      "win_rate_score": 85.0,
+      "win_rate_score": 75.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (1.49x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 114.9
+      "alpha_rank": 106.5
     }
   },
   {
@@ -35452,9 +35447,9 @@
     "chg_5m_pct": -0.04,
     "day_high": 1595.0,
     "day_low": 1536.0,
-    "volume": 4629754,
-    "avg_vol_20d": 4767876,
-    "vol_ratio": 0.97,
+    "volume": 4550597,
+    "avg_vol_20d": 4763918,
+    "vol_ratio": 0.96,
     "vol_status": "NORMAL",
     "high_52w": 1675.0,
     "low_52w": 1536.0,
@@ -35676,7 +35671,7 @@
         "high": 1595.0,
         "low": 1536.0,
         "close": 1575.0,
-        "volume": 4629754
+        "volume": 4550597
       }
     ],
     "radar": {
@@ -35691,7 +35686,7 @@
         "📈 RSI Sweet Spot (62.9)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 113.5
+      "alpha_rank": 113.3
     }
   },
   {
@@ -35960,15 +35955,15 @@
     "chg_5m_pct": -0.93,
     "day_high": 456.2,
     "day_low": 426.0,
-    "volume": 23172296,
-    "avg_vol_20d": 8398326,
-    "vol_ratio": 2.76,
+    "volume": 19783938,
+    "avg_vol_20d": 8228908,
+    "vol_ratio": 2.4,
     "vol_status": "HIGH SURGE",
     "high_52w": 459.9,
     "low_52w": 421.3,
     "dist_52w_high": -7.37,
     "dist_52w_low": 1.12,
-    "tech_score": 98.0,
+    "tech_score": 95.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -36184,7 +36179,7 @@
         "high": 456.2,
         "low": 426.0,
         "close": 426.0,
-        "volume": 23172296
+        "volume": 19783938
       }
     ],
     "radar": {
@@ -36196,10 +36191,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.76x)",
+        "🔥 Vol Surge (2.4x)",
         "⛰️ Near 52W High (-7.37%)"
       ],
-      "alpha_rank": 134.7
+      "alpha_rank": 130.3
     }
   },
   {
@@ -36467,9 +36462,9 @@
     "chg_5m_pct": -0.28,
     "day_high": 421.0,
     "day_low": 407.75,
-    "volume": 2361589,
-    "avg_vol_20d": 4037236,
-    "vol_ratio": 0.58,
+    "volume": 2215550,
+    "avg_vol_20d": 4029934,
+    "vol_ratio": 0.55,
     "vol_status": "NORMAL",
     "high_52w": 447.4,
     "low_52w": 407.75,
@@ -36691,7 +36686,7 @@
         "high": 421.0,
         "low": 407.75,
         "close": 410.05,
-        "volume": 2361589
+        "volume": 2215550
       }
     ],
     "radar": {
@@ -36704,7 +36699,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 98.5
+      "alpha_rank": 98.2
     }
   },
   {
@@ -37479,15 +37474,15 @@
     "chg_5m_pct": -0.95,
     "day_high": 4137.0,
     "day_low": 3854.7,
-    "volume": 2519852,
-    "avg_vol_20d": 674017,
-    "vol_ratio": 3.74,
+    "volume": 1906669,
+    "avg_vol_20d": 643358,
+    "vol_ratio": 2.96,
     "vol_status": "HIGH SURGE",
     "high_52w": 4518.0,
     "low_52w": 3854.7,
     "dist_52w_high": -14.68,
     "dist_52w_low": 0.0,
-    "tech_score": 99.0,
+    "tech_score": 96.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Swing Pullback",
@@ -37703,7 +37698,7 @@
         "high": 4137.0,
         "low": 3854.7,
         "close": 3854.7,
-        "volume": 2519852
+        "volume": 1906669
       }
     ],
     "radar": {
@@ -37714,10 +37709,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (3.74x)",
+        "🔥 Vol Surge (2.96x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 141.9
+      "alpha_rank": 133.3
     }
   },
   {
@@ -38238,15 +38233,15 @@
     "chg_5m_pct": -0.22,
     "day_high": 320.6,
     "day_low": 310.0,
-    "volume": 22799970,
-    "avg_vol_20d": 9370579,
-    "vol_ratio": 2.43,
+    "volume": 15893491,
+    "avg_vol_20d": 9025255,
+    "vol_ratio": 1.76,
     "vol_status": "HIGH SURGE",
     "high_52w": 335.35,
     "low_52w": 310.0,
     "dist_52w_high": -6.87,
     "dist_52w_low": 0.74,
-    "tech_score": 98.0,
+    "tech_score": 91.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -38462,7 +38457,7 @@
         "high": 320.6,
         "low": 310.0,
         "close": 312.3,
-        "volume": 22799970
+        "volume": 15893491
       }
     ],
     "radar": {
@@ -38474,10 +38469,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.43x)",
+        "🔥 Vol Surge (1.76x)",
         "⛰️ Near 52W High (-6.87%)"
       ],
-      "alpha_rank": 133.1
+      "alpha_rank": 124.7
     }
   },
   {
@@ -39505,9 +39500,9 @@
     "chg_5m_pct": 0.42,
     "day_high": 761.0,
     "day_low": 723.3,
-    "volume": 2230427,
-    "avg_vol_20d": 705277,
-    "vol_ratio": 3.16,
+    "volume": 2093255,
+    "avg_vol_20d": 698418,
+    "vol_ratio": 3.0,
     "vol_status": "HIGH SURGE",
     "high_52w": 774.55,
     "low_52w": 704.0,
@@ -39729,7 +39724,7 @@
         "high": 761.0,
         "low": 723.3,
         "close": 761.0,
-        "volume": 2230427
+        "volume": 2093255
       }
     ],
     "radar": {
@@ -39741,10 +39736,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (3.16x)",
+        "🔥 Vol Surge (3.0x)",
         "⛰️ Near 52W High (-1.75%)"
       ],
-      "alpha_rank": 140.8
+      "alpha_rank": 139.2
     }
   },
   {
@@ -39759,15 +39754,15 @@
     "chg_5m_pct": -0.18,
     "day_high": 2480.5,
     "day_low": 2411.9,
-    "volume": 1734450,
-    "avg_vol_20d": 730405,
-    "vol_ratio": 2.37,
+    "volume": 1408913,
+    "avg_vol_20d": 714128,
+    "vol_ratio": 1.97,
     "vol_status": "HIGH SURGE",
     "high_52w": 2655.0,
     "low_52w": 2411.9,
     "dist_52w_high": -8.85,
     "dist_52w_low": 0.33,
-    "tech_score": 93.0,
+    "tech_score": 89.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -39983,7 +39978,7 @@
         "high": 2480.5,
         "low": 2411.9,
         "close": 2419.9,
-        "volume": 1734450
+        "volume": 1408913
       }
     ],
     "radar": {
@@ -39995,10 +39990,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.37x)",
+        "🔥 Vol Surge (1.97x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 128.4
+      "alpha_rank": 123.5
     }
   },
   {
@@ -41025,9 +41020,9 @@
     "chg_5m_pct": -0.42,
     "day_high": 2486.4,
     "day_low": 2398.6,
-    "volume": 1419906,
-    "avg_vol_20d": 917694,
-    "vol_ratio": 1.55,
+    "volume": 1395892,
+    "avg_vol_20d": 916494,
+    "vol_ratio": 1.52,
     "vol_status": "HIGH SURGE",
     "high_52w": 2652.9,
     "low_52w": 2398.6,
@@ -41249,7 +41244,7 @@
         "high": 2486.4,
         "low": 2398.6,
         "close": 2420.0,
-        "volume": 1419906
+        "volume": 1395892
       }
     ],
     "radar": {
@@ -41261,10 +41256,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.55x)",
+        "🔥 Vol Surge (1.52x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 118.0
+      "alpha_rank": 117.7
     }
   },
   {
@@ -41279,15 +41274,15 @@
     "chg_5m_pct": -0.15,
     "day_high": 1436.9,
     "day_low": 1396.1,
-    "volume": 1689667,
-    "avg_vol_20d": 965177,
-    "vol_ratio": 1.75,
+    "volume": 1512204,
+    "avg_vol_20d": 956303,
+    "vol_ratio": 1.58,
     "vol_status": "HIGH SURGE",
     "high_52w": 1475.7,
     "low_52w": 1315.5,
     "dist_52w_high": -5.39,
     "dist_52w_low": 6.13,
-    "tech_score": 91.0,
+    "tech_score": 90.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -41503,7 +41498,7 @@
         "high": 1436.9,
         "low": 1396.1,
         "close": 1396.1,
-        "volume": 1689667
+        "volume": 1512204
       }
     ],
     "radar": {
@@ -41515,10 +41510,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.75x)",
+        "🔥 Vol Surge (1.58x)",
         "⛰️ Near 52W High (-5.39%)"
       ],
-      "alpha_rank": 124.5
+      "alpha_rank": 122.6
     }
   },
   {
@@ -41787,15 +41782,15 @@
     "chg_5m_pct": -0.18,
     "day_high": 1092.7,
     "day_low": 1071.7,
-    "volume": 7963609,
-    "avg_vol_20d": 9639556,
-    "vol_ratio": 0.83,
+    "volume": 6919375,
+    "avg_vol_20d": 9587344,
+    "vol_ratio": 0.72,
     "vol_status": "NORMAL",
     "high_52w": 1164.5,
     "low_52w": 1061.9,
     "dist_52w_high": -7.97,
     "dist_52w_low": 0.92,
-    "tech_score": 76.0,
+    "tech_score": 75.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -42011,7 +42006,7 @@
         "high": 1092.7,
         "low": 1071.7,
         "close": 1071.7,
-        "volume": 7963609
+        "volume": 6919375
       }
     ],
     "radar": {
@@ -42025,7 +42020,7 @@
         "⛰️ Near 52W High (-7.97%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 108.1
+      "alpha_rank": 106.8
     }
   },
   {
@@ -42292,15 +42287,15 @@
     "chg_5m_pct": 0.17,
     "day_high": 293.85,
     "day_low": 286.45,
-    "volume": 8464509,
-    "avg_vol_20d": 10586544,
-    "vol_ratio": 0.8,
+    "volume": 6241524,
+    "avg_vol_20d": 10475395,
+    "vol_ratio": 0.6,
     "vol_status": "NORMAL",
     "high_52w": 303.1,
     "low_52w": 272.9,
     "dist_52w_high": -3.05,
     "dist_52w_low": 7.68,
-    "tech_score": 76.0,
+    "tech_score": 74.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -42516,7 +42511,7 @@
         "high": 293.85,
         "low": 286.45,
         "close": 293.85,
-        "volume": 8464509
+        "volume": 6241524
       }
     ],
     "radar": {
@@ -42530,7 +42525,7 @@
         "⛰️ Near 52W High (-3.05%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 107.8
+      "alpha_rank": 105.3
     }
   },
   {
@@ -42797,15 +42792,15 @@
     "chg_5m_pct": -0.0,
     "day_high": 1231.9,
     "day_low": 1201.0,
-    "volume": 22331642,
-    "avg_vol_20d": 14964073,
-    "vol_ratio": 1.49,
+    "volume": 20753743,
+    "avg_vol_20d": 14885178,
+    "vol_ratio": 1.39,
     "vol_status": "NORMAL",
     "high_52w": 1391.0,
     "low_52w": 1201.0,
     "dist_52w_high": -12.24,
     "dist_52w_low": 1.64,
-    "tech_score": 84.0,
+    "tech_score": 83.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -43021,7 +43016,7 @@
         "high": 1231.9,
         "low": 1201.0,
         "close": 1220.7,
-        "volume": 22331642
+        "volume": 20753743
       }
     ],
     "radar": {
@@ -43033,10 +43028,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.49x)",
+        "🔥 Vol Surge (1.39x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 117.4
+      "alpha_rank": 116.2
     }
   },
   {
@@ -43305,15 +43300,15 @@
     "chg_5m_pct": -0.28,
     "day_high": 2858.7,
     "day_low": 2775.0,
-    "volume": 831595,
-    "avg_vol_20d": 367795,
-    "vol_ratio": 2.26,
+    "volume": 737345,
+    "avg_vol_20d": 363083,
+    "vol_ratio": 2.03,
     "vol_status": "HIGH SURGE",
     "high_52w": 2864.7,
     "low_52w": 2675.0,
     "dist_52w_high": -3.13,
     "dist_52w_low": 3.74,
-    "tech_score": 93.0,
+    "tech_score": 91.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -43529,7 +43524,7 @@
         "high": 2858.7,
         "low": 2775.0,
         "close": 2775.0,
-        "volume": 831595
+        "volume": 737345
       }
     ],
     "radar": {
@@ -43541,10 +43536,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.26x)",
+        "🔥 Vol Surge (2.03x)",
         "⛰️ Near 52W High (-3.13%)"
       ],
-      "alpha_rank": 128.4
+      "alpha_rank": 125.6
     }
   },
   {
@@ -43559,15 +43554,15 @@
     "chg_5m_pct": -0.9,
     "day_high": 4533.3,
     "day_low": 4161.3,
-    "volume": 986554,
-    "avg_vol_20d": 463001,
-    "vol_ratio": 2.13,
+    "volume": 932863,
+    "avg_vol_20d": 460317,
+    "vol_ratio": 2.03,
     "vol_status": "HIGH SURGE",
     "high_52w": 4568.0,
     "low_52w": 4003.1,
     "dist_52w_high": -8.06,
     "dist_52w_low": 4.92,
-    "tech_score": 87.0,
+    "tech_score": 86.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Swing Pullback",
@@ -43783,7 +43778,7 @@
         "high": 4533.3,
         "low": 4161.3,
         "close": 4200.0,
-        "volume": 986554
+        "volume": 932863
       }
     ],
     "radar": {
@@ -43794,10 +43789,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (2.13x)",
+        "🔥 Vol Surge (2.03x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 122.8
+      "alpha_rank": 121.5
     }
   },
   {
@@ -44316,8 +44311,8 @@
     "chg_5m_pct": -0.37,
     "day_high": 213.45,
     "day_low": 199.05,
-    "volume": 36523420,
-    "avg_vol_20d": 64976250,
+    "volume": 36292562,
+    "avg_vol_20d": 64964707,
     "vol_ratio": 0.56,
     "vol_status": "NORMAL",
     "high_52w": 222.85,
@@ -44540,7 +44535,7 @@
         "high": 213.45,
         "low": 199.05,
         "close": 202.46,
-        "volume": 36523420
+        "volume": 36292562
       }
     ],
     "radar": {
@@ -44820,9 +44815,9 @@
     "chg_5m_pct": -0.11,
     "day_high": 417.95,
     "day_low": 402.35,
-    "volume": 1497674,
-    "avg_vol_20d": 2113710,
-    "vol_ratio": 0.71,
+    "volume": 1472210,
+    "avg_vol_20d": 2112436,
+    "vol_ratio": 0.7,
     "vol_status": "NORMAL",
     "high_52w": 439.25,
     "low_52w": 397.3,
@@ -45044,7 +45039,7 @@
         "high": 417.95,
         "low": 402.35,
         "close": 402.35,
-        "volume": 1497674
+        "volume": 1472210
       }
     ],
     "radar": {
@@ -45057,7 +45052,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 102.6
+      "alpha_rank": 102.5
     }
   },
   {
@@ -45824,21 +45819,21 @@
     "name": "National Securities Depository Ltd",
     "sector": "Capital Markets & Exchanges",
     "mcap_tier": "Small Cap",
-    "cmp": 724.0,
+    "cmp": 719.55,
     "prev_close": 728.0,
-    "day_change": -4.0,
-    "day_change_pct": -0.55,
-    "chg_5m_pct": -0.08,
+    "day_change": -8.45,
+    "day_change_pct": -1.16,
+    "chg_5m_pct": -0.17,
     "day_high": 734.0,
     "day_low": 718.7,
-    "volume": 286144,
-    "avg_vol_20d": 386653,
+    "volume": 286477,
+    "avg_vol_20d": 386670,
     "vol_ratio": 0.74,
     "vol_status": "NORMAL",
     "high_52w": 805.0,
     "low_52w": 718.7,
-    "dist_52w_high": -10.06,
-    "dist_52w_low": 0.74,
+    "dist_52w_high": -10.61,
+    "dist_52w_low": 0.12,
     "tech_score": 70.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
@@ -45858,49 +45853,49 @@
     "streak_rev": 7,
     "latest_yoy_pat": 18.94,
     "latest_yoy_rev": 19.05,
-    "today_pe": 89.16,
-    "today_pb": 7.83,
+    "today_pe": 88.61,
+    "today_pb": 7.78,
     "today_peg": 5.3,
-    "mcap_cr": 14477.3,
+    "mcap_cr": 14388.3,
     "trade_blueprint": {
-      "entry_cmp": 724.0,
-      "stop_loss": 701.05,
-      "target_1": 758.43,
-      "target_2": 781.38,
-      "target_3": 815.8,
+      "entry_cmp": 719.55,
+      "stop_loss": 696.6,
+      "target_1": 753.97,
+      "target_2": 776.92,
+      "target_3": 811.35,
       "rr_ratio": 2.5,
       "win_rate_score": 80.0,
-      "risk_per_share": 22.950000000000045
+      "risk_per_share": 22.949999999999932
     },
     "moving_averages": {
-      "ema9": 720.38,
-      "ema20": 713.14,
-      "ema50": 695.04,
-      "ema100": 676.94,
-      "sma200": 651.6,
+      "ema9": 715.95,
+      "ema20": 708.76,
+      "ema50": 690.77,
+      "ema100": 672.78,
+      "sma200": 647.6,
       "alignment": "Perfect Bullish Stack (9 > 20 > 50 > 200)"
     },
     "oscillators": {
-      "rsi": 50.7,
+      "rsi": 50.3,
       "macd_signal": "Bullish Crossover",
       "adx": 28.5,
       "stochastic": 65.0
     },
     "volatility": {
       "atr": 15.3,
-      "bb_upper": 743.74,
-      "bb_mid": 713.14,
-      "bb_lower": 682.54,
-      "bb_bandwidth": 8.58
+      "bb_upper": 739.36,
+      "bb_mid": 708.76,
+      "bb_lower": 678.16,
+      "bb_bandwidth": 8.63
     },
     "pivots": {
-      "pivot": 725.57,
-      "r1": 732.44,
-      "r2": 740.87,
-      "r3": 747.74,
-      "s1": 717.14,
-      "s2": 710.27,
-      "s3": 701.84
+      "pivot": 724.08,
+      "r1": 729.46,
+      "r2": 739.38,
+      "r3": 744.76,
+      "s1": 714.16,
+      "s2": 708.78,
+      "s3": 698.86
     },
     "fibonacci": {
       "fib_236": 784.63,
@@ -45913,22 +45908,22 @@
     "timeframes": {
       "15M": {
         "trend": "Consolidating",
-        "rsi": 50.7,
+        "rsi": 50.3,
         "verdict": "Neutral"
       },
       "1H": {
         "trend": "Strong Bullish",
-        "rsi": 49.2,
+        "rsi": 48.8,
         "verdict": "Bullish"
       },
       "1D": {
         "trend": "Uptrend",
-        "rsi": 50.7,
+        "rsi": 50.3,
         "verdict": "Strong Buy"
       },
       "1W": {
         "trend": "Stage 2 Expansion",
-        "rsi": 52.7,
+        "rsi": 52.3,
         "verdict": "Multi-Month Bull"
       }
     },
@@ -46054,8 +46049,8 @@
         "open": 725.0,
         "high": 734.0,
         "low": 718.7,
-        "close": 724.0,
-        "volume": 286144
+        "close": 719.55,
+        "volume": 286477
       }
     ],
     "radar": {
@@ -46335,15 +46330,15 @@
     "chg_5m_pct": 0.04,
     "day_high": 405.15,
     "day_low": 395.2,
-    "volume": 29715497,
-    "avg_vol_20d": 12362490,
-    "vol_ratio": 2.4,
+    "volume": 21127150,
+    "avg_vol_20d": 11933072,
+    "vol_ratio": 1.77,
     "vol_status": "HIGH SURGE",
     "high_52w": 430.85,
     "low_52w": 395.2,
     "dist_52w_high": -6.88,
     "dist_52w_low": 1.52,
-    "tech_score": 95.0,
+    "tech_score": 88.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -46559,7 +46554,7 @@
         "high": 405.15,
         "low": 395.2,
         "close": 401.2,
-        "volume": 29715497
+        "volume": 21127150
       }
     ],
     "radar": {
@@ -46571,10 +46566,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.4x)",
+        "🔥 Vol Surge (1.77x)",
         "⛰️ Near 52W High (-6.88%)"
       ],
-      "alpha_rank": 130.3
+      "alpha_rank": 122.2
     }
   },
   {
@@ -46842,15 +46837,15 @@
     "chg_5m_pct": -0.41,
     "day_high": 3610.4,
     "day_low": 3391.5,
-    "volume": 1398909,
-    "avg_vol_20d": 460619,
-    "vol_ratio": 3.04,
+    "volume": 1223653,
+    "avg_vol_20d": 451857,
+    "vol_ratio": 2.71,
     "vol_status": "HIGH SURGE",
     "high_52w": 3990.0,
     "low_52w": 3391.5,
     "dist_52w_high": -13.43,
     "dist_52w_low": 1.85,
-    "tech_score": 96.0,
+    "tech_score": 93.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Swing Pullback",
@@ -47066,7 +47061,7 @@
         "high": 3610.4,
         "low": 3391.5,
         "close": 3454.3,
-        "volume": 1398909
+        "volume": 1223653
       }
     ],
     "radar": {
@@ -47077,10 +47072,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (3.04x)",
+        "🔥 Vol Surge (2.71x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 134.2
+      "alpha_rank": 130.1
     }
   },
   {
@@ -47095,15 +47090,15 @@
     "chg_5m_pct": 0.19,
     "day_high": 1900.9,
     "day_low": 1809.3,
-    "volume": 853391,
-    "avg_vol_20d": 782811,
-    "vol_ratio": 1.09,
+    "volume": 788592,
+    "avg_vol_20d": 779571,
+    "vol_ratio": 1.01,
     "vol_status": "NORMAL",
     "high_52w": 2017.4,
     "low_52w": 1809.3,
     "dist_52w_high": -6.98,
     "dist_52w_low": 3.71,
-    "tech_score": 76.0,
+    "tech_score": 75.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -47319,7 +47314,7 @@
         "high": 1900.9,
         "low": 1809.3,
         "close": 1876.5,
-        "volume": 853391
+        "volume": 788592
       }
     ],
     "radar": {
@@ -47333,7 +47328,7 @@
         "⛰️ Near 52W High (-6.98%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 109.0
+      "alpha_rank": 107.9
     }
   },
   {
@@ -47348,9 +47343,9 @@
     "chg_5m_pct": -0.09,
     "day_high": 5169.0,
     "day_low": 4860.1,
-    "volume": 704902,
-    "avg_vol_20d": 1344019,
-    "vol_ratio": 0.52,
+    "volume": 683467,
+    "avg_vol_20d": 1342947,
+    "vol_ratio": 0.51,
     "vol_status": "NORMAL",
     "high_52w": 5390.0,
     "low_52w": 4284.0,
@@ -47572,7 +47567,7 @@
         "high": 5169.0,
         "low": 4860.1,
         "close": 5043.4,
-        "volume": 704902
+        "volume": 683467
       }
     ],
     "radar": {
@@ -47586,7 +47581,7 @@
         "⛰️ Near 52W High (-6.43%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 104.2
+      "alpha_rank": 104.1
     }
   },
   {
@@ -47601,9 +47596,9 @@
     "chg_5m_pct": -0.22,
     "day_high": 94.28,
     "day_low": 90.44,
-    "volume": 25125317,
-    "avg_vol_20d": 31256635,
-    "vol_ratio": 0.8,
+    "volume": 24155025,
+    "avg_vol_20d": 31208121,
+    "vol_ratio": 0.77,
     "vol_status": "NORMAL",
     "high_52w": 102.95,
     "low_52w": 89.44,
@@ -47825,7 +47820,7 @@
         "high": 94.28,
         "low": 90.44,
         "close": 91.22,
-        "volume": 25125317
+        "volume": 24155025
       }
     ],
     "radar": {
@@ -47838,7 +47833,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 101.2
+      "alpha_rank": 101.0
     }
   },
   {
@@ -48360,9 +48355,9 @@
     "chg_5m_pct": 0.0,
     "day_high": 4246.0,
     "day_low": 4171.4,
-    "volume": 1592014,
-    "avg_vol_20d": 1673633,
-    "vol_ratio": 0.95,
+    "volume": 1467566,
+    "avg_vol_20d": 1667410,
+    "vol_ratio": 0.88,
     "vol_status": "NORMAL",
     "high_52w": 4363.7,
     "low_52w": 4080.0,
@@ -48584,7 +48579,7 @@
         "high": 4246.0,
         "low": 4171.4,
         "close": 4187.5,
-        "volume": 1592014
+        "volume": 1467566
       }
     ],
     "radar": {
@@ -48598,7 +48593,7 @@
         "⛰️ Near 52W High (-4.04%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 109.5
+      "alpha_rank": 108.8
     }
   },
   {
@@ -48613,15 +48608,15 @@
     "chg_5m_pct": -0.79,
     "day_high": 14842.0,
     "day_low": 13935.0,
-    "volume": 326251,
-    "avg_vol_20d": 209110,
-    "vol_ratio": 1.56,
-    "vol_status": "HIGH SURGE",
+    "volume": 293057,
+    "avg_vol_20d": 207451,
+    "vol_ratio": 1.41,
+    "vol_status": "NORMAL",
     "high_52w": 16164.0,
     "low_52w": 13935.0,
     "dist_52w_high": -13.72,
     "dist_52w_low": 0.09,
-    "tech_score": 89.0,
+    "tech_score": 87.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -48837,7 +48832,7 @@
         "high": 14842.0,
         "low": 13935.0,
         "close": 13947.0,
-        "volume": 326251
+        "volume": 293057
       }
     ],
     "radar": {
@@ -48849,10 +48844,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.56x)",
+        "🔥 Vol Surge (1.41x)",
         "📈 RSI Sweet Spot (55.3)"
       ],
-      "alpha_rank": 121.8
+      "alpha_rank": 119.8
     }
   },
   {
@@ -48867,15 +48862,15 @@
     "chg_5m_pct": -0.32,
     "day_high": 204.85,
     "day_low": 194.3,
-    "volume": 26980691,
-    "avg_vol_20d": 11037195,
-    "vol_ratio": 2.44,
+    "volume": 25518990,
+    "avg_vol_20d": 10964110,
+    "vol_ratio": 2.33,
     "vol_status": "HIGH SURGE",
     "high_52w": 226.8,
     "low_52w": 194.3,
     "dist_52w_high": -12.98,
     "dist_52w_low": 1.57,
-    "tech_score": 90.0,
+    "tech_score": 89.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Swing Pullback",
@@ -49091,7 +49086,7 @@
         "high": 204.85,
         "low": 194.3,
         "close": 197.36,
-        "volume": 26980691
+        "volume": 25518990
       }
     ],
     "radar": {
@@ -49102,10 +49097,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (2.44x)",
+        "🔥 Vol Surge (2.33x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 126.7
+      "alpha_rank": 125.3
     }
   },
   {
@@ -51905,9 +51900,9 @@
     "chg_5m_pct": -0.83,
     "day_high": 30915.0,
     "day_low": 28910.0,
-    "volume": 383040,
-    "avg_vol_20d": 110962,
-    "vol_ratio": 3.45,
+    "volume": 319347,
+    "avg_vol_20d": 107777,
+    "vol_ratio": 2.96,
     "vol_status": "HIGH SURGE",
     "high_52w": 33600.0,
     "low_52w": 28910.0,
@@ -52129,7 +52124,7 @@
         "high": 30915.0,
         "low": 28910.0,
         "close": 28910.0,
-        "volume": 383040
+        "volume": 319347
       }
     ],
     "radar": {
@@ -52141,10 +52136,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (3.45x)",
+        "🔥 Vol Surge (2.96x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 140.8
+      "alpha_rank": 135.8
     }
   },
   {
@@ -52411,9 +52406,9 @@
     "chg_5m_pct": 0.36,
     "day_high": 1034.0,
     "day_low": 1001.05,
-    "volume": 6527828,
-    "avg_vol_20d": 2014853,
-    "vol_ratio": 3.24,
+    "volume": 5604901,
+    "avg_vol_20d": 1968707,
+    "vol_ratio": 2.85,
     "vol_status": "HIGH SURGE",
     "high_52w": 1034.0,
     "low_52w": 880.0,
@@ -52635,7 +52630,7 @@
         "high": 1034.0,
         "low": 1001.05,
         "close": 1034.0,
-        "volume": 6527828
+        "volume": 5604901
       }
     ],
     "radar": {
@@ -52647,10 +52642,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (3.24x)",
+        "🔥 Vol Surge (2.85x)",
         "⛰️ Near 52W High (0.0%)"
       ],
-      "alpha_rank": 141.4
+      "alpha_rank": 137.6
     }
   },
   {
@@ -52665,15 +52660,15 @@
     "chg_5m_pct": 0.11,
     "day_high": 387.5,
     "day_low": 376.0,
-    "volume": 13822087,
-    "avg_vol_20d": 6559167,
-    "vol_ratio": 2.11,
+    "volume": 10757321,
+    "avg_vol_20d": 6405929,
+    "vol_ratio": 1.68,
     "vol_status": "HIGH SURGE",
     "high_52w": 397.3,
     "low_52w": 376.0,
     "dist_52w_high": -3.1,
     "dist_52w_low": 2.39,
-    "tech_score": 95.0,
+    "tech_score": 91.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -52889,7 +52884,7 @@
         "high": 387.5,
         "low": 376.0,
         "close": 385.0,
-        "volume": 13822087
+        "volume": 10757321
       }
     ],
     "radar": {
@@ -52901,10 +52896,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.11x)",
+        "🔥 Vol Surge (1.68x)",
         "⛰️ Near 52W High (-3.1%)"
       ],
-      "alpha_rank": 129.3
+      "alpha_rank": 124.0
     }
   },
   {
@@ -52919,15 +52914,15 @@
     "chg_5m_pct": 0.0,
     "day_high": 1358.9,
     "day_low": 1318.7,
-    "volume": 2711197,
-    "avg_vol_20d": 1341498,
-    "vol_ratio": 2.02,
+    "volume": 2438057,
+    "avg_vol_20d": 1327841,
+    "vol_ratio": 1.84,
     "vol_status": "HIGH SURGE",
     "high_52w": 1358.9,
     "low_52w": 1200.7,
     "dist_52w_high": -2.49,
     "dist_52w_low": 10.35,
-    "tech_score": 94.0,
+    "tech_score": 92.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -53143,7 +53138,7 @@
         "high": 1358.9,
         "low": 1318.7,
         "close": 1325.0,
-        "volume": 2711197
+        "volume": 2438057
       }
     ],
     "radar": {
@@ -53155,10 +53150,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.02x)",
+        "🔥 Vol Surge (1.84x)",
         "⛰️ Near 52W High (-2.49%)"
       ],
-      "alpha_rank": 128.0
+      "alpha_rank": 125.7
     }
   },
   {
@@ -53173,15 +53168,15 @@
     "chg_5m_pct": 0.36,
     "day_high": 11995.0,
     "day_low": 11604.0,
-    "volume": 438607,
-    "avg_vol_20d": 237174,
-    "vol_ratio": 1.85,
+    "volume": 359080,
+    "avg_vol_20d": 233198,
+    "vol_ratio": 1.54,
     "vol_status": "HIGH SURGE",
     "high_52w": 12845.0,
     "low_52w": 11604.0,
     "dist_52w_high": -6.62,
     "dist_52w_low": 3.37,
-    "tech_score": 89.0,
+    "tech_score": 86.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -53397,7 +53392,7 @@
         "high": 11995.0,
         "low": 11604.0,
         "close": 11995.0,
-        "volume": 438607
+        "volume": 359080
       }
     ],
     "radar": {
@@ -53409,10 +53404,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.85x)",
+        "🔥 Vol Surge (1.54x)",
         "⛰️ Near 52W High (-6.62%)"
       ],
-      "alpha_rank": 123.3
+      "alpha_rank": 119.5
     }
   },
   {
@@ -55697,15 +55692,15 @@
     "chg_5m_pct": -0.19,
     "day_high": 13262.0,
     "day_low": 12802.0,
-    "volume": 388156,
-    "avg_vol_20d": 335454,
-    "vol_ratio": 1.16,
+    "volume": 304284,
+    "avg_vol_20d": 331261,
+    "vol_ratio": 0.92,
     "vol_status": "NORMAL",
     "high_52w": 14025.0,
     "low_52w": 12802.0,
     "dist_52w_high": -8.72,
     "dist_52w_low": 0.0,
-    "tech_score": 75.0,
+    "tech_score": 72.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -55921,7 +55916,7 @@
         "high": 13262.0,
         "low": 12802.0,
         "close": 12802.0,
-        "volume": 388156
+        "volume": 304284
       }
     ],
     "radar": {
@@ -55934,7 +55929,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 108.3
+      "alpha_rank": 105.2
     }
   },
   {
@@ -56201,15 +56196,15 @@
     "chg_5m_pct": 0.12,
     "day_high": 4148.0,
     "day_low": 4080.0,
-    "volume": 206056,
-    "avg_vol_20d": 410749,
-    "vol_ratio": 0.5,
+    "volume": 170393,
+    "avg_vol_20d": 408966,
+    "vol_ratio": 0.42,
     "vol_status": "NORMAL",
     "high_52w": 4603.5,
     "low_52w": 4047.5,
     "dist_52w_high": -10.94,
     "dist_52w_low": 1.3,
-    "tech_score": 68.0,
+    "tech_score": 67.0,
     "action": "HOLD",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">HOLD</span>",
     "setup_type": "Swing Pullback",
@@ -56425,7 +56420,7 @@
         "high": 4148.0,
         "low": 4080.0,
         "close": 4100.0,
-        "volume": 206056
+        "volume": 170393
       }
     ],
     "radar": {
@@ -56438,7 +56433,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 100.0
+      "alpha_rank": 99.0
     }
   },
   {
@@ -56453,9 +56448,9 @@
     "chg_5m_pct": 0.0,
     "day_high": 1840.7,
     "day_low": 1795.5,
-    "volume": 445830,
-    "avg_vol_20d": 615253,
-    "vol_ratio": 0.72,
+    "volume": 436334,
+    "avg_vol_20d": 614778,
+    "vol_ratio": 0.71,
     "vol_status": "NORMAL",
     "high_52w": 2029.8,
     "low_52w": 1788.2,
@@ -56677,7 +56672,7 @@
         "high": 1840.7,
         "low": 1795.5,
         "close": 1810.0,
-        "volume": 445830
+        "volume": 436334
       }
     ],
     "radar": {
@@ -56691,7 +56686,7 @@
         "📈 RSI Sweet Spot (55.1)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 106.2
+      "alpha_rank": 106.0
     }
   },
   {
@@ -56706,17 +56701,17 @@
     "chg_5m_pct": -0.62,
     "day_high": 4749.0,
     "day_low": 4519.9,
-    "volume": 586268,
-    "avg_vol_20d": 303624,
-    "vol_ratio": 1.93,
-    "vol_status": "HIGH SURGE",
+    "volume": 401885,
+    "avg_vol_20d": 294405,
+    "vol_ratio": 1.37,
+    "vol_status": "NORMAL",
     "high_52w": 5158.8,
     "low_52w": 4519.9,
     "dist_52w_high": -12.38,
     "dist_52w_low": 0.0,
-    "tech_score": 85.0,
-    "action": "STRONG BUY",
-    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
+    "tech_score": 80.0,
+    "action": "BUY ON DIPS",
+    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
     "primary_pattern": "Ascending Consolidation Breakout",
     "master_score": 65.2,
@@ -56930,7 +56925,7 @@
         "high": 4749.0,
         "low": 4519.9,
         "close": 4519.9,
-        "volume": 586268
+        "volume": 401885
       }
     ],
     "radar": {
@@ -56941,10 +56936,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (1.93x)",
+        "🔥 Vol Surge (1.37x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 120.3
+      "alpha_rank": 113.5
     }
   },
   {
@@ -57465,15 +57460,15 @@
     "chg_5m_pct": 0.08,
     "day_high": 6287.5,
     "day_low": 6079.5,
-    "volume": 976088,
-    "avg_vol_20d": 368802,
-    "vol_ratio": 2.65,
+    "volume": 899239,
+    "avg_vol_20d": 364959,
+    "vol_ratio": 2.46,
     "vol_status": "HIGH SURGE",
     "high_52w": 6505.0,
     "low_52w": 5982.0,
     "dist_52w_high": -5.63,
     "dist_52w_low": 2.62,
-    "tech_score": 99.0,
+    "tech_score": 98.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -57689,7 +57684,7 @@
         "high": 6287.5,
         "low": 6079.5,
         "close": 6139.0,
-        "volume": 976088
+        "volume": 899239
       }
     ],
     "radar": {
@@ -57701,10 +57696,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.65x)",
+        "🔥 Vol Surge (2.46x)",
         "⛰️ Near 52W High (-5.63%)"
       ],
-      "alpha_rank": 135.6
+      "alpha_rank": 133.4
     }
   },
   {
@@ -58476,15 +58471,15 @@
     "chg_5m_pct": -0.23,
     "day_high": 2512.0,
     "day_low": 2432.4,
-    "volume": 2929559,
-    "avg_vol_20d": 3242200,
-    "vol_ratio": 0.9,
+    "volume": 2119049,
+    "avg_vol_20d": 3201674,
+    "vol_ratio": 0.66,
     "vol_status": "NORMAL",
     "high_52w": 2743.0,
     "low_52w": 2432.4,
     "dist_52w_high": -11.32,
     "dist_52w_low": 0.0,
-    "tech_score": 72.0,
+    "tech_score": 70.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -58700,7 +58695,7 @@
         "high": 2512.0,
         "low": 2432.4,
         "close": 2432.4,
-        "volume": 2929559
+        "volume": 2119049
       }
     ],
     "radar": {
@@ -58713,7 +58708,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 105.0
+      "alpha_rank": 102.1
     }
   },
   {
@@ -58980,9 +58975,9 @@
     "chg_5m_pct": -0.33,
     "day_high": 401.25,
     "day_low": 384.85,
-    "volume": 1151098,
-    "avg_vol_20d": 1552977,
-    "vol_ratio": 0.74,
+    "volume": 1126758,
+    "avg_vol_20d": 1551760,
+    "vol_ratio": 0.73,
     "vol_status": "NORMAL",
     "high_52w": 429.5,
     "low_52w": 384.85,
@@ -59204,7 +59199,7 @@
         "high": 401.25,
         "low": 384.85,
         "close": 385.2,
-        "volume": 1151098
+        "volume": 1126758
       }
     ],
     "radar": {
@@ -59217,7 +59212,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 100.4
+      "alpha_rank": 100.3
     }
   },
   {
@@ -59461,18 +59456,18 @@
     "chg_5m_pct": 0.21,
     "day_high": 3362.0,
     "day_low": 3275.0,
-    "volume": 1924784,
-    "avg_vol_20d": 1457801,
-    "vol_ratio": 1.32,
+    "volume": 1840460,
+    "avg_vol_20d": 1453585,
+    "vol_ratio": 1.27,
     "vol_status": "NORMAL",
     "high_52w": 3465.0,
     "low_52w": 3104.5,
     "dist_52w_high": -4.49,
     "dist_52w_low": 6.6,
-    "tech_score": 84.0,
+    "tech_score": 78.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
-    "setup_type": "Stage 2 Confluence Breakout",
+    "setup_type": "Swing Pullback",
     "primary_pattern": "Ascending Consolidation Breakout",
     "master_score": 64.5,
     "master_category": "🎯 High-Growth Dip Buy at Support",
@@ -59499,7 +59494,7 @@
       "target_2": 3635.75,
       "target_3": 3831.5,
       "rr_ratio": 2.5,
-      "win_rate_score": 93.0,
+      "win_rate_score": 83.0,
       "risk_per_share": 130.5
     },
     "moving_averages": {
@@ -59563,7 +59558,7 @@
       }
     },
     "confluence": {
-      "score": 93.0,
+      "score": 83.0,
       "badge": "High Institutional Confluence"
     },
     "candles": [
@@ -59685,22 +59680,21 @@
         "high": 3362.0,
         "low": 3275.0,
         "close": 3309.5,
-        "volume": 1924784
+        "volume": 1840460
       }
     ],
     "radar": {
       "is_candidate": true,
-      "is_perfect": true,
+      "is_perfect": false,
       "is_swing": true,
       "is_intraday": false,
-      "win_rate_score": 93.0,
+      "win_rate_score": 83.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.32x)",
-        "⛰️ Near 52W High (-4.49%)"
+        "⛰️ Near 52W High (-4.49%)",
+        "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 116.8
+      "alpha_rank": 111.2
     }
   },
   {
@@ -59715,15 +59709,15 @@
     "chg_5m_pct": -0.07,
     "day_high": 1154.4,
     "day_low": 1107.0,
-    "volume": 738508,
-    "avg_vol_20d": 435168,
-    "vol_ratio": 1.7,
+    "volume": 714332,
+    "avg_vol_20d": 433959,
+    "vol_ratio": 1.65,
     "vol_status": "HIGH SURGE",
     "high_52w": 1280.8,
     "low_52w": 1107.0,
     "dist_52w_high": -12.16,
     "dist_52w_low": 1.63,
-    "tech_score": 83.0,
+    "tech_score": 82.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -59939,7 +59933,7 @@
         "high": 1154.4,
         "low": 1107.0,
         "close": 1125.0,
-        "volume": 738508
+        "volume": 714332
       }
     ],
     "radar": {
@@ -59950,10 +59944,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (1.7x)",
+        "🔥 Vol Surge (1.65x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 117.5
+      "alpha_rank": 116.8
     }
   },
   {
@@ -59968,9 +59962,9 @@
     "chg_5m_pct": -0.76,
     "day_high": 7140.0,
     "day_low": 6749.5,
-    "volume": 1421530,
-    "avg_vol_20d": 359490,
-    "vol_ratio": 3.95,
+    "volume": 1172057,
+    "avg_vol_20d": 347016,
+    "vol_ratio": 3.38,
     "vol_status": "HIGH SURGE",
     "high_52w": 7662.0,
     "low_52w": 6749.5,
@@ -60192,7 +60186,7 @@
         "high": 7140.0,
         "low": 6749.5,
         "close": 6749.5,
-        "volume": 1421530
+        "volume": 1172057
       }
     ],
     "radar": {
@@ -60203,10 +60197,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (3.95x)",
+        "🔥 Vol Surge (3.38x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 144.0
+      "alpha_rank": 138.3
     }
   },
   {
@@ -60221,18 +60215,18 @@
     "chg_5m_pct": 0.25,
     "day_high": 219.55,
     "day_low": 212.9,
-    "volume": 14121975,
-    "avg_vol_20d": 8796801,
-    "vol_ratio": 1.61,
-    "vol_status": "HIGH SURGE",
+    "volume": 9175994,
+    "avg_vol_20d": 8549502,
+    "vol_ratio": 1.07,
+    "vol_status": "NORMAL",
     "high_52w": 226.2,
     "low_52w": 212.9,
     "dist_52w_high": -2.94,
     "dist_52w_low": 3.12,
-    "tech_score": 90.0,
-    "action": "STRONG BUY",
-    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
-    "setup_type": "Stage 2 Confluence Breakout",
+    "tech_score": 78.0,
+    "action": "BUY ON DIPS",
+    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
+    "setup_type": "Swing Pullback",
     "primary_pattern": "Ascending Consolidation Breakout",
     "master_score": 64.5,
     "master_category": "🚀 High ET Forecast Upside",
@@ -60259,7 +60253,7 @@
       "target_2": 244.48,
       "target_3": 259.43,
       "rr_ratio": 2.5,
-      "win_rate_score": 98.0,
+      "win_rate_score": 88.0,
       "risk_per_share": 9.969999999999999
     },
     "moving_averages": {
@@ -60323,7 +60317,7 @@
       }
     },
     "confluence": {
-      "score": 98.0,
+      "score": 88.0,
       "badge": "High Institutional Confluence"
     },
     "candles": [
@@ -60445,22 +60439,21 @@
         "high": 219.55,
         "low": 212.9,
         "close": 219.55,
-        "volume": 14121975
+        "volume": 9175994
       }
     ],
     "radar": {
       "is_candidate": true,
-      "is_perfect": true,
+      "is_perfect": false,
       "is_swing": true,
       "is_intraday": false,
-      "win_rate_score": 98.0,
+      "win_rate_score": 88.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.61x)",
-        "⛰️ Near 52W High (-2.94%)"
+        "⛰️ Near 52W High (-2.94%)",
+        "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 122.9
+      "alpha_rank": 111.0
     }
   },
   {
@@ -60729,9 +60722,9 @@
     "chg_5m_pct": -0.53,
     "day_high": 65.28,
     "day_low": 61.8,
-    "volume": 39588888,
-    "avg_vol_20d": 10981338,
-    "vol_ratio": 3.61,
+    "volume": 37955429,
+    "avg_vol_20d": 10899665,
+    "vol_ratio": 3.48,
     "vol_status": "HIGH SURGE",
     "high_52w": 69.58,
     "low_52w": 61.8,
@@ -60953,7 +60946,7 @@
         "high": 65.28,
         "low": 61.8,
         "close": 62.56,
-        "volume": 39588888
+        "volume": 37955429
       }
     ],
     "radar": {
@@ -60964,10 +60957,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (3.61x)",
+        "🔥 Vol Surge (3.48x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 140.6
+      "alpha_rank": 139.3
     }
   },
   {
@@ -60982,15 +60975,15 @@
     "chg_5m_pct": 0.24,
     "day_high": 2157.1,
     "day_low": 2085.0,
-    "volume": 1766506,
-    "avg_vol_20d": 913669,
-    "vol_ratio": 1.93,
+    "volume": 1563047,
+    "avg_vol_20d": 903496,
+    "vol_ratio": 1.73,
     "vol_status": "HIGH SURGE",
     "high_52w": 2285.0,
     "low_52w": 2022.3,
     "dist_52w_high": -5.6,
     "dist_52w_low": 6.67,
-    "tech_score": 93.0,
+    "tech_score": 91.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -61206,7 +61199,7 @@
         "high": 2157.1,
         "low": 2085.0,
         "close": 2157.1,
-        "volume": 1766506
+        "volume": 1563047
       }
     ],
     "radar": {
@@ -61218,10 +61211,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.93x)",
+        "🔥 Vol Surge (1.73x)",
         "⛰️ Near 52W High (-5.6%)"
       ],
-      "alpha_rank": 126.8
+      "alpha_rank": 124.3
     }
   },
   {
@@ -67809,17 +67802,17 @@
     "chg_5m_pct": -0.03,
     "day_high": 1422.8,
     "day_low": 1397.0,
-    "volume": 2237494,
-    "avg_vol_20d": 3091553,
-    "vol_ratio": 0.72,
+    "volume": 1977440,
+    "avg_vol_20d": 3078550,
+    "vol_ratio": 0.64,
     "vol_status": "NORMAL",
     "high_52w": 1604.8,
     "low_52w": 1369.2,
     "dist_52w_high": -12.95,
     "dist_52w_low": 2.03,
-    "tech_score": 70.0,
-    "action": "BUY ON DIPS",
-    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
+    "tech_score": 69.0,
+    "action": "HOLD",
+    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">HOLD</span>",
     "setup_type": "Swing Pullback",
     "primary_pattern": "Ascending Consolidation Breakout",
     "master_score": 63.9,
@@ -68033,7 +68026,7 @@
         "high": 1422.8,
         "low": 1397.0,
         "close": 1397.0,
-        "volume": 2237494
+        "volume": 1977440
       }
     ],
     "radar": {
@@ -68046,7 +68039,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 102.7
+      "alpha_rank": 101.7
     }
   },
   {
@@ -68061,9 +68054,9 @@
     "chg_5m_pct": -0.2,
     "day_high": 26990.0,
     "day_low": 26500.0,
-    "volume": 60699,
-    "avg_vol_20d": 142439,
-    "vol_ratio": 0.43,
+    "volume": 59895,
+    "avg_vol_20d": 142398,
+    "vol_ratio": 0.42,
     "vol_status": "NORMAL",
     "high_52w": 27100.0,
     "low_52w": 20385.0,
@@ -68285,7 +68278,7 @@
         "high": 26990.0,
         "low": 26500.0,
         "close": 26570.0,
-        "volume": 60699
+        "volume": 59895
       }
     ],
     "radar": {
@@ -68299,7 +68292,7 @@
         "⛰️ Near 52W High (-1.96%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 100.6
+      "alpha_rank": 100.5
     }
   },
   {
@@ -68314,15 +68307,15 @@
     "chg_5m_pct": 0.11,
     "day_high": 5187.5,
     "day_low": 5067.5,
-    "volume": 610094,
-    "avg_vol_20d": 305626,
-    "vol_ratio": 2.0,
+    "volume": 451805,
+    "avg_vol_20d": 297712,
+    "vol_ratio": 1.52,
     "vol_status": "HIGH SURGE",
     "high_52w": 5319.5,
     "low_52w": 4905.0,
     "dist_52w_high": -2.48,
     "dist_52w_low": 5.76,
-    "tech_score": 94.0,
+    "tech_score": 89.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -68538,7 +68531,7 @@
         "high": 5187.5,
         "low": 5067.5,
         "close": 5187.5,
-        "volume": 610094
+        "volume": 451805
       }
     ],
     "radar": {
@@ -68550,10 +68543,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.0x)",
+        "🔥 Vol Surge (1.52x)",
         "⛰️ Near 52W High (-2.48%)"
       ],
-      "alpha_rank": 127.8
+      "alpha_rank": 121.8
     }
   },
   {
@@ -68820,9 +68813,9 @@
     "chg_5m_pct": -0.15,
     "day_high": 5324.5,
     "day_low": 5208.0,
-    "volume": 458876,
-    "avg_vol_20d": 638415,
-    "vol_ratio": 0.72,
+    "volume": 433806,
+    "avg_vol_20d": 637162,
+    "vol_ratio": 0.68,
     "vol_status": "NORMAL",
     "high_52w": 5739.0,
     "low_52w": 5125.5,
@@ -69044,7 +69037,7 @@
         "high": 5324.5,
         "low": 5208.0,
         "close": 5208.0,
-        "volume": 458876
+        "volume": 433806
       }
     ],
     "radar": {
@@ -69057,7 +69050,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 102.7
+      "alpha_rank": 102.3
     }
   },
   {
@@ -69072,18 +69065,18 @@
     "chg_5m_pct": 0.27,
     "day_high": 147.17,
     "day_low": 144.1,
-    "volume": 14477226,
-    "avg_vol_20d": 11160856,
-    "vol_ratio": 1.3,
+    "volume": 12705373,
+    "avg_vol_20d": 11072263,
+    "vol_ratio": 1.15,
     "vol_status": "NORMAL",
     "high_52w": 147.17,
     "low_52w": 137.64,
     "dist_52w_high": -0.41,
     "dist_52w_low": 6.49,
-    "tech_score": 87.0,
-    "action": "STRONG BUY",
-    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
-    "setup_type": "Stage 2 Confluence Breakout",
+    "tech_score": 79.0,
+    "action": "BUY ON DIPS",
+    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
+    "setup_type": "Swing Pullback",
     "primary_pattern": "Ascending Consolidation Breakout",
     "master_score": 63.6,
     "master_category": "⚖️ Resilient Watchlist Compounder",
@@ -69110,7 +69103,7 @@
       "target_2": 158.07,
       "target_3": 164.97,
       "rr_ratio": 2.5,
-      "win_rate_score": 98.0,
+      "win_rate_score": 88.0,
       "risk_per_share": 4.599999999999994
     },
     "moving_averages": {
@@ -69174,7 +69167,7 @@
       }
     },
     "confluence": {
-      "score": 98.0,
+      "score": 88.0,
       "badge": "High Institutional Confluence"
     },
     "candles": [
@@ -69296,22 +69289,21 @@
         "high": 147.17,
         "low": 144.1,
         "close": 146.57,
-        "volume": 14477226
+        "volume": 12705373
       }
     ],
     "radar": {
       "is_candidate": true,
-      "is_perfect": true,
+      "is_perfect": false,
       "is_swing": true,
       "is_intraday": false,
-      "win_rate_score": 98.0,
+      "win_rate_score": 88.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.3x)",
-        "⛰️ Near 52W High (-0.41%)"
+        "⛰️ Near 52W High (-0.41%)",
+        "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 119.0
+      "alpha_rank": 112.0
     }
   },
   {
@@ -69578,15 +69570,15 @@
     "chg_5m_pct": 0.06,
     "day_high": 466.25,
     "day_low": 457.5,
-    "volume": 1143948,
-    "avg_vol_20d": 2395823,
-    "vol_ratio": 0.48,
+    "volume": 1088853,
+    "avg_vol_20d": 2393068,
+    "vol_ratio": 0.46,
     "vol_status": "NORMAL",
     "high_52w": 481.0,
     "low_52w": 450.5,
     "dist_52w_high": -4.02,
     "dist_52w_low": 2.48,
-    "tech_score": 73.0,
+    "tech_score": 72.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -69802,7 +69794,7 @@
         "high": 466.25,
         "low": 457.5,
         "close": 461.65,
-        "volume": 1143948
+        "volume": 1088853
       }
     ],
     "radar": {
@@ -69816,7 +69808,7 @@
         "⛰️ Near 52W High (-4.02%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 103.8
+      "alpha_rank": 103.4
     }
   },
   {
@@ -69831,15 +69823,15 @@
     "chg_5m_pct": -0.39,
     "day_high": 1360.9,
     "day_low": 1304.5,
-    "volume": 1252641,
-    "avg_vol_20d": 1458321,
-    "vol_ratio": 0.86,
+    "volume": 1182003,
+    "avg_vol_20d": 1454789,
+    "vol_ratio": 0.81,
     "vol_status": "NORMAL",
     "high_52w": 1511.0,
     "low_52w": 1304.5,
     "dist_52w_high": -13.67,
     "dist_52w_low": 0.0,
-    "tech_score": 76.0,
+    "tech_score": 75.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -70055,7 +70047,7 @@
         "high": 1360.9,
         "low": 1304.5,
         "close": 1304.5,
-        "volume": 1252641
+        "volume": 1182003
       }
     ],
     "radar": {
@@ -70069,7 +70061,7 @@
         "📈 RSI Sweet Spot (60.9)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 108.0
+      "alpha_rank": 107.3
     }
   },
   {
@@ -70084,15 +70076,15 @@
     "chg_5m_pct": -0.14,
     "day_high": 492.35,
     "day_low": 469.95,
-    "volume": 4546059,
-    "avg_vol_20d": 2419627,
-    "vol_ratio": 1.88,
+    "volume": 4322722,
+    "avg_vol_20d": 2408460,
+    "vol_ratio": 1.79,
     "vol_status": "HIGH SURGE",
     "high_52w": 509.1,
     "low_52w": 460.0,
     "dist_52w_high": -6.15,
     "dist_52w_low": 3.87,
-    "tech_score": 90.0,
+    "tech_score": 89.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -70308,7 +70300,7 @@
         "high": 492.35,
         "low": 469.95,
         "close": 477.8,
-        "volume": 4546059
+        "volume": 4322722
       }
     ],
     "radar": {
@@ -70320,10 +70312,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.88x)",
+        "🔥 Vol Surge (1.79x)",
         "⛰️ Near 52W High (-6.15%)"
       ],
-      "alpha_rank": 123.8
+      "alpha_rank": 122.7
     }
   },
   {
@@ -70591,15 +70583,15 @@
     "chg_5m_pct": -0.24,
     "day_high": 284.3,
     "day_low": 271.35,
-    "volume": 3910059,
-    "avg_vol_20d": 2435129,
-    "vol_ratio": 1.61,
-    "vol_status": "HIGH SURGE",
+    "volume": 3207342,
+    "avg_vol_20d": 2399993,
+    "vol_ratio": 1.34,
+    "vol_status": "NORMAL",
     "high_52w": 305.0,
     "low_52w": 271.35,
     "dist_52w_high": -9.84,
     "dist_52w_low": 1.35,
-    "tech_score": 82.0,
+    "tech_score": 79.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -70815,7 +70807,7 @@
         "high": 284.3,
         "low": 271.35,
         "close": 275.0,
-        "volume": 3910059
+        "volume": 3207342
       }
     ],
     "radar": {
@@ -70826,10 +70818,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (1.61x)",
+        "🔥 Vol Surge (1.34x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 116.3
+      "alpha_rank": 112.9
     }
   },
   {
@@ -71098,15 +71090,15 @@
     "chg_5m_pct": -0.01,
     "day_high": 1104.0,
     "day_low": 1082.5,
-    "volume": 5407612,
-    "avg_vol_20d": 9425245,
-    "vol_ratio": 0.57,
+    "volume": 4599992,
+    "avg_vol_20d": 9384864,
+    "vol_ratio": 0.49,
     "vol_status": "NORMAL",
     "high_52w": 1261.5,
     "low_52w": 1077.1,
     "dist_52w_high": -13.75,
     "dist_52w_low": 1.01,
-    "tech_score": 69.0,
+    "tech_score": 68.0,
     "action": "HOLD",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">HOLD</span>",
     "setup_type": "Swing Pullback",
@@ -71322,7 +71314,7 @@
         "high": 1104.0,
         "low": 1082.5,
         "close": 1088.0,
-        "volume": 5407612
+        "volume": 4599992
       }
     ],
     "radar": {
@@ -71335,7 +71327,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 101.0
+      "alpha_rank": 99.9
     }
   },
   {
@@ -71350,17 +71342,17 @@
     "chg_5m_pct": -0.38,
     "day_high": 136.9,
     "day_low": 130.72,
-    "volume": 39829276,
-    "avg_vol_20d": 20935960,
-    "vol_ratio": 1.9,
+    "volume": 36864616,
+    "avg_vol_20d": 20787727,
+    "vol_ratio": 1.77,
     "vol_status": "HIGH SURGE",
     "high_52w": 154.4,
     "low_52w": 130.72,
     "dist_52w_high": -15.22,
     "dist_52w_low": 0.14,
-    "tech_score": 85.0,
-    "action": "STRONG BUY",
-    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
+    "tech_score": 84.0,
+    "action": "BUY ON DIPS",
+    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
     "primary_pattern": "Ascending Consolidation Breakout",
     "master_score": 62.8,
@@ -71574,7 +71566,7 @@
         "high": 136.9,
         "low": 130.72,
         "close": 130.9,
-        "volume": 39829276
+        "volume": 36864616
       }
     ],
     "radar": {
@@ -71585,10 +71577,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (1.9x)",
+        "🔥 Vol Surge (1.77x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 120.0
+      "alpha_rank": 118.5
     }
   },
   {
@@ -71857,9 +71849,9 @@
     "chg_5m_pct": -0.8,
     "day_high": 4329.3,
     "day_low": 4100.0,
-    "volume": 2445548,
-    "avg_vol_20d": 511454,
-    "vol_ratio": 4.78,
+    "volume": 1741038,
+    "avg_vol_20d": 476228,
+    "vol_ratio": 3.66,
     "vol_status": "HIGH SURGE",
     "high_52w": 4430.5,
     "low_52w": 4100.0,
@@ -72081,7 +72073,7 @@
         "high": 4329.3,
         "low": 4100.0,
         "close": 4100.0,
-        "volume": 2445548
+        "volume": 1741038
       }
     ],
     "radar": {
@@ -72093,10 +72085,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (4.78x)",
+        "🔥 Vol Surge (3.66x)",
         "⛰️ Near 52W High (-7.46%)"
       ],
-      "alpha_rank": 155.1
+      "alpha_rank": 143.9
     }
   },
   {
@@ -72363,9 +72355,9 @@
     "chg_5m_pct": 0.18,
     "day_high": 5444.5,
     "day_low": 5323.5,
-    "volume": 1006073,
-    "avg_vol_20d": 900213,
-    "vol_ratio": 1.12,
+    "volume": 983621,
+    "avg_vol_20d": 899090,
+    "vol_ratio": 1.09,
     "vol_status": "NORMAL",
     "high_52w": 5822.0,
     "low_52w": 5257.0,
@@ -72587,7 +72579,7 @@
         "high": 5444.5,
         "low": 5323.5,
         "close": 5363.0,
-        "volume": 1006073
+        "volume": 983621
       }
     ],
     "radar": {
@@ -72601,7 +72593,7 @@
         "⛰️ Near 52W High (-7.88%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 109.2
+      "alpha_rank": 109.0
     }
   },
   {
@@ -72869,15 +72861,15 @@
     "chg_5m_pct": 0.06,
     "day_high": 1764.4,
     "day_low": 1710.9,
-    "volume": 995306,
-    "avg_vol_20d": 765480,
-    "vol_ratio": 1.3,
+    "volume": 829191,
+    "avg_vol_20d": 757175,
+    "vol_ratio": 1.1,
     "vol_status": "NORMAL",
     "high_52w": 1915.5,
     "low_52w": 1710.9,
     "dist_52w_high": -9.58,
     "dist_52w_low": 1.23,
-    "tech_score": 79.0,
+    "tech_score": 71.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -72907,7 +72899,7 @@
       "target_2": 1932.62,
       "target_3": 2053.0,
       "rr_ratio": 2.5,
-      "win_rate_score": 85.0,
+      "win_rate_score": 75.0,
       "risk_per_share": 80.25
     },
     "moving_averages": {
@@ -72962,7 +72954,7 @@
       "1D": {
         "trend": "Uptrend",
         "rsi": 43.3,
-        "verdict": "Strong Buy"
+        "verdict": "Buy"
       },
       "1W": {
         "trend": "Stage 2 Expansion",
@@ -72971,7 +72963,7 @@
       }
     },
     "confluence": {
-      "score": 85.0,
+      "score": 75.0,
       "badge": "High Institutional Confluence"
     },
     "candles": [
@@ -73093,7 +73085,7 @@
         "high": 1764.4,
         "low": 1710.9,
         "close": 1732.0,
-        "volume": 995306
+        "volume": 829191
       }
     ],
     "radar": {
@@ -73101,13 +73093,12 @@
       "is_perfect": false,
       "is_swing": true,
       "is_intraday": false,
-      "win_rate_score": 85.0,
+      "win_rate_score": 75.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (1.3x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 112.5
+      "alpha_rank": 105.0
     }
   },
   {
@@ -74132,15 +74123,15 @@
     "chg_5m_pct": -0.27,
     "day_high": 159.98,
     "day_low": 152.22,
-    "volume": 49073518,
-    "avg_vol_20d": 23130029,
-    "vol_ratio": 2.12,
+    "volume": 37499586,
+    "avg_vol_20d": 22551333,
+    "vol_ratio": 1.66,
     "vol_status": "HIGH SURGE",
     "high_52w": 166.5,
     "low_52w": 152.22,
     "dist_52w_high": -6.86,
     "dist_52w_low": 1.87,
-    "tech_score": 92.0,
+    "tech_score": 87.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -74356,7 +74347,7 @@
         "high": 159.98,
         "low": 152.22,
         "close": 155.07,
-        "volume": 49073518
+        "volume": 37499586
       }
     ],
     "radar": {
@@ -74368,10 +74359,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.12x)",
+        "🔥 Vol Surge (1.66x)",
         "⛰️ Near 52W High (-6.86%)"
       ],
-      "alpha_rank": 126.8
+      "alpha_rank": 120.9
     }
   },
   {
@@ -75901,9 +75892,9 @@
     "chg_5m_pct": -0.66,
     "day_high": 543.85,
     "day_low": 521.15,
-    "volume": 1224501,
-    "avg_vol_20d": 1128858,
-    "vol_ratio": 1.08,
+    "volume": 1201060,
+    "avg_vol_20d": 1127686,
+    "vol_ratio": 1.07,
     "vol_status": "NORMAL",
     "high_52w": 593.65,
     "low_52w": 521.15,
@@ -76125,7 +76116,7 @@
         "high": 543.85,
         "low": 521.15,
         "close": 521.15,
-        "volume": 1224501
+        "volume": 1201060
       }
     ],
     "radar": {
@@ -76138,7 +76129,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 107.3
+      "alpha_rank": 107.2
     }
   },
   {
@@ -76153,15 +76144,15 @@
     "chg_5m_pct": -0.71,
     "day_high": 32.24,
     "day_low": 30.14,
-    "volume": 60697728,
-    "avg_vol_20d": 57505610,
-    "vol_ratio": 1.06,
+    "volume": 58827358,
+    "avg_vol_20d": 57412092,
+    "vol_ratio": 1.02,
     "vol_status": "NORMAL",
     "high_52w": 36.93,
     "low_52w": 30.14,
     "dist_52w_high": -17.47,
     "dist_52w_low": 1.13,
-    "tech_score": 71.0,
+    "tech_score": 70.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -76377,7 +76368,7 @@
         "high": 32.24,
         "low": 30.14,
         "close": 30.48,
-        "volume": 60697728
+        "volume": 58827358
       }
     ],
     "radar": {
@@ -76390,7 +76381,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 104.6
+      "alpha_rank": 104.0
     }
   },
   {
@@ -76658,9 +76649,9 @@
     "chg_5m_pct": -0.21,
     "day_high": 1105.6,
     "day_low": 1063.0,
-    "volume": 619883,
-    "avg_vol_20d": 652515,
-    "vol_ratio": 0.95,
+    "volume": 594388,
+    "avg_vol_20d": 651240,
+    "vol_ratio": 0.91,
     "vol_status": "NORMAL",
     "high_52w": 1157.0,
     "low_52w": 1063.0,
@@ -76882,7 +76873,7 @@
         "high": 1105.6,
         "low": 1063.0,
         "close": 1075.6,
-        "volume": 619883
+        "volume": 594388
       }
     ],
     "radar": {
@@ -76896,7 +76887,7 @@
         "⛰️ Near 52W High (-7.04%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 107.0
+      "alpha_rank": 106.6
     }
   },
   {
@@ -77671,9 +77662,9 @@
     "chg_5m_pct": 0.16,
     "day_high": 1775.9,
     "day_low": 1739.3,
-    "volume": 468835,
-    "avg_vol_20d": 680850,
-    "vol_ratio": 0.69,
+    "volume": 457420,
+    "avg_vol_20d": 680279,
+    "vol_ratio": 0.67,
     "vol_status": "NORMAL",
     "high_52w": 2003.6,
     "low_52w": 1732.0,
@@ -77895,7 +77886,7 @@
         "high": 1775.9,
         "low": 1739.3,
         "close": 1761.7,
-        "volume": 468835
+        "volume": 457420
       }
     ],
     "radar": {
@@ -77908,7 +77899,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 99.9
+      "alpha_rank": 99.7
     }
   },
   {
@@ -78430,15 +78421,15 @@
     "chg_5m_pct": 0.14,
     "day_high": 298.9,
     "day_low": 291.85,
-    "volume": 4389219,
-    "avg_vol_20d": 5138431,
-    "vol_ratio": 0.85,
+    "volume": 3906500,
+    "avg_vol_20d": 5114296,
+    "vol_ratio": 0.76,
     "vol_status": "NORMAL",
     "high_52w": 312.5,
     "low_52w": 288.05,
     "dist_52w_high": -5.28,
     "dist_52w_low": 2.76,
-    "tech_score": 73.0,
+    "tech_score": 72.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -78654,7 +78645,7 @@
         "high": 298.9,
         "low": 291.85,
         "close": 296.0,
-        "volume": 4389219
+        "volume": 3906500
       }
     ],
     "radar": {
@@ -78668,7 +78659,7 @@
         "⛰️ Near 52W High (-5.28%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 105.8
+      "alpha_rank": 104.6
     }
   },
   {
@@ -78936,9 +78927,9 @@
     "chg_5m_pct": -0.81,
     "day_high": 10.64,
     "day_low": 9.73,
-    "volume": 1097420043,
-    "avg_vol_20d": 340726053,
-    "vol_ratio": 3.22,
+    "volume": 1003573999,
+    "avg_vol_20d": 336033751,
+    "vol_ratio": 2.99,
     "vol_status": "HIGH SURGE",
     "high_52w": 12.26,
     "low_52w": 9.73,
@@ -79160,7 +79151,7 @@
         "high": 10.64,
         "low": 9.73,
         "close": 9.97,
-        "volume": 1097420043
+        "volume": 1003573999
       }
     ],
     "radar": {
@@ -79172,10 +79163,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (3.22x)",
+        "🔥 Vol Surge (2.99x)",
         "📈 RSI Sweet Spot (64.1)"
       ],
-      "alpha_rank": 141.4
+      "alpha_rank": 139.1
     }
   },
   {
@@ -79190,15 +79181,15 @@
     "chg_5m_pct": -0.32,
     "day_high": 2166.6,
     "day_low": 2103.6,
-    "volume": 1343140,
-    "avg_vol_20d": 1579802,
-    "vol_ratio": 0.85,
+    "volume": 1194564,
+    "avg_vol_20d": 1572374,
+    "vol_ratio": 0.76,
     "vol_status": "NORMAL",
     "high_52w": 2272.0,
     "low_52w": 2103.6,
     "dist_52w_high": -7.41,
     "dist_52w_low": 0.0,
-    "tech_score": 73.0,
+    "tech_score": 72.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -79414,7 +79405,7 @@
         "high": 2166.6,
         "low": 2103.6,
         "close": 2103.6,
-        "volume": 1343140
+        "volume": 1194564
       }
     ],
     "radar": {
@@ -79428,7 +79419,7 @@
         "⛰️ Near 52W High (-7.41%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 105.8
+      "alpha_rank": 104.6
     }
   },
   {
@@ -79443,15 +79434,15 @@
     "chg_5m_pct": 0.49,
     "day_high": 3520.0,
     "day_low": 3396.0,
-    "volume": 647567,
-    "avg_vol_20d": 336529,
-    "vol_ratio": 1.92,
+    "volume": 625336,
+    "avg_vol_20d": 335417,
+    "vol_ratio": 1.86,
     "vol_status": "HIGH SURGE",
     "high_52w": 3649.9,
     "low_52w": 3393.0,
     "dist_52w_high": -3.56,
     "dist_52w_low": 3.74,
-    "tech_score": 90.0,
+    "tech_score": 89.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -79667,7 +79658,7 @@
         "high": 3520.0,
         "low": 3396.0,
         "close": 3520.0,
-        "volume": 647567
+        "volume": 625336
       }
     ],
     "radar": {
@@ -79679,10 +79670,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.92x)",
+        "🔥 Vol Surge (1.86x)",
         "⛰️ Near 52W High (-3.56%)"
       ],
-      "alpha_rank": 124.2
+      "alpha_rank": 123.4
     }
   },
   {
@@ -79697,9 +79688,9 @@
     "chg_5m_pct": 0.09,
     "day_high": 851.0,
     "day_low": 830.4,
-    "volume": 783686,
-    "avg_vol_20d": 1245370,
-    "vol_ratio": 0.63,
+    "volume": 753527,
+    "avg_vol_20d": 1243862,
+    "vol_ratio": 0.61,
     "vol_status": "NORMAL",
     "high_52w": 949.5,
     "low_52w": 830.4,
@@ -79921,7 +79912,7 @@
         "high": 851.0,
         "low": 830.4,
         "close": 840.0,
-        "volume": 783686
+        "volume": 753527
       }
     ],
     "radar": {
@@ -79934,7 +79925,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 99.0
+      "alpha_rank": 98.8
     }
   },
   {
@@ -81468,15 +81459,15 @@
     "chg_5m_pct": -0.14,
     "day_high": 3763.6,
     "day_low": 3648.9,
-    "volume": 487312,
-    "avg_vol_20d": 839196,
-    "vol_ratio": 0.58,
+    "volume": 423129,
+    "avg_vol_20d": 835987,
+    "vol_ratio": 0.51,
     "vol_status": "NORMAL",
     "high_52w": 4182.2,
     "low_52w": 3604.9,
     "dist_52w_high": -12.75,
     "dist_52w_low": 1.22,
-    "tech_score": 69.0,
+    "tech_score": 68.0,
     "action": "HOLD",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">HOLD</span>",
     "setup_type": "Swing Pullback",
@@ -81692,7 +81683,7 @@
         "high": 3763.6,
         "low": 3648.9,
         "close": 3648.9,
-        "volume": 487312
+        "volume": 423129
       }
     ],
     "radar": {
@@ -81705,7 +81696,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 101.0
+      "alpha_rank": 100.1
     }
   },
   {
@@ -81973,15 +81964,15 @@
     "chg_5m_pct": -0.23,
     "day_high": 22800.0,
     "day_low": 21975.0,
-    "volume": 25739,
-    "avg_vol_20d": 21833,
-    "vol_ratio": 1.18,
+    "volume": 24821,
+    "avg_vol_20d": 21787,
+    "vol_ratio": 1.14,
     "vol_status": "NORMAL",
     "high_52w": 26200.0,
     "low_52w": 21700.0,
     "dist_52w_high": -16.03,
     "dist_52w_low": 1.38,
-    "tech_score": 75.0,
+    "tech_score": 74.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -82197,7 +82188,7 @@
         "high": 22800.0,
         "low": 21975.0,
         "close": 22000.0,
-        "volume": 25739
+        "volume": 24821
       }
     ],
     "radar": {
@@ -82210,7 +82201,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 108.5
+      "alpha_rank": 107.9
     }
   },
   {
@@ -83740,17 +83731,17 @@
     "chg_5m_pct": -0.02,
     "day_high": 1319.8,
     "day_low": 1293.5,
-    "volume": 1278029,
-    "avg_vol_20d": 1198193,
-    "vol_ratio": 1.07,
+    "volume": 1225571,
+    "avg_vol_20d": 1195570,
+    "vol_ratio": 1.03,
     "vol_status": "NORMAL",
     "high_52w": 1357.1,
     "low_52w": 1155.0,
     "dist_52w_high": -3.73,
     "dist_52w_low": 13.12,
-    "tech_score": 85.0,
-    "action": "STRONG BUY",
-    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
+    "tech_score": 84.0,
+    "action": "BUY ON DIPS",
+    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
     "primary_pattern": "Ascending Consolidation Breakout",
     "master_score": 58.1,
@@ -83964,7 +83955,7 @@
         "high": 1319.8,
         "low": 1293.5,
         "close": 1306.5,
-        "volume": 1278029
+        "volume": 1225571
       }
     ],
     "radar": {
@@ -83978,7 +83969,7 @@
         "⛰️ Near 52W High (-3.73%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 116.4
+      "alpha_rank": 115.8
     }
   },
   {
@@ -83993,15 +83984,15 @@
     "chg_5m_pct": 0.4,
     "day_high": 152.74,
     "day_low": 145.13,
-    "volume": 29315725,
-    "avg_vol_20d": 10295681,
-    "vol_ratio": 2.85,
+    "volume": 28265383,
+    "avg_vol_20d": 10243163,
+    "vol_ratio": 2.76,
     "vol_status": "HIGH SURGE",
     "high_52w": 170.25,
     "low_52w": 143.16,
     "dist_52w_high": -12.48,
     "dist_52w_low": 4.08,
-    "tech_score": 98.0,
+    "tech_score": 97.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -84217,7 +84208,7 @@
         "high": 152.74,
         "low": 145.13,
         "close": 149.0,
-        "volume": 29315725
+        "volume": 28265383
       }
     ],
     "radar": {
@@ -84229,10 +84220,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.85x)",
+        "🔥 Vol Surge (2.76x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 134.5
+      "alpha_rank": 133.3
     }
   },
   {
@@ -84247,9 +84238,9 @@
     "chg_5m_pct": -0.48,
     "day_high": 1151.3,
     "day_low": 1109.8,
-    "volume": 434621,
-    "avg_vol_20d": 866889,
-    "vol_ratio": 0.5,
+    "volume": 386862,
+    "avg_vol_20d": 864501,
+    "vol_ratio": 0.45,
     "vol_status": "NORMAL",
     "high_52w": 1259.0,
     "low_52w": 1109.8,
@@ -84471,7 +84462,7 @@
         "high": 1151.3,
         "low": 1109.8,
         "close": 1109.8,
-        "volume": 434621
+        "volume": 386862
       }
     ],
     "radar": {
@@ -84484,7 +84475,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 100.0
+      "alpha_rank": 99.5
     }
   },
   {
@@ -84499,15 +84490,15 @@
     "chg_5m_pct": -0.21,
     "day_high": 1038.8,
     "day_low": 1011.9,
-    "volume": 309029,
-    "avg_vol_20d": 466055,
-    "vol_ratio": 0.66,
+    "volume": 290175,
+    "avg_vol_20d": 465112,
+    "vol_ratio": 0.62,
     "vol_status": "NORMAL",
     "high_52w": 1158.0,
     "low_52w": 1010.4,
     "dist_52w_high": -12.35,
     "dist_52w_low": 0.46,
-    "tech_score": 67.0,
+    "tech_score": 66.0,
     "action": "HOLD",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">HOLD</span>",
     "setup_type": "Swing Pullback",
@@ -84723,7 +84714,7 @@
         "high": 1038.8,
         "low": 1011.9,
         "close": 1015.0,
-        "volume": 309029
+        "volume": 290175
       }
     ],
     "radar": {
@@ -84736,7 +84727,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 99.6
+      "alpha_rank": 99.0
     }
   },
   {
@@ -85003,15 +84994,15 @@
     "chg_5m_pct": 0.0,
     "day_high": 1529.4,
     "day_low": 1498.8,
-    "volume": 2027451,
-    "avg_vol_20d": 1971289,
-    "vol_ratio": 1.03,
+    "volume": 1832246,
+    "avg_vol_20d": 1961529,
+    "vol_ratio": 0.93,
     "vol_status": "NORMAL",
     "high_52w": 1594.9,
     "low_52w": 1429.5,
     "dist_52w_high": -5.1,
     "dist_52w_low": 5.88,
-    "tech_score": 75.0,
+    "tech_score": 74.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -85227,7 +85218,7 @@
         "high": 1529.4,
         "low": 1498.8,
         "close": 1513.5,
-        "volume": 2027451
+        "volume": 1832246
       }
     ],
     "radar": {
@@ -85241,7 +85232,7 @@
         "⛰️ Near 52W High (-5.1%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 108.1
+      "alpha_rank": 106.8
     }
   },
   {
@@ -85508,15 +85499,15 @@
     "chg_5m_pct": 0.57,
     "day_high": 448.4,
     "day_low": 423.7,
-    "volume": 10027949,
-    "avg_vol_20d": 5389111,
-    "vol_ratio": 1.86,
+    "volume": 9062160,
+    "avg_vol_20d": 5340821,
+    "vol_ratio": 1.7,
     "vol_status": "HIGH SURGE",
     "high_52w": 448.4,
     "low_52w": 358.4,
     "dist_52w_high": 0.0,
     "dist_52w_low": 25.11,
-    "tech_score": 89.0,
+    "tech_score": 88.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -85732,7 +85723,7 @@
         "high": 448.4,
         "low": 423.7,
         "close": 448.4,
-        "volume": 10027949
+        "volume": 9062160
       }
     ],
     "radar": {
@@ -85744,10 +85735,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.86x)",
+        "🔥 Vol Surge (1.7x)",
         "⛰️ Near 52W High (0.0%)"
       ],
-      "alpha_rank": 123.4
+      "alpha_rank": 121.5
     }
   },
   {
@@ -86772,15 +86763,15 @@
     "chg_5m_pct": 0.51,
     "day_high": 2358.0,
     "day_low": 2234.0,
-    "volume": 3192032,
-    "avg_vol_20d": 1121841,
-    "vol_ratio": 2.85,
+    "volume": 3032281,
+    "avg_vol_20d": 1113853,
+    "vol_ratio": 2.72,
     "vol_status": "HIGH SURGE",
     "high_52w": 2596.0,
     "low_52w": 2206.9,
     "dist_52w_high": -10.9,
     "dist_52w_low": 4.81,
-    "tech_score": 94.0,
+    "tech_score": 93.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Swing Pullback",
@@ -86996,7 +86987,7 @@
         "high": 2358.0,
         "low": 2234.0,
         "close": 2313.1,
-        "volume": 3192032
+        "volume": 3032281
       }
     ],
     "radar": {
@@ -87007,10 +86998,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (2.85x)",
+        "🔥 Vol Surge (2.72x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 131.8
+      "alpha_rank": 130.2
     }
   },
   {
@@ -87025,15 +87016,15 @@
     "chg_5m_pct": 0.04,
     "day_high": 1088.8,
     "day_low": 1037.2,
-    "volume": 762929,
-    "avg_vol_20d": 1124647,
-    "vol_ratio": 0.68,
+    "volume": 695135,
+    "avg_vol_20d": 1121257,
+    "vol_ratio": 0.62,
     "vol_status": "NORMAL",
     "high_52w": 1184.0,
     "low_52w": 1037.2,
     "dist_52w_high": -9.06,
     "dist_52w_low": 3.81,
-    "tech_score": 67.0,
+    "tech_score": 66.0,
     "action": "HOLD",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">HOLD</span>",
     "setup_type": "Swing Pullback",
@@ -87249,7 +87240,7 @@
         "high": 1088.8,
         "low": 1037.2,
         "close": 1076.7,
-        "volume": 762929
+        "volume": 695135
       }
     ],
     "radar": {
@@ -87262,7 +87253,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 99.8
+      "alpha_rank": 99.0
     }
   },
   {
@@ -87277,15 +87268,15 @@
     "chg_5m_pct": -0.25,
     "day_high": 301.6,
     "day_low": 293.1,
-    "volume": 12886208,
-    "avg_vol_20d": 13706693,
-    "vol_ratio": 0.94,
+    "volume": 10659313,
+    "avg_vol_20d": 13595349,
+    "vol_ratio": 0.78,
     "vol_status": "NORMAL",
     "high_52w": 310.9,
     "low_52w": 292.2,
     "dist_52w_high": -5.73,
     "dist_52w_low": 0.31,
-    "tech_score": 74.0,
+    "tech_score": 73.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -87501,7 +87492,7 @@
         "high": 301.6,
         "low": 293.1,
         "close": 293.1,
-        "volume": 12886208
+        "volume": 10659313
       }
     ],
     "radar": {
@@ -87515,7 +87506,7 @@
         "⛰️ Near 52W High (-5.73%)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 106.9
+      "alpha_rank": 105.1
     }
   },
   {
@@ -89808,9 +89799,9 @@
     "chg_5m_pct": -0.29,
     "day_high": 340.25,
     "day_low": 316.25,
-    "volume": 8983330,
-    "avg_vol_20d": 3898004,
-    "vol_ratio": 2.3,
+    "volume": 8831173,
+    "avg_vol_20d": 3890396,
+    "vol_ratio": 2.27,
     "vol_status": "HIGH SURGE",
     "high_52w": 393.65,
     "low_52w": 315.5,
@@ -90032,7 +90023,7 @@
         "high": 340.25,
         "low": 316.25,
         "close": 320.7,
-        "volume": 8983330
+        "volume": 8831173
       }
     ],
     "radar": {
@@ -90043,10 +90034,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (2.3x)",
+        "🔥 Vol Surge (2.27x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 125.0
+      "alpha_rank": 124.7
     }
   },
   {
@@ -93343,15 +93334,15 @@
     "chg_5m_pct": 0.13,
     "day_high": 250.6,
     "day_low": 240.95,
-    "volume": 11943878,
-    "avg_vol_20d": 9209263,
-    "vol_ratio": 1.3,
+    "volume": 10155966,
+    "avg_vol_20d": 9119867,
+    "vol_ratio": 1.11,
     "vol_status": "NORMAL",
     "high_52w": 273.8,
     "low_52w": 240.95,
     "dist_52w_high": -8.89,
     "dist_52w_low": 3.53,
-    "tech_score": 79.0,
+    "tech_score": 71.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -93381,7 +93372,7 @@
       "target_2": 285.65,
       "target_3": 307.37,
       "rr_ratio": 2.5,
-      "win_rate_score": 85.0,
+      "win_rate_score": 75.0,
       "risk_per_share": 14.47999999999999
     },
     "moving_averages": {
@@ -93436,7 +93427,7 @@
       "1D": {
         "trend": "Uptrend",
         "rsi": 33.7,
-        "verdict": "Strong Buy"
+        "verdict": "Buy"
       },
       "1W": {
         "trend": "Stage 2 Expansion",
@@ -93445,7 +93436,7 @@
       }
     },
     "confluence": {
-      "score": 85.0,
+      "score": 75.0,
       "badge": "High Institutional Confluence"
     },
     "candles": [
@@ -93567,7 +93558,7 @@
         "high": 250.6,
         "low": 240.95,
         "close": 249.45,
-        "volume": 11943878
+        "volume": 10155966
       }
     ],
     "radar": {
@@ -93575,13 +93566,12 @@
       "is_perfect": false,
       "is_swing": true,
       "is_intraday": false,
-      "win_rate_score": 85.0,
+      "win_rate_score": 75.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (1.3x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 112.5
+      "alpha_rank": 105.1
     }
   },
   {
@@ -94354,9 +94344,9 @@
     "chg_5m_pct": -0.92,
     "day_high": 51.52,
     "day_low": 45.61,
-    "volume": 48321141,
-    "avg_vol_20d": 26695702,
-    "vol_ratio": 1.81,
+    "volume": 48103156,
+    "avg_vol_20d": 26684803,
+    "vol_ratio": 1.8,
     "vol_status": "HIGH SURGE",
     "high_52w": 56.24,
     "low_52w": 45.61,
@@ -94578,7 +94568,7 @@
         "high": 51.52,
         "low": 45.61,
         "close": 46.46,
-        "volume": 48321141
+        "volume": 48103156
       }
     ],
     "radar": {
@@ -94589,7 +94579,7 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (1.81x)",
+        "🔥 Vol Surge (1.8x)",
         "🎯 High R:R (1:2.5)"
       ],
       "alpha_rank": 118.8
@@ -95242,15 +95232,15 @@
     "chg_5m_pct": -0.59,
     "day_high": 1858.4,
     "day_low": 1770.0,
-    "volume": 5023250,
-    "avg_vol_20d": 1741005,
-    "vol_ratio": 2.89,
+    "volume": 3939514,
+    "avg_vol_20d": 1686818,
+    "vol_ratio": 2.34,
     "vol_status": "HIGH SURGE",
     "high_52w": 2049.0,
     "low_52w": 1770.0,
     "dist_52w_high": -13.62,
     "dist_52w_low": 0.0,
-    "tech_score": 98.0,
+    "tech_score": 92.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -95466,7 +95456,7 @@
         "high": 1858.4,
         "low": 1770.0,
         "close": 1770.0,
-        "volume": 5023250
+        "volume": 3939514
       }
     ],
     "radar": {
@@ -95478,10 +95468,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.89x)",
+        "🔥 Vol Surge (2.34x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 134.9
+      "alpha_rank": 127.9
     }
   },
   {
@@ -96254,15 +96244,15 @@
     "chg_5m_pct": -0.08,
     "day_high": 364.45,
     "day_low": 351.6,
-    "volume": 8713754,
-    "avg_vol_20d": 3092179,
-    "vol_ratio": 2.82,
+    "volume": 8275377,
+    "avg_vol_20d": 3070260,
+    "vol_ratio": 2.7,
     "vol_status": "HIGH SURGE",
     "high_52w": 387.8,
     "low_52w": 351.6,
     "dist_52w_high": -7.88,
     "dist_52w_low": 1.61,
-    "tech_score": 99.0,
+    "tech_score": 98.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -96478,7 +96468,7 @@
         "high": 364.45,
         "low": 351.6,
         "close": 357.25,
-        "volume": 8713754
+        "volume": 8275377
       }
     ],
     "radar": {
@@ -96490,10 +96480,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.82x)",
+        "🔥 Vol Surge (2.7x)",
         "⛰️ Near 52W High (-7.88%)"
       ],
-      "alpha_rank": 135.5
+      "alpha_rank": 134.1
     }
   },
   {
@@ -97517,15 +97507,15 @@
     "chg_5m_pct": 0.39,
     "day_high": 273.7,
     "day_low": 264.55,
-    "volume": 19727877,
-    "avg_vol_20d": 8859183,
-    "vol_ratio": 2.23,
+    "volume": 13554376,
+    "avg_vol_20d": 8550508,
+    "vol_ratio": 1.59,
     "vol_status": "HIGH SURGE",
     "high_52w": 283.0,
     "low_52w": 261.1,
     "dist_52w_high": -3.29,
     "dist_52w_low": 4.83,
-    "tech_score": 93.0,
+    "tech_score": 87.0,
     "action": "STRONG BUY",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
     "setup_type": "Stage 2 Confluence Breakout",
@@ -97741,7 +97731,7 @@
         "high": 273.7,
         "low": 264.55,
         "close": 273.7,
-        "volume": 19727877
+        "volume": 13554376
       }
     ],
     "radar": {
@@ -97753,10 +97743,10 @@
       "rr_ratio": 2.5,
       "reasons": [
         "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (2.23x)",
+        "🔥 Vol Surge (1.59x)",
         "⛰️ Near 52W High (-3.29%)"
       ],
-      "alpha_rank": 128.1
+      "alpha_rank": 120.2
     }
   },
   {
@@ -100547,15 +100537,15 @@
     "chg_5m_pct": -0.38,
     "day_high": 1652.4,
     "day_low": 1590.3,
-    "volume": 216528,
-    "avg_vol_20d": 286711,
-    "vol_ratio": 0.76,
+    "volume": 206429,
+    "avg_vol_20d": 286206,
+    "vol_ratio": 0.72,
     "vol_status": "NORMAL",
     "high_52w": 1814.0,
     "low_52w": 1590.3,
     "dist_52w_high": -11.9,
     "dist_52w_low": 0.5,
-    "tech_score": 68.0,
+    "tech_score": 67.0,
     "action": "HOLD",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">HOLD</span>",
     "setup_type": "Swing Pullback",
@@ -100771,7 +100761,7 @@
         "high": 1652.4,
         "low": 1590.3,
         "close": 1598.2,
-        "volume": 216528
+        "volume": 206429
       }
     ],
     "radar": {
@@ -100784,7 +100774,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 100.8
+      "alpha_rank": 100.2
     }
   },
   {
@@ -100799,15 +100789,15 @@
     "chg_5m_pct": 0.39,
     "day_high": 187.94,
     "day_low": 182.53,
-    "volume": 9229782,
-    "avg_vol_20d": 8556743,
-    "vol_ratio": 1.08,
+    "volume": 6512978,
+    "avg_vol_20d": 8420903,
+    "vol_ratio": 0.77,
     "vol_status": "NORMAL",
     "high_52w": 205.17,
     "low_52w": 181.03,
     "dist_52w_high": -8.4,
     "dist_52w_low": 3.82,
-    "tech_score": 74.0,
+    "tech_score": 71.0,
     "action": "BUY ON DIPS",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
     "setup_type": "Swing Pullback",
@@ -101023,7 +101013,7 @@
         "high": 187.94,
         "low": 182.53,
         "close": 187.94,
-        "volume": 9229782
+        "volume": 6512978
       }
     ],
     "radar": {
@@ -101036,7 +101026,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 107.3
+      "alpha_rank": 103.5
     }
   },
   {
@@ -101051,9 +101041,9 @@
     "chg_5m_pct": -0.24,
     "day_high": 1285.9,
     "day_low": 1236.2,
-    "volume": 545082,
-    "avg_vol_20d": 1509085,
-    "vol_ratio": 0.36,
+    "volume": 525472,
+    "avg_vol_20d": 1508104,
+    "vol_ratio": 0.35,
     "vol_status": "NORMAL",
     "high_52w": 1695.0,
     "low_52w": 1236.2,
@@ -101275,7 +101265,7 @@
         "high": 1285.9,
         "low": 1236.2,
         "close": 1250.0,
-        "volume": 545082
+        "volume": 525472
       }
     ],
     "radar": {
@@ -101555,18 +101545,18 @@
     "chg_5m_pct": 0.13,
     "day_high": 1065.0,
     "day_low": 1023.4,
-    "volume": 1005136,
-    "avg_vol_20d": 759973,
-    "vol_ratio": 1.32,
+    "volume": 833149,
+    "avg_vol_20d": 751373,
+    "vol_ratio": 1.11,
     "vol_status": "NORMAL",
     "high_52w": 1179.5,
     "low_52w": 1023.4,
     "dist_52w_high": -10.11,
     "dist_52w_low": 3.61,
-    "tech_score": 86.0,
-    "action": "STRONG BUY",
-    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">STRONG BUY</span>",
-    "setup_type": "Stage 2 Confluence Breakout",
+    "tech_score": 78.0,
+    "action": "BUY ON DIPS",
+    "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">BUY ON DIPS</span>",
+    "setup_type": "Swing Pullback",
     "primary_pattern": "Ascending Consolidation Breakout",
     "master_score": 43.1,
     "master_category": "⚠️ Neutral / Headwinds Lagging",
@@ -101593,7 +101583,7 @@
       "target_2": 1216.3,
       "target_3": 1309.9,
       "rr_ratio": 2.5,
-      "win_rate_score": 97.0,
+      "win_rate_score": 87.0,
       "risk_per_share": 62.39999999999998
     },
     "moving_averages": {
@@ -101657,7 +101647,7 @@
       }
     },
     "confluence": {
-      "score": 97.0,
+      "score": 87.0,
       "badge": "High Institutional Confluence"
     },
     "candles": [
@@ -101779,22 +101769,21 @@
         "high": 1065.0,
         "low": 1023.4,
         "close": 1060.3,
-        "volume": 1005136
+        "volume": 833149
       }
     ],
     "radar": {
       "is_candidate": true,
-      "is_perfect": true,
+      "is_perfect": false,
       "is_swing": true,
-      "is_intraday": true,
-      "win_rate_score": 97.0,
+      "is_intraday": false,
+      "win_rate_score": 87.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🌟 High Confluence Synergy",
-        "🔥 Vol Surge (1.32x)",
-        "📈 RSI Sweet Spot (56.0)"
+        "📈 RSI Sweet Spot (56.0)",
+        "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 118.6
+      "alpha_rank": 111.1
     }
   },
   {
@@ -101809,9 +101798,9 @@
     "chg_5m_pct": -0.16,
     "day_high": 77.8,
     "day_low": 73.86,
-    "volume": 18392237,
-    "avg_vol_20d": 10446010,
-    "vol_ratio": 1.76,
+    "volume": 18291216,
+    "avg_vol_20d": 10440959,
+    "vol_ratio": 1.75,
     "vol_status": "HIGH SURGE",
     "high_52w": 83.35,
     "low_52w": 73.86,
@@ -102033,7 +102022,7 @@
         "high": 77.8,
         "low": 73.86,
         "close": 74.6,
-        "volume": 18392237
+        "volume": 18291216
       }
     ],
     "radar": {
@@ -102044,10 +102033,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (1.76x)",
+        "🔥 Vol Surge (1.75x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 118.3
+      "alpha_rank": 118.2
     }
   },
   {
@@ -102314,9 +102303,9 @@
     "chg_5m_pct": -0.59,
     "day_high": 183.7,
     "day_low": 171.86,
-    "volume": 8612174,
-    "avg_vol_20d": 5281957,
-    "vol_ratio": 1.63,
+    "volume": 8574236,
+    "avg_vol_20d": 5280060,
+    "vol_ratio": 1.62,
     "vol_status": "HIGH SURGE",
     "high_52w": 194.74,
     "low_52w": 171.86,
@@ -102538,7 +102527,7 @@
         "high": 183.7,
         "low": 171.86,
         "close": 172.75,
-        "volume": 8612174
+        "volume": 8574236
       }
     ],
     "radar": {
@@ -102549,7 +102538,7 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (1.63x)",
+        "🔥 Vol Surge (1.62x)",
         "🎯 High R:R (1:2.5)"
       ],
       "alpha_rank": 116.5
@@ -103569,11 +103558,11 @@
     "name": "KNR Constructions Ltd",
     "sector": "Infrastructure, EPC & Ports",
     "mcap_tier": "Micro Cap",
-    "cmp": 94.0,
+    "cmp": 94.4,
     "prev_close": 94.6,
-    "day_change": -0.6,
-    "day_change_pct": -0.63,
-    "chg_5m_pct": -0.09,
+    "day_change": -0.2,
+    "day_change_pct": -0.21,
+    "chg_5m_pct": -0.03,
     "day_high": 95.25,
     "day_low": 93.5,
     "volume": 23800,
@@ -103582,8 +103571,8 @@
     "vol_status": "NORMAL",
     "high_52w": 103.89,
     "low_52w": 92.7,
-    "dist_52w_high": -9.52,
-    "dist_52w_low": 1.4,
+    "dist_52w_high": -9.13,
+    "dist_52w_low": 1.83,
     "tech_score": 65.0,
     "action": "HOLD",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">HOLD</span>",
@@ -103603,49 +103592,49 @@
     "streak_rev": 0,
     "latest_yoy_pat": -34.15,
     "latest_yoy_rev": -4.08,
-    "today_pe": 6.7,
+    "today_pe": 6.73,
     "today_pb": 0.53,
     "today_peg": 4.26,
-    "mcap_cr": 2643.6,
+    "mcap_cr": 2654.9,
     "trade_blueprint": {
-      "entry_cmp": 94.0,
-      "stop_loss": 91.38,
-      "target_1": 97.93,
-      "target_2": 100.55,
-      "target_3": 104.48,
+      "entry_cmp": 94.4,
+      "stop_loss": 91.78,
+      "target_1": 98.33,
+      "target_2": 100.95,
+      "target_3": 104.88,
       "rr_ratio": 2.5,
       "win_rate_score": 75.0,
       "risk_per_share": 2.6200000000000045
     },
     "moving_averages": {
-      "ema9": 93.53,
-      "ema20": 92.59,
-      "ema50": 90.24,
-      "ema100": 87.89,
-      "sma200": 84.6,
+      "ema9": 93.93,
+      "ema20": 92.98,
+      "ema50": 90.62,
+      "ema100": 88.26,
+      "sma200": 84.96,
       "alignment": "Perfect Bullish Stack (9 > 20 > 50 > 200)"
     },
     "oscillators": {
-      "rsi": 46.4,
+      "rsi": 46.7,
       "macd_signal": "Bullish Crossover",
       "adx": 28.5,
       "stochastic": 65.0
     },
     "volatility": {
       "atr": 1.75,
-      "bb_upper": 96.09,
-      "bb_mid": 92.59,
-      "bb_lower": 89.09,
-      "bb_bandwidth": 7.56
+      "bb_upper": 96.48,
+      "bb_mid": 92.98,
+      "bb_lower": 89.48,
+      "bb_bandwidth": 7.53
     },
     "pivots": {
-      "pivot": 94.25,
-      "r1": 95.0,
-      "r2": 96.0,
-      "r3": 96.75,
-      "s1": 93.25,
-      "s2": 92.5,
-      "s3": 91.5
+      "pivot": 94.38,
+      "r1": 95.26,
+      "r2": 96.13,
+      "r3": 97.01,
+      "s1": 93.51,
+      "s2": 92.63,
+      "s3": 91.76
     },
     "fibonacci": {
       "fib_236": 101.25,
@@ -103658,22 +103647,22 @@
     "timeframes": {
       "15M": {
         "trend": "Consolidating",
-        "rsi": 46.4,
+        "rsi": 46.7,
         "verdict": "Neutral"
       },
       "1H": {
         "trend": "Strong Bullish",
-        "rsi": 44.9,
+        "rsi": 45.2,
         "verdict": "Bullish"
       },
       "1D": {
         "trend": "Uptrend",
-        "rsi": 46.4,
+        "rsi": 46.7,
         "verdict": "Buy"
       },
       "1W": {
         "trend": "Stage 2 Expansion",
-        "rsi": 48.4,
+        "rsi": 48.7,
         "verdict": "Multi-Month Bull"
       }
     },
@@ -103799,7 +103788,7 @@
         "open": 94.25,
         "high": 95.25,
         "low": 93.5,
-        "close": 94.0,
+        "close": 94.4,
         "volume": 23800
       }
     ],
@@ -104080,15 +104069,15 @@
     "chg_5m_pct": -0.22,
     "day_high": 553.95,
     "day_low": 531.85,
-    "volume": 1968699,
-    "avg_vol_20d": 2478008,
-    "vol_ratio": 0.79,
+    "volume": 1663337,
+    "avg_vol_20d": 2462740,
+    "vol_ratio": 0.68,
     "vol_status": "NORMAL",
     "high_52w": 599.0,
     "low_52w": 506.0,
     "dist_52w_high": -11.21,
     "dist_52w_low": 5.11,
-    "tech_score": 68.0,
+    "tech_score": 67.0,
     "action": "HOLD",
     "action_badge": "<span class=\"px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30\">HOLD</span>",
     "setup_type": "Swing Pullback",
@@ -104304,7 +104293,7 @@
         "high": 553.95,
         "low": 531.85,
         "close": 531.85,
-        "volume": 1968699
+        "volume": 1663337
       }
     ],
     "radar": {
@@ -104317,7 +104306,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 101.2
+      "alpha_rank": 99.8
     }
   },
   {
@@ -104332,9 +104321,9 @@
     "chg_5m_pct": -1.49,
     "day_high": 2580.0,
     "day_low": 2301.0,
-    "volume": 4823937,
-    "avg_vol_20d": 1284340,
-    "vol_ratio": 3.76,
+    "volume": 4816438,
+    "avg_vol_20d": 1283965,
+    "vol_ratio": 3.75,
     "vol_status": "HIGH SURGE",
     "high_52w": 2967.0,
     "low_52w": 2301.0,
@@ -104556,7 +104545,7 @@
         "high": 2580.0,
         "low": 2301.0,
         "close": 2328.0,
-        "volume": 4823937
+        "volume": 4816438
       }
     ],
     "radar": {
@@ -104567,10 +104556,10 @@
       "win_rate_score": 85.0,
       "rr_ratio": 2.5,
       "reasons": [
-        "🔥 Vol Surge (3.76x)",
+        "🔥 Vol Surge (3.75x)",
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 142.1
+      "alpha_rank": 142.0
     }
   },
   {
@@ -104837,9 +104826,9 @@
     "chg_5m_pct": -0.37,
     "day_high": 1364.0,
     "day_low": 1324.9,
-    "volume": 1788505,
-    "avg_vol_20d": 2847785,
-    "vol_ratio": 0.63,
+    "volume": 1596502,
+    "avg_vol_20d": 2838185,
+    "vol_ratio": 0.56,
     "vol_status": "NORMAL",
     "high_52w": 1452.3,
     "low_52w": 1294.4,
@@ -105061,7 +105050,7 @@
         "high": 1364.0,
         "low": 1324.9,
         "close": 1324.9,
-        "volume": 1788505
+        "volume": 1596502
       }
     ],
     "radar": {
@@ -105074,7 +105063,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 99.0
+      "alpha_rank": 98.3
     }
   },
   {
@@ -106101,9 +106090,9 @@
     "chg_5m_pct": -0.41,
     "day_high": 1932.2,
     "day_low": 1835.1,
-    "volume": 1642980,
-    "avg_vol_20d": 1496290,
-    "vol_ratio": 1.1,
+    "volume": 1628794,
+    "avg_vol_20d": 1495580,
+    "vol_ratio": 1.09,
     "vol_status": "NORMAL",
     "high_52w": 2456.9,
     "low_52w": 1835.1,
@@ -106325,7 +106314,7 @@
         "high": 1932.2,
         "low": 1835.1,
         "close": 1862.9,
-        "volume": 1642980
+        "volume": 1628794
       }
     ],
     "radar": {
@@ -106338,7 +106327,7 @@
       "reasons": [
         "🎯 High R:R (1:2.5)"
       ],
-      "alpha_rank": 105.0
+      "alpha_rank": 104.9
     }
   },
   {
