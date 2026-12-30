@@ -1,5 +1,68 @@
 [
   {
+    "symbol": "BRITANNIA",
+    "category": "CORPORATE FILING",
+    "headline": "General Updates",
+    "date_time": "30-Dec-2026 23:29:36",
+    "attachment": ""
+  },
+  {
+    "symbol": "KBUILD",
+    "category": "CORPORATE FILING",
+    "headline": "Updates",
+    "date_time": "30-Dec-2026 23:22:21",
+    "attachment": ""
+  },
+  {
+    "symbol": "LEMONTREE",
+    "category": "CORPORATE FILING",
+    "headline": "Press Release",
+    "date_time": "30-Dec-2026 23:19:01",
+    "attachment": ""
+  },
+  {
+    "symbol": "KBUILD",
+    "category": "CORPORATE FILING",
+    "headline": "Updates",
+    "date_time": "30-Dec-2026 23:17:47",
+    "attachment": ""
+  },
+  {
+    "symbol": "ARE&M",
+    "category": "MAJOR ORDER WIN",
+    "headline": "Action(s) taken or orders passed",
+    "date_time": "30-Dec-2026 23:17:20",
+    "attachment": ""
+  },
+  {
+    "symbol": "ICICIGI",
+    "category": "MAJOR ORDER WIN",
+    "headline": "Action(s) taken or orders passed",
+    "date_time": "30-Dec-2026 23:17:10",
+    "attachment": ""
+  },
+  {
+    "symbol": "SDE",
+    "category": "CORPORATE FILING",
+    "headline": "Updates",
+    "date_time": "30-Dec-2026 23:16:28",
+    "attachment": ""
+  },
+  {
+    "symbol": "KBUILD",
+    "category": "CORPORATE FILING",
+    "headline": "Updates",
+    "date_time": "30-Dec-2026 23:15:24",
+    "attachment": ""
+  },
+  {
+    "symbol": "KBUILD",
+    "category": "CORPORATE FILING",
+    "headline": "Updates",
+    "date_time": "30-Dec-2026 23:12:53",
+    "attachment": ""
+  },
+  {
     "symbol": "KBUILD",
     "category": "CORPORATE FILING",
     "headline": "Trading Window",
@@ -74,69 +137,6 @@
     "category": "CORPORATE FILING",
     "headline": "General Updates",
     "date_time": "30-Dec-2026 22:22:46",
-    "attachment": ""
-  },
-  {
-    "symbol": "PARASHLTH",
-    "category": "MAJOR ORDER WIN",
-    "headline": "Action(s) initiated or orders passed",
-    "date_time": "30-Dec-2026 22:17:34",
-    "attachment": ""
-  },
-  {
-    "symbol": "ADVANCE",
-    "category": "CORPORATE FILING",
-    "headline": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-    "date_time": "30-Dec-2026 22:12:09",
-    "attachment": ""
-  },
-  {
-    "symbol": "NUCLEUS",
-    "category": "CORPORATE FILING",
-    "headline": "General Updates",
-    "date_time": "30-Dec-2026 22:10:47",
-    "attachment": ""
-  },
-  {
-    "symbol": "BRITANNIA",
-    "category": "CORPORATE FILING",
-    "headline": "Shareholders meeting",
-    "date_time": "30-Dec-2026 21:59:17",
-    "attachment": ""
-  },
-  {
-    "symbol": "SFCTECH",
-    "category": "CORPORATE FILING",
-    "headline": "Agreements",
-    "date_time": "30-Dec-2026 21:57:56",
-    "attachment": ""
-  },
-  {
-    "symbol": "PRESTIGE",
-    "category": "CORPORATE FILING",
-    "headline": "Acquisition",
-    "date_time": "30-Dec-2026 21:56:09",
-    "attachment": ""
-  },
-  {
-    "symbol": "ZENTEC",
-    "category": "CORPORATE FILING",
-    "headline": "ESOP/ESOS/ESPS",
-    "date_time": "30-Dec-2026 21:49:27",
-    "attachment": ""
-  },
-  {
-    "symbol": "SANDHAR",
-    "category": "CORPORATE FILING",
-    "headline": "General Updates",
-    "date_time": "30-Dec-2026 21:46:32",
-    "attachment": ""
-  },
-  {
-    "symbol": "NTPCGREEN",
-    "category": "CORPORATE FILING",
-    "headline": "Credit Rating- New",
-    "date_time": "30-Dec-2026 21:46:13",
     "attachment": ""
   }
 ]
